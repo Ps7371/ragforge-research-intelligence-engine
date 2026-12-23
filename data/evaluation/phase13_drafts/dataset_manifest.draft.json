@@ -1,0 +1,167 @@
+{
+  "manifest_version": 1,
+  "versions": {
+    "v1": {
+      "version": "v1",
+      "dataset_semver": "1.0.0",
+      "introduced_in": "phase_11",
+      "file": "evaluation_dataset.jsonl",
+      "sha256": "02de8c3b776b6f94f9ca753b59aef3cfc2993617ccd8ae586556cd7ba6347dae",
+      "queries": 36,
+      "answerable": 32,
+      "unanswerable": 4,
+      "judgments": 367,
+      "judged_relevant_chunks": 159,
+      "judgments_by_source": {
+        "keyword_scan_review": 132,
+        "pooled_review": 235
+      },
+      "human_reviewed_judgments": 0,
+      "pending_human_review_judgments": 367,
+      "annotation_scale": {
+        "0": "not relevant",
+        "1": "partially relevant",
+        "2": "relevant",
+        "3": "highly relevant",
+        "binary_relevant_threshold": 2
+      },
+      "created": "2026-12-20",
+      "review_status": "ai_annotated_pending_human_review",
+      "by_category": {
+        "AI Agents and Evaluation": 5,
+        "Deep Learning and Transformers": 7,
+        "Large Language Models": 6,
+        "Machine Learning": 5,
+        "NLP and Information Retrieval": 5,
+        "Retrieval-Augmented Generation": 8
+      },
+      "by_type": {
+        "comparison": 4,
+        "conceptual": 12,
+        "factual": 6,
+        "multi_passage": 3,
+        "technical": 7,
+        "unanswerable": 4
+      },
+      "by_difficulty": {
+        "easy": 4,
+        "hard": 7,
+        "medium": 25
+      }
+    },
+    "v2": {
+      "version": "v2",
+      "dataset_semver": "2.0.0",
+      "introduced_in": "phase_12",
+      "file": "evaluation_dataset_v2.jsonl",
+      "sha256": "3de4e27c18e866531063f932e8035959126fb618dc52a450f7cb6baf2ac0340b",
+      "queries": 104,
+      "answerable": 88,
+      "unanswerable": 16,
+      "judgments": 987,
+      "judged_relevant_chunks": 315,
+      "judgments_by_source": {
+        "keyword_scan_review": 132,
+        "pooled_review": 795,
+        "seed_chunk_review": 60
+      },
+      "human_reviewed_judgments": 0,
+      "pending_human_review_judgments": 987,
+      "annotation_scale": {
+        "0": "not relevant",
+        "1": "partially relevant",
+        "2": "relevant",
+        "3": "highly relevant",
+        "binary_relevant_threshold": 2
+      },
+      "created": "2026-12-20",
+      "review_status": "ai_annotated_pending_human_review",
+      "by_category": {
+        "AI Agents and Evaluation": 16,
+        "Deep Learning and Transformers": 18,
+        "Large Language Models": 18,
+        "Machine Learning": 17,
+        "NLP and Information Retrieval": 16,
+        "Retrieval-Augmented Generation": 19
+      },
+      "by_type": {
+        "comparison": 8,
+        "conceptual": 24,
+        "factual": 20,
+        "multi_passage": 5,
+        "technical": 31,
+        "unanswerable": 16
+      },
+      "by_difficulty": {
+        "easy": 8,
+        "hard": 26,
+        "medium": 70
+      },
+      "review_queue_items": 1793,
+      "review_queue_items_pending": 1793,
+      "review_queue_items_human_reviewed": 0
+    },
+    "v3": {
+      "version": "v3",
+      "dataset_semver": "3.0.0",
+      "introduced_in": "phase_13",
+      "file": "evaluation_dataset_v3.jsonl",
+      "sha256": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6",
+      "queries": 120,
+      "answerable": 99,
+      "unanswerable": 21,
+      "judgments": 1136,
+      "judged_relevant_chunks": 341,
+      "judgments_by_source": {
+        "keyword_scan_review": 132,
+        "pooled_review": 932,
+        "seed_chunk_review": 72
+      },
+      "human_reviewed_judgments": 0,
+      "pending_human_review_judgments": 1136,
+      "annotation_scale": {
+        "0": "not relevant",
+        "1": "partially relevant",
+        "2": "relevant",
+        "3": "highly relevant",
+        "binary_relevant_threshold": 2
+      },
+      "created": "2026-12-20",
+      "review_status": "ai_annotated_pending_human_review",
+      "by_category": {
+        "AI Agents and Evaluation": 18,
+        "Deep Learning and Transformers": 21,
+        "Large Language Models": 21,
+        "Machine Learning": 20,
+        "NLP and Information Retrieval": 18,
+        "Retrieval-Augmented Generation": 22
+      },
+      "by_type": {
+        "comparison": 8,
+        "conceptual": 27,
+        "factual": 24,
+        "multi_passage": 5,
+        "technical": 35,
+        "unanswerable": 21
+      },
+      "by_difficulty": {
+        "easy": 12,
+        "hard": 27,
+        "medium": 81
+      },
+      "review_queue_items": 2069,
+      "review_queue_items_pending": 2069,
+      "review_queue_items_human_reviewed": 0,
+      "note": "development set: v2's lines byte-for-byte plus 16 Phase 13 development questions (q105-q120); the final-test set is not part of any version (see splits_manifest.json)"
+    }
+  },
+  "draft": {
+    "status": "DRAFT - not the live manifest",
+    "written_at": "2026-12-20T05:05:15+00:00",
+    "diff_vs_live": "adds the v3 entry and v2/v3 review-queue counts; v1 and v2 entries are unchanged",
+    "unchanged_entries_check": {
+      "v1": true,
+      "v2": true
+    }
+  }
+}

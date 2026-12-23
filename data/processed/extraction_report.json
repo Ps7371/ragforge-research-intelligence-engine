@@ -1,0 +1,1030 @@
+{
+  "generated_at": "2026-12-19T13:22:33+00:00",
+  "extractor": "pypdf 7.4.2",
+  "schema_version": 1,
+  "cleaning_version": 1,
+  "thresholds": {
+    "min_page_chars": 10,
+    "min_doc_chars": 1000,
+    "max_empty_page_ratio": 0.5
+  },
+  "summary": {
+    "metadata_records": 50,
+    "pdfs_found": 50,
+    "documents_written": 50,
+    "ok": 50,
+    "partial": 0,
+    "insufficient_text": 0,
+    "failed": 0,
+    "missing_pdf": 0,
+    "unmatched_pdfs": 0,
+    "total_pages": 2020,
+    "total_chars": 5583429,
+    "total_empty_pages": 1
+  },
+  "unmatched_pdfs": [],
+  "documents": [
+    {
+      "arxiv_id": "1407.5416",
+      "status": "ok",
+      "pdf_path": "data/raw/1407.5416v1.pdf",
+      "output_path": "data/processed/extracted/1407.5416v1.json",
+      "page_count": 6,
+      "char_count": 32327,
+      "raw_char_count": 32446,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 84
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "1811.03392",
+      "status": "ok",
+      "pdf_path": "data/raw/1811.03392v1.pdf",
+      "output_path": "data/processed/extracted/1811.03392v1.json",
+      "page_count": 16,
+      "char_count": 41838,
+      "raw_char_count": 42134,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 83
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "1901.03415",
+      "status": "ok",
+      "pdf_path": "data/raw/1901.03415v2.pdf",
+      "output_path": "data/processed/extracted/1901.03415v2.json",
+      "page_count": 40,
+      "char_count": 120125,
+      "raw_char_count": 119942,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 52
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "1908.00868",
+      "status": "ok",
+      "pdf_path": "data/raw/1908.00868v2.pdf",
+      "output_path": "data/processed/extracted/1908.00868v2.json",
+      "page_count": 10,
+      "char_count": 35951,
+      "raw_char_count": 36111,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 124
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "1908.04211",
+      "status": "ok",
+      "pdf_path": "data/raw/1908.04211v4.pdf",
+      "output_path": "data/processed/extracted/1908.04211v4.json",
+      "page_count": 35,
+      "char_count": 86058,
+      "raw_char_count": 85978,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 72
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2003.04974",
+      "status": "ok",
+      "pdf_path": "data/raw/2003.04974v1.pdf",
+      "output_path": "data/processed/extracted/2003.04974v1.json",
+      "page_count": 7,
+      "char_count": 25256,
+      "raw_char_count": 25226,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 0
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2006.00123",
+      "status": "ok",
+      "pdf_path": "data/raw/2006.00123v1.pdf",
+      "output_path": "data/processed/extracted/2006.00123v1.json",
+      "page_count": 8,
+      "char_count": 41938,
+      "raw_char_count": 42092,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 76
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2007.14870",
+      "status": "ok",
+      "pdf_path": "data/raw/2007.14870v2.pdf",
+      "output_path": "data/processed/extracted/2007.14870v2.json",
+      "page_count": 15,
+      "char_count": 35195,
+      "raw_char_count": 35074,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 57
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2103.00112",
+      "status": "ok",
+      "pdf_path": "data/raw/2103.00112v3.pdf",
+      "output_path": "data/processed/extracted/2103.00112v3.json",
+      "page_count": 14,
+      "char_count": 42478,
+      "raw_char_count": 42445,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 13
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2107.02192",
+      "status": "ok",
+      "pdf_path": "data/raw/2107.02192v3.pdf",
+      "output_path": "data/processed/extracted/2107.02192v3.json",
+      "page_count": 21,
+      "char_count": 72631,
+      "raw_char_count": 72519,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 13
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2109.08133",
+      "status": "ok",
+      "pdf_path": "data/raw/2109.08133v1.pdf",
+      "output_path": "data/processed/extracted/2109.08133v1.json",
+      "page_count": 12,
+      "char_count": 49996,
+      "raw_char_count": 50956,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 538,
+        "hyphen_joins": 229
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2109.10452",
+      "status": "ok",
+      "pdf_path": "data/raw/2109.10452v1.pdf",
+      "output_path": "data/processed/extracted/2109.10452v1.json",
+      "page_count": 49,
+      "char_count": 97015,
+      "raw_char_count": 96723,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 0
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2202.08417",
+      "status": "ok",
+      "pdf_path": "data/raw/2202.08417v4.pdf",
+      "output_path": "data/processed/extracted/2202.08417v4.json",
+      "page_count": 26,
+      "char_count": 96837,
+      "raw_char_count": 97073,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 170
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2203.11163",
+      "status": "ok",
+      "pdf_path": "data/raw/2203.11163v2.pdf",
+      "output_path": "data/processed/extracted/2203.11163v2.json",
+      "page_count": 11,
+      "char_count": 44271,
+      "raw_char_count": 44524,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 160
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2205.03273",
+      "status": "ok",
+      "pdf_path": "data/raw/2205.03273v2.pdf",
+      "output_path": "data/processed/extracted/2205.03273v2.json",
+      "page_count": 7,
+      "char_count": 28089,
+      "raw_char_count": 28268,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 5,
+        "hyphen_joins": 114
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2305.05364",
+      "status": "ok",
+      "pdf_path": "data/raw/2305.05364v1.pdf",
+      "output_path": "data/processed/extracted/2305.05364v1.json",
+      "page_count": 15,
+      "char_count": 65798,
+      "raw_char_count": 66010,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 172
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2305.06983",
+      "status": "ok",
+      "pdf_path": "data/raw/2305.06983v2.pdf",
+      "output_path": "data/processed/extracted/2305.06983v2.json",
+      "page_count": 24,
+      "char_count": 91312,
+      "raw_char_count": 91807,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 236
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2306.03314",
+      "status": "ok",
+      "pdf_path": "data/raw/2306.03314v1.pdf",
+      "output_path": "data/processed/extracted/2306.03314v1.json",
+      "page_count": 11,
+      "char_count": 48172,
+      "raw_char_count": 48178,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 2
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2307.05782",
+      "status": "ok",
+      "pdf_path": "data/raw/2307.05782v2.pdf",
+      "output_path": "data/processed/extracted/2307.05782v2.json",
+      "page_count": 47,
+      "char_count": 129706,
+      "raw_char_count": 130051,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 170
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2309.03409",
+      "status": "ok",
+      "pdf_path": "data/raw/2309.03409v3.pdf",
+      "output_path": "data/processed/extracted/2309.03409v3.json",
+      "page_count": 42,
+      "char_count": 150685,
+      "raw_char_count": 150749,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 22
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2309.09836",
+      "status": "ok",
+      "pdf_path": "data/raw/2309.09836v2.pdf",
+      "output_path": "data/processed/extracted/2309.09836v2.json",
+      "page_count": 5,
+      "char_count": 24612,
+      "raw_char_count": 24781,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 78
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2309.12862",
+      "status": "ok",
+      "pdf_path": "data/raw/2309.12862v4.pdf",
+      "output_path": "data/processed/extracted/2309.12862v4.json",
+      "page_count": 17,
+      "char_count": 63451,
+      "raw_char_count": 63883,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 210
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2310.10683",
+      "status": "ok",
+      "pdf_path": "data/raw/2310.10683v2.pdf",
+      "output_path": "data/processed/extracted/2310.10683v2.json",
+      "page_count": 50,
+      "char_count": 127559,
+      "raw_char_count": 128161,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 298
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2310.11340",
+      "status": "ok",
+      "pdf_path": "data/raw/2310.11340v1.pdf",
+      "output_path": "data/processed/extracted/2310.11340v1.json",
+      "page_count": 14,
+      "char_count": 37286,
+      "raw_char_count": 37423,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 60
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2311.09410",
+      "status": "ok",
+      "pdf_path": "data/raw/2311.09410v4.pdf",
+      "output_path": "data/processed/extracted/2311.09410v4.json",
+      "page_count": 18,
+      "char_count": 57317,
+      "raw_char_count": 57743,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 212
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2312.03815",
+      "status": "ok",
+      "pdf_path": "data/raw/2312.03815v2.pdf",
+      "output_path": "data/processed/extracted/2312.03815v2.json",
+      "page_count": 35,
+      "char_count": 138124,
+      "raw_char_count": 138436,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 27
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2312.04556",
+      "status": "ok",
+      "pdf_path": "data/raw/2312.04556v2.pdf",
+      "output_path": "data/processed/extracted/2312.04556v2.json",
+      "page_count": 13,
+      "char_count": 43826,
+      "raw_char_count": 43876,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 3
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2402.09269",
+      "status": "ok",
+      "pdf_path": "data/raw/2402.09269v2.pdf",
+      "output_path": "data/processed/extracted/2402.09269v2.json",
+      "page_count": 10,
+      "char_count": 50988,
+      "raw_char_count": 51161,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 85
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2402.11035",
+      "status": "ok",
+      "pdf_path": "data/raw/2402.11035v3.pdf",
+      "output_path": "data/processed/extracted/2402.11035v3.json",
+      "page_count": 15,
+      "char_count": 45923,
+      "raw_char_count": 46287,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 180
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2403.15137",
+      "status": "ok",
+      "pdf_path": "data/raw/2403.15137v1.pdf",
+      "output_path": "data/processed/extracted/2403.15137v1.json",
+      "page_count": 4,
+      "char_count": 21407,
+      "raw_char_count": 21497,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 44
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2406.00030",
+      "status": "ok",
+      "pdf_path": "data/raw/2406.00030v1.pdf",
+      "output_path": "data/processed/extracted/2406.00030v1.json",
+      "page_count": 17,
+      "char_count": 59686,
+      "raw_char_count": 59716,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 14
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2406.13138",
+      "status": "ok",
+      "pdf_path": "data/raw/2406.13138v2.pdf",
+      "output_path": "data/processed/extracted/2406.13138v2.json",
+      "page_count": 22,
+      "char_count": 84959,
+      "raw_char_count": 84945,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 58
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2409.02668",
+      "status": "ok",
+      "pdf_path": "data/raw/2409.02668v2.pdf",
+      "output_path": "data/processed/extracted/2409.02668v2.json",
+      "page_count": 674,
+      "char_count": 1156446,
+      "raw_char_count": 1158746,
+      "empty_page_count": 1,
+      "empty_page_numbers": [
+        2
+      ],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 1149
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2410.13919",
+      "status": "ok",
+      "pdf_path": "data/raw/2410.13919v2.pdf",
+      "output_path": "data/processed/extracted/2410.13919v2.json",
+      "page_count": 6,
+      "char_count": 18038,
+      "raw_char_count": 18122,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 41
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2412.15246",
+      "status": "ok",
+      "pdf_path": "data/raw/2412.15246v1.pdf",
+      "output_path": "data/processed/extracted/2412.15246v1.json",
+      "page_count": 18,
+      "char_count": 109593,
+      "raw_char_count": 110111,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 223
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2501.09223",
+      "status": "ok",
+      "pdf_path": "data/raw/2501.09223v4.pdf",
+      "output_path": "data/processed/extracted/2501.09223v4.json",
+      "page_count": 315,
+      "char_count": 849416,
+      "raw_char_count": 850976,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 779
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2501.15915",
+      "status": "ok",
+      "pdf_path": "data/raw/2501.15915v1.pdf",
+      "output_path": "data/processed/extracted/2501.15915v1.json",
+      "page_count": 11,
+      "char_count": 70106,
+      "raw_char_count": 70375,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 132
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2501.17486",
+      "status": "ok",
+      "pdf_path": "data/raw/2501.17486v1.pdf",
+      "output_path": "data/processed/extracted/2501.17486v1.json",
+      "page_count": 9,
+      "char_count": 28083,
+      "raw_char_count": 28247,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 79
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2502.11705",
+      "status": "ok",
+      "pdf_path": "data/raw/2502.11705v2.pdf",
+      "output_path": "data/processed/extracted/2502.11705v2.json",
+      "page_count": 31,
+      "char_count": 133075,
+      "raw_char_count": 133548,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 212
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2503.17507",
+      "status": "ok",
+      "pdf_path": "data/raw/2503.17507v1.pdf",
+      "output_path": "data/processed/extracted/2503.17507v1.json",
+      "page_count": 6,
+      "char_count": 26727,
+      "raw_char_count": 26733,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 2
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2504.01883",
+      "status": "ok",
+      "pdf_path": "data/raw/2504.01883v1.pdf",
+      "output_path": "data/processed/extracted/2504.01883v1.json",
+      "page_count": 12,
+      "char_count": 46993,
+      "raw_char_count": 47291,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 148
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2504.03524",
+      "status": "ok",
+      "pdf_path": "data/raw/2504.03524v2.pdf",
+      "output_path": "data/processed/extracted/2504.03524v2.json",
+      "page_count": 28,
+      "char_count": 96221,
+      "raw_char_count": 96286,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 7
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2506.17671",
+      "status": "ok",
+      "pdf_path": "data/raw/2506.17671v2.pdf",
+      "output_path": "data/processed/extracted/2506.17671v2.json",
+      "page_count": 14,
+      "char_count": 50518,
+      "raw_char_count": 50586,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 33
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2509.14956",
+      "status": "ok",
+      "pdf_path": "data/raw/2509.14956v2.pdf",
+      "output_path": "data/processed/extracted/2509.14956v2.json",
+      "page_count": 23,
+      "char_count": 81269,
+      "raw_char_count": 81354,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 41
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2605.19344",
+      "status": "ok",
+      "pdf_path": "data/raw/2605.19344v2.pdf",
+      "output_path": "data/processed/extracted/2605.19344v2.json",
+      "page_count": 31,
+      "char_count": 90691,
+      "raw_char_count": 90766,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 30
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2605.30102",
+      "status": "ok",
+      "pdf_path": "data/raw/2605.30102v1.pdf",
+      "output_path": "data/processed/extracted/2605.30102v1.json",
+      "page_count": 30,
+      "char_count": 105906,
+      "raw_char_count": 106206,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 137
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2610.16440",
+      "status": "ok",
+      "pdf_path": "data/raw/2610.16440v1.pdf",
+      "output_path": "data/processed/extracted/2610.16440v1.json",
+      "page_count": 8,
+      "char_count": 39779,
+      "raw_char_count": 39947,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 83
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2610.29722",
+      "status": "ok",
+      "pdf_path": "data/raw/2610.29722v1.pdf",
+      "output_path": "data/processed/extracted/2610.29722v1.json",
+      "page_count": 102,
+      "char_count": 355550,
+      "raw_char_count": 356031,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 239
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2610.40122",
+      "status": "ok",
+      "pdf_path": "data/raw/2610.40122v1.pdf",
+      "output_path": "data/processed/extracted/2610.40122v1.json",
+      "page_count": 32,
+      "char_count": 108182,
+      "raw_char_count": 108362,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 89
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "arxiv_id": "2612.18472",
+      "status": "ok",
+      "pdf_path": "data/raw/2612.18472v1.pdf",
+      "output_path": "data/processed/extracted/2612.18472v1.json",
+      "page_count": 34,
+      "char_count": 126020,
+      "raw_char_count": 126059,
+      "empty_page_count": 0,
+      "empty_page_numbers": [],
+      "error_page_count": 0,
+      "error_page_numbers": [],
+      "cleaning": {
+        "cid_artifacts": 0,
+        "junk_chars": 0,
+        "hyphen_joins": 14
+      },
+      "warnings": [],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+ "q001": {
+  "2605.30102v1-c0041-95d00566": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Mentions KV-cache traffic and size estimation only as an energy/memory factor; does not define the KV cache or why it is used."
+  },
+  "2501.09223v4-c0260-1e17b75a": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Only says a fixed-size KV cache can store past information during inference; no definition or reuse explanation."
+  },
+  "2501.09223v4-c0369-dc1d31ff": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Says decoding uses cached key-value pairs from prefilling and repeatedly updates the KV cache; partial coverage of what and why."
+  },
+  "2501.09223v4-c0133-77990eba": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "States autoregressive generation maintains a growing KV cache but gives no definition of contents or purpose of reuse."
+  }
+ },
+ "q003": {
+  "2406.00030v1-c0010-721b36db": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Pruning-related background on unsupervised pruning and neurons; mentions a structured pruning framework but no structured vs unstructured contrast."
+  },
+  "2406.00030v1-c0028-e39c8c58": {
+   "grader_a": 0,
+   "grader_b": 1,
+   "grade": 0,
+   "rule": "one_apart_same_side_lower",
+   "rationale": "Experimental results on MI estimators and data samples for pruning; nothing on structured versus unstructured pruning."
+  }
+ },
+ "q005": {
+  "2310.10683v2-c0015-cd2b2244": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Describes an LLM unlearning method and data-format effects on utility; no comparison with classification unlearning or forget-loss indicator."
+  }
+ },
+ "q009": {
+  "2504.03524v2-c0018-a85edbb2": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Describes RANa training, context encoder, GRU receiving retrieved context, and DINOv2-based retrieval mechanisms; substantial but implementation-level part of the answer."
+  }
+ },
+ "q012": {
+  "2402.11035v3-c0006-2c70567c": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Concludes pre-trained BERT already has discriminative ability and DPR training does not substantially enhance it; partial answer on no new knowledge."
+  }
+ },
+ "q014": {
+  "2109.08133v1-c0003-5a1c0bc3": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "About phrase-based passage retrieval with DensePhrases; no collective self-knowledge distillation."
+  }
+ },
+ "q015": {
+  "2612.18472v1-c0004-1fcad927": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Describes recursive dense retrieval trees; only mentions a conversational retriever in passing, nothing on GPT2QR+DPR or CAsT."
+  }
+ },
+ "q016": {
+  "2203.11163v2-c0021-db69842e": {
+   "grader_a": 3,
+   "grader_b": 3,
+   "grade": 3,
+   "rule": "agree",
+   "rationale": "States structure search outperforms cross-encoders, dense models prone to false positives and only complementary to structure search, helping recall."
+  }
+ },
+ "q017": {
+  "1901.03415v2-c0067-def88380": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Context-aware neural network surface-fitting results; related to context-dependent models but not Contextualized ML definition or contrast with population models."
+  }
+ },
+ "q019": {
+  "2501.09223v4-c0142-92b37e11": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "General discussion of combining local and long-term memory in attention models; does not describe the Long-Short Transformer."
+  },
+  "2103.00112v3-c0002-1765673c": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "About the TNT vision transformer; unrelated to Long-Short Transformer attention."
+  },
+  "2107.02192v3-c0002-c1f8761e": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "States the work unifies local window attention and a novel long-range attention in one mechanism, with low-rank projection background; lacks full mechanism."
+  },
+  "2107.02192v3-c0010-61cce232": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Explains the long-range attention via dynamic low-rank projection of keys and values; covers one half of the combination."
+  },
+  "2506.17671v2-c0006-a69e3ce0": {
+   "grader_a": 1,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "one_apart_same_side_lower",
+   "rationale": "Describes linearized attention and Memory-as-Gate mixing in another model, not Transformer-LS."
+  }
+ },
+ "q020": {
+  "2103.00112v3-c0003-82a2b7b2": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Explains visual sentences/words and an embedded sub-transformer whose word features are aggregated into sentences; lacks explicit inner/outer block and linear projection detail."
+  }
+ },
+ "q024": {
+  "2312.03815v2-c0044-f0a987ae": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "About agent applications in an LLM-OS ecosystem; nothing on honeypots or distinguishing agents, bots and humans."
+  }
+ },
+ "q028": {
+  "2501.09223v4-c0143-94893bcd": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Refers generally to efficient attention approaches and KV-cache optimisation and memory-based models, without naming specific methods for reducing quadratic cost."
+  }
+ },
+ "q029": {
+  "2501.15915v1-c0018-a0ac8689": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Parametric RAG storage overhead of low-rank FFN representations; hints at parameter-based form but says nothing on FLARE or how information is integrated."
+  }
+ },
+ "q041": {
+  "2312.03815v2-c0037-b9616f47": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Discusses knowledge graphs, tabular data and data retrieval for LLM-OS; nothing on CACA process knowledge structure."
+  },
+  "2306.03314v1-c0003-0b0dbd35": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Objectives and outline of a multi-agent framework paper; no CACA data structure."
+  }
+ },
+ "q042": {
+  "2502.11705v2-c0000-77e15301": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "ToolMaker abstract on generating tools from code repositories; nothing on tool registration or discovery in CACA."
+  }
+ },
+ "q043": {
+  "2312.03815v2-c0054-7333e470": {
+   "grader_a": 0,
+   "grader_b": 1,
+   "grade": 0,
+   "rule": "one_apart_same_side_lower",
+   "rationale": "Discusses human-agent applications and agent frameworks; does not explain why many specialised agents are expected."
+  }
+ },
+ "q045": {
+  "2509.14956v2-c0000-c382869c": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Abstract reports LLM inspection F1 0.86 versus 0.38 for rules alone; gives the comparison but not recall or per-difficulty breakdown."
+  }
+ },
+ "q048": {
+  "2612.18472v1-c0089-9c27232f": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "LLM reranking of retrieval pools; no StrategyQA or OPT-175B results."
+  },
+  "2612.18472v1-c0027-226d2c77": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Search and readout comparison for dense retrieval; unrelated to StrategyQA and golden facts."
+  }
+ },
+ "q049": {
+  "2501.09223v4-c0291-cb63df8b": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Instruction fine-tuning data diversity discussion; nothing on personalisation gain or fine-tuning versus few-shot for personalisation."
+  }
+ },
+ "q052": {
+  "2307.05782v2-c0050-dd0835b6": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Says an autoregressive model cannot go back to revise predictions, handicapping planning; matches one limitation but not proof-specific ones."
+  },
+  "2311.09410v4-c0005-ed3d0e26": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Sycophancy and misleading-prompt benchmark design; unrelated to proof-writing limitations."
+  },
+  "2501.09223v4-c0129-a925f591": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Hardware and parallel computing optimisations for long sequences; unrelated."
+  }
+ },
+ "q053": {
+  "1908.04211v4-c0014-c40e3651": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Token identifiability of contextual embeddings; nothing about word-vector analogies or embedding dimension."
+  }
+ },
+ "q060": {
+  "2501.09223v4-c0245-f83619ad": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Prompt optimisation via reinforcement learning; no RECAP prompt or training details."
+  },
+  "2501.09223v4-c0256-23e009c3": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Prefix fine-tuning and soft prompts in general; not about RECAP."
+  }
+ },
+ "q061": {
+  "2605.19344v2-c0018-7907e17f": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Uses Faithfulness Divergence as an evaluation metric for RALC but does not define it or explain low versus high values."
+  }
+ },
+ "q062": {
+  "2610.16440v1-c0001-aaae438c": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Introduction motivating adaptive retrieval over static retrieval in medication recommendation; no rescue pass or evidence presentation details."
+  },
+  "2610.16440v1-c0009-174a11e0": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Gives similarity thresholds and says too few accepted cases trigger multi-query fallback; partial on insufficient-evidence behaviour, nothing on presentation of cases."
+  },
+  "2610.16440v1-c0011-bfe61b75": {
+   "grader_a": 0,
+   "grader_b": 1,
+   "grade": 0,
+   "rule": "one_apart_same_side_lower",
+   "rationale": "Overall performance comparison results; does not describe adaptive retrieval or evidence formatting."
+  }
+ },
+ "q064": {
+  "2501.15915v1-c0024-8b63ca1a": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "States each document is rewritten and three QA pairs are generated for augmentation; lacks multiple-rewrite variation and motivation."
+  }
+ },
+ "q068": {
+  "2501.17486v1-c0005-35ee4e8b": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Multi-head differential attention in DINT Transformer; nothing on Transformer++ splitting heads between global and word-context."
+  }
+ },
+ "q069": {
+  "2307.05782v2-c0014-84231b34": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "History of transformer models and pretraining; no word-context attention example."
+  }
+ },
+ "q074": {
+  "2506.17671v2-c0007-34480819": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Says DeltaProduct uses a product of multiple generalized Householder transformations per token and starts the Delta rule section; formula not shown."
+  },
+  "2309.12862v4-c0012-180aa48c": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Hopfield-network token reconstruction in a global workspace model; unrelated to DeltaProduct."
+  }
+ },
+ "q079": {
+  "2006.00123v1-c0006-4e83fc87": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Describes the mutual-fund classification goal and data source but not feature encoding or train-test split."
+  },
+  "2502.11705v2-c0019-20723122": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "ToolMaker benchmark task descriptions; unrelated to mutual-fund data preparation."
+  }
+ },
+ "q082": {
+  "1901.03415v2-c0024-8811fd43": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Describes CAML embedding layers using feature and context vectors and architecture figure; no explicit decomposition of conditional distribution into context-free and context-sensitive parts."
+  }
+ },
+ "q084": {
+  "2409.02668v2-c0533-183fc837": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Mentions Markov chains and transition probabilities in a graph-Markov proposition but gives no definition."
+  },
+  "2409.02668v2-c0461-79dfb3eb": {
+   "grader_a": 0,
+   "grader_b": 1,
+   "grade": 0,
+   "rule": "one_apart_same_side_lower",
+   "rationale": "Metropolis-Hastings algorithm and its transition probability; not a definition of a Markov chain."
+  }
+ },
+ "q085": {
+  "2409.02668v2-c0061-fd3af52f": {
+   "grader_a": 1,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "one_apart_same_side_lower",
+   "rationale": "Matrix analysis basics on orthogonal diagonalization; nothing on ICA optimization constraints."
+  }
+ },
+ "q087": {
+  "2007.14870v2-c0004-8eb09660": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "OpenML and Item Response Theory background; says nothing on machine learning's relation to other disciplines."
+  }
+ },
+ "q091": {
+  "1407.5416v1-c0003-5627788c": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Related work on important passage retrieval for text and speech; no KP-Centrality or support sets."
+  },
+  "2109.08133v1-c0004-cfaa431d": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Phrase retrieval background and passage retrieval definition; unrelated to KP-Centrality."
+  }
+ },
+ "q094": {
+  "2203.11163v2-c0007-24837c80": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "ColBERT and math retrieval fusion setup; nothing on Recursive Dense Retrieval."
+  },
+  "2203.11163v2-c0011-e1ab09d4": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Structure search fusion for math retrieval; unrelated to RDR tree construction."
+  },
+  "2203.11163v2-c0024-cdd05680": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Math retrieval conclusions on dense versus structure search; unrelated to RDR."
+  }
+ },
+ "q095": {
+  "2612.18472v1-c0000-dbd85bde": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "RDR abstract mentions retrieval trees and readouts by aggregating scores, but no comparison with beam or document-expansion configurations."
+  }
+ },
+ "q096": {
+  "2503.17507v1-c0007-050e3f6f": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Describes DPR as BERT dual encoder with NLL loss, in-batch negatives and BM25 hard negative; covers DPR side only, nothing on DensePhrases."
+  },
+  "2402.11035v3-c0014-cb97bfc3": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Related-work overview of DPR dual encoders and hard-negative training variants; no DPR versus DensePhrases objective comparison."
+  },
+  "2503.17507v1-c0008-47387f76": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Mentions in-batch negatives for DPR fine-tuning and ANCE hard negatives; no initialization or DensePhrases comparison."
+  }
+ },
+ "q098": {
+  "2402.11035v3-c0010-43e4e56b": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Neuron activation analysis of DPR-trained BERT; nothing on ANCE or GPT2QR+DPR."
+  }
+ },
+ "q101": {
+  "2504.01883v1-c0028-014335c7": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Incentive and reputation mechanisms in CoRAG weighing hard negatives against relevant passages; no results or explanations on performance effect of hard negatives or irrelevant passages."
+  }
+ },
+ "q102": {
+  "2103.00112v3-c0003-82a2b7b2": {
+   "grader_a": 2,
+   "grader_b": 2,
+   "grade": 2,
+   "rule": "agree",
+   "rationale": "Says TNT models finer visual words and achieves better accuracy/FLOPs trade-off than state-of-the-art transformers; no ResNet, RegNet or EfficientNet comparison."
+  }
+ },
+ "q106": {
+  "2406.13138v2-c0033-c1e202c5": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Discussion of LLM bias and a chatbot incident; unrelated to dropping bias terms."
+  },
+  "2406.13138v2-c0012-093bb9ed": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "About societal bias in LLMs and RLHF; a shared word only."
+  },
+  "2501.09223v4-c0263-436b9003": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Prompt simplification methods; nothing on removing bias terms."
+  },
+  "2501.09223v4-c0247-3628c435": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Hard and soft prompts illustration; unrelated to bias terms in model layers."
+  },
+  "2501.09223v4-c0250-004df4e4": {
+   "grader_a": 0,
+   "grader_b": 0,
+   "grade": 0,
+   "rule": "agree",
+   "rationale": "Context distillation for simplified prompts; unrelated to bias term removal."
+  }
+ },
+ "q120": {
+  "2509.14956v2-c0002-d3d334ca": {
+   "grader_a": 1,
+   "grader_b": 1,
+   "grade": 1,
+   "rule": "agree",
+   "rationale": "Paper outline mentioning corpus label validation and evaluation sections; no corpus construction details or per-category attack counts."
+  }
+ }
+}

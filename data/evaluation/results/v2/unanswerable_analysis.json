@@ -1,0 +1,604 @@
+{
+  "dataset_version": "v2",
+  "dataset_semver": "2.0.0",
+  "dataset_file": "evaluation_dataset_v2.jsonl",
+  "dataset_sha256": "3de4e27c18e866531063f932e8035959126fb618dc52a450f7cb6baf2ac0340b",
+  "queries": 104,
+  "config": "hybrid_rerank",
+  "score": "raw cross-encoder relevance logit (uncalibrated)",
+  "n_unanswerable": 16,
+  "n_assessed": 16,
+  "unanswerable_top1": {
+    "n": 16,
+    "min": -2.5002,
+    "median": 1.6128,
+    "max": 4.947
+  },
+  "answerable_top1": {
+    "n": 88,
+    "min": -0.2913,
+    "median": 5.3201,
+    "max": 8.6931
+  },
+  "ranges_overlap": true,
+  "rows": [
+    {
+      "query_id": "q030",
+      "question": "How many GPU-hours were needed to pretrain Llama 3.1 405B?",
+      "category": "Large Language Models",
+      "top1_score": -0.2718,
+      "top5_scores": [
+        -0.2718,
+        -1.0429,
+        -1.2155,
+        -2.0279,
+        -2.2493
+      ],
+      "top5_chunk_ids": [
+        "2312.04556v2-c0015-05ed411c",
+        "2501.09223v4-c0085-20efb655",
+        "2312.04556v2-c0014-64689260",
+        "2501.15915v1-c0033-6b99db84",
+        "2412.15246v1-c0040-e780cd26"
+      ],
+      "top5_ai_grades": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The corpus lists Llama 3.1 405B's architecture and 15.6T training tokens (2501.09223 c85, c108) and gives 1.7M GPU hours only for LLaMA2 70B (2312.04556 c14); no passage gives GPU-hours for Llama 3.1 405B.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "Corpus gives Llama 3.1 405B's architecture and token count and GPU-hours only for other models (Llama 2 70B); no passage gives the requested figure. Partial evidence: related numbers, not the answer. Top-1 -0.27."
+      }
+    },
+    {
+      "query_id": "q031",
+      "question": "How do quantum computers speed up transformer attention?",
+      "category": "Deep Learning and Transformers",
+      "top1_score": -0.2381,
+      "top5_scores": [
+        -0.2381,
+        -0.6441,
+        -0.7253,
+        -0.73,
+        -1.8195
+      ],
+      "top5_chunk_ids": [
+        "2103.00112v3-c0004-d28c9c86",
+        "2307.05782v2-c0034-2ca18e61",
+        "2501.09223v4-c0363-3228d6ec",
+        "2107.02192v3-c0046-6d90e814",
+        "2309.12862v4-c0005-73fa0d2b"
+      ],
+      "top5_ai_grades": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "No paper in the corpus discusses quantum computing for attention; the only 'quantum' mentions are a Nobel Prize example in an agent trace (2605.30102 c67/c68).",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": false,
+        "genuinely_unanswerable": true,
+        "notes": "No passage discusses quantum computing for attention (only an unrelated 'quantum' mention in an agent trace). Top-5 are generic attention-efficiency chunks, all graded 0."
+      }
+    },
+    {
+      "query_id": "q032",
+      "question": "What differential privacy guarantee does CoRAG provide to participating clients?",
+      "category": "Retrieval-Augmented Generation",
+      "top1_score": 0.9113,
+      "top5_scores": [
+        0.9113,
+        0.8792,
+        -0.3297,
+        -0.7241,
+        -0.7897
+      ],
+      "top5_chunk_ids": [
+        "2504.01883v1-c0011-7c5ddd5a",
+        "2504.01883v1-c0010-487fb96b",
+        "2504.01883v1-c0004-69709522",
+        "2504.01883v1-c0003-92c75201",
+        "2504.01883v1-c0002-2e7993e1"
+      ],
+      "top5_ai_grades": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "'Differential privacy' does not occur anywhere in the corpus; the CoRAG paper (2504.01883) describes a collaborative passage store but gives no such guarantee.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": false,
+        "genuinely_unanswerable": true,
+        "notes": "'Differential privacy' does not occur in the corpus; CoRAG chunks describe the collaborative store only. Top-1 0.91 comes from topical CoRAG chunks."
+      }
+    },
+    {
+      "query_id": "q033",
+      "question": "What pass@1 score does TOOLMAKER achieve on HumanEval?",
+      "category": "AI Agents and Evaluation",
+      "top1_score": -2.5002,
+      "top5_scores": [
+        -2.5002,
+        -3.2151,
+        -3.5212,
+        -3.5276,
+        -3.9734
+      ],
+      "top5_chunk_ids": [
+        "2502.11705v2-c0021-25e5f5a4",
+        "2502.11705v2-c0024-f1d41849",
+        "2501.09223v4-c0474-02cd67fd",
+        "2502.11705v2-c0019-20723122",
+        "2502.11705v2-c0025-f0702d66"
+      ],
+      "top5_ai_grades": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "TOOLMAKER (2502.11705) is evaluated on TM-BENCH; HumanEval is not mentioned in the corpus (only generic 'code generation benchmarks' in related work).",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": false,
+        "genuinely_unanswerable": true,
+        "notes": "TOOLMAKER is evaluated on TM-BENCH; HumanEval is not in the corpus. Lowest top-1 score of all (-2.50)."
+      }
+    },
+    {
+      "query_id": "q046",
+      "question": "What task success rate did the CACA Agent obtain on a standard agent benchmark?",
+      "category": "AI Agents and Evaluation",
+      "top1_score": 0.5953,
+      "top5_scores": [
+        0.5953,
+        0.0215,
+        -0.8523,
+        -1.104,
+        -1.7783
+      ],
+      "top5_chunk_ids": [
+        "2202.08417v4-c0022-b0f3504a",
+        "2504.03524v2-c0017-037f0d5a",
+        "2403.15137v1-c0009-4d824d33",
+        "2410.13919v2-c0003-32d668a2",
+        "2605.30102v1-c0012-29e9a617"
+      ],
+      "top5_ai_grades": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The CACA Agent paper presents a system design (capabilities, workflow, tool broker) and contains no experiments or benchmark results, so no success rate is reported anywhere in the corpus.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": false,
+        "genuinely_unanswerable": true,
+        "notes": "No CACA chunk reports a benchmark success rate. The top-1 chunk (0.60) is from a different paper (retrieval-augmented RL) that defines 'success rate'; it matches on vocabulary, not on the CACA Agent. Distractor retrieved, not evidence."
+      }
+    },
+    {
+      "query_id": "q047",
+      "question": "What does it cost in US dollars to run the Sentinel Agent's LLM inspection over one million messages?",
+      "category": "AI Agents and Evaluation",
+      "top1_score": -1.4457,
+      "top5_scores": [
+        -1.4457,
+        -1.8267,
+        -2.116,
+        -2.5237,
+        -2.6868
+      ],
+      "top5_chunk_ids": [
+        "2509.14956v2-c0011-78377897",
+        "2509.14956v2-c0019-1847891a",
+        "2509.14956v2-c0009-553692a7",
+        "2509.14956v2-c0032-f7dad634",
+        "2610.29722v1-c0071-61b5dfc5"
+      ],
+      "top5_ai_grades": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The Sentinel Agents paper reports LLM inspection latency and detection quality, but no monetary cost or pricing figure for LLM inspection, so the cost cannot be answered from the corpus.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "Sentinel chunks give detection-experiment, latency and token information but no dollar cost per million messages; the top-1 chunk (-1.45) is the start of the Sentinel experimental-evaluation section. Two top-5 chunks graded 1 (related, not answering)."
+      }
+    },
+    {
+      "query_id": "q057",
+      "question": "How much carbon was emitted by the experiments in the LLM unlearning study?",
+      "category": "Large Language Models",
+      "top1_score": -0.5808,
+      "top5_scores": [
+        -0.5808,
+        -0.7158,
+        -1.3988,
+        -2.6432,
+        -2.7861
+      ],
+      "top5_chunk_ids": [
+        "2310.10683v2-c0012-ba64187f",
+        "2312.04556v2-c0015-05ed411c",
+        "2310.10683v2-c0026-cc6f4c37",
+        "2310.10683v2-c0036-534e5862",
+        "2310.10683v2-c0027-ea0554db"
+      ],
+      "top5_ai_grades": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The LLM unlearning paper reports GPU memory and relative time costs but no energy use or carbon emissions; there is no carbon figure anywhere in that paper.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "The unlearning study has no carbon/emissions figure; the top-1 chunk (-0.58) is a section on how LLM unlearning differs from classical unlearning. Another paper in the corpus (LLMs for Mathematicians) has a generic 'training costs and emissions' section, which is related but not about this study. Four top-5 chunks graded 1."
+      }
+    },
+    {
+      "query_id": "q058",
+      "question": "Which hardware accelerators were used to run the OPRO prompt-optimization experiments?",
+      "category": "Large Language Models",
+      "top1_score": 2.6011,
+      "top5_scores": [
+        2.6011,
+        1.0492,
+        0.2754,
+        -0.5835,
+        -0.6116
+      ],
+      "top5_chunk_ids": [
+        "2309.03409v3-c0019-888dff50",
+        "2309.03409v3-c0043-3f161fc1",
+        "2309.03409v3-c0042-05beee14",
+        "2309.03409v3-c0044-6cf1e2d4",
+        "2309.03409v3-c0016-e70f2643"
+      ],
+      "top5_ai_grades": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The OPRO paper describes models and benchmarks but does not state the GPUs, TPUs or other hardware used for its experiments.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "OPRO chunks describe the optimizer and scorer LLMs and the experiments but name no hardware accelerators; top-1 (2.60) is the start of the prompt-optimization experiments section (graded 1: it concerns the experiments, not the hardware)."
+      }
+    },
+    {
+      "query_id": "q066",
+      "question": "What top-5 recall does Parametric RAG achieve on the Natural Questions benchmark?",
+      "category": "Retrieval-Augmented Generation",
+      "top1_score": 1.6128,
+      "top5_scores": [
+        1.6128,
+        1.1025,
+        0.3085,
+        -0.4541,
+        -0.5644
+      ],
+      "top5_chunk_ids": [
+        "2504.01883v1-c0020-f3be0a5f",
+        "2501.15915v1-c0026-b45128ae",
+        "2501.15915v1-c0001-3a927471",
+        "2504.01883v1-c0023-19cdeaf8",
+        "2501.15915v1-c0018-a0ac8689"
+      ],
+      "top5_ai_grades": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The Parametric RAG paper evaluates on multi-hop and open-domain QA datasets but does not report results on Natural Questions, and it reports no retrieval recall figure for it.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "Parametric RAG reports F1 on 2Wiki, HotpotQA, PopQA and CWQ; no Natural Questions and no recall metric. The top-1 chunk (1.61) is actually from the CoRAG paper (pretraining on Common Crawl), i.e. not even the right paper."
+      }
+    },
+    {
+      "query_id": "q067",
+      "question": "How many milliseconds does RALC's post-hoc calibration add to each LLM response?",
+      "category": "Retrieval-Augmented Generation",
+      "top1_score": 1.6537,
+      "top5_scores": [
+        1.6537,
+        1.0611,
+        0.5758,
+        0.5383,
+        -0.1962
+      ],
+      "top5_chunk_ids": [
+        "2605.19344v2-c0014-b333b284",
+        "2605.19344v2-c0017-382a357d",
+        "2605.19344v2-c0018-7907e17f",
+        "2605.19344v2-c0053-f3d413f3",
+        "2605.19344v2-c0065-a485e602"
+      ],
+      "top5_ai_grades": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The RALC paper evaluates calibration quality and faithfulness but reports no latency or runtime overhead of the calibration pipeline.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "RALC chunks report calibration changes (ECE, Faithfulness Divergence) but no per-response millisecond cost. Top-1 (1.65) is the calibration-results figure chunk: on topic, no latency."
+      }
+    },
+    {
+      "query_id": "q076",
+      "question": "What top-1 accuracy does DINT Transformer achieve on ImageNet classification?",
+      "category": "Deep Learning and Transformers",
+      "top1_score": 4.7367,
+      "top5_scores": [
+        4.7367,
+        4.4416,
+        4.3429,
+        3.688,
+        3.2958
+      ],
+      "top5_chunk_ids": [
+        "2107.02192v3-c0027-3eb97afe",
+        "2501.17486v1-c0009-a2d6b835",
+        "2107.02192v3-c0052-7bf7f1cb",
+        "2107.02192v3-c0000-44990442",
+        "2501.17486v1-c0012-2ae383b8"
+      ],
+      "top5_ai_grades": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "DINT Transformer is evaluated only on language modelling, key information retrieval and in-context learning; the paper contains no image-classification experiment or ImageNet result.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "The DINT paper reports language-modelling and downstream results; a keyword scan finds no ImageNet result in it. Top-1 (4.74) and all top-5 are ImageNet top-1 accuracy tables from the Long-Short Transformer paper (graded 0 for this question): the score rewards matching 'ImageNet top-1 accuracy', not the right model."
+      }
+    },
+    {
+      "query_id": "q077",
+      "question": "How much energy in kilowatt-hours did training the Long-Short Transformer consume?",
+      "category": "Deep Learning and Transformers",
+      "top1_score": 0.2553,
+      "top5_scores": [
+        0.2553,
+        -0.8795,
+        -3.5571,
+        -4.5135,
+        -5.6143
+      ],
+      "top5_chunk_ids": [
+        "2312.04556v2-c0015-05ed411c",
+        "2107.02192v3-c0051-b2fbc17a",
+        "2107.02192v3-c0040-ec30b362",
+        "2107.02192v3-c0000-44990442",
+        "2103.00112v3-c0011-13073b4f"
+      ],
+      "top5_ai_grades": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The Long-Short Transformer paper reports parameters, memory, FLOPs and V100 latency, but no energy or power consumption figure.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "No kWh figure for Long-Short Transformer. Top-1 (0.26) is the 'Training Costs and Emissions' section of a different paper (LLMs for Mathematicians, graded 1): related topic, wrong subject."
+      }
+    },
+    {
+      "query_id": "q088",
+      "question": "Which quantum computing algorithms does the Introduction to Machine Learning textbook cover for kernel methods?",
+      "category": "Machine Learning",
+      "top1_score": 1.8658,
+      "top5_scores": [
+        1.8658,
+        1.6486,
+        0.6253,
+        -1.1877,
+        -1.4185
+      ],
+      "top5_chunk_ids": [
+        "2409.02668v2-c1043-d6d0c5db",
+        "2409.02668v2-c0034-eebf6ebb",
+        "1908.00868v2-c0000-e5911a5f",
+        "2409.02668v2-c1052-060035f5",
+        "2409.02668v2-c0245-ab677c1d"
+      ],
+      "top5_ai_grades": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The textbook covers kernel methods classically (RKHS, SVM) and never mentions quantum computing; a corpus-wide keyword scan for quantum computing finds no match.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": false,
+        "genuinely_unanswerable": true,
+        "notes": "Replacement for the earlier GPT-4 parameter question (the corpus has a GPT-4 parameter table in lecture notes, so that question was ambiguous and was replaced). Quantum computing has zero keyword matches across the corpus; retrieved chunks are classical kernel methods (graded 0-1)."
+      }
+    },
+    {
+      "query_id": "q089",
+      "question": "What wall-clock training time did the Personalized Online Super Learner need on a GPU?",
+      "category": "Machine Learning",
+      "top1_score": 2.1861,
+      "top5_scores": [
+        2.1861,
+        1.1347,
+        0.9227,
+        0.9018,
+        0.5865
+      ],
+      "top5_chunk_ids": [
+        "2109.10452v1-c0028-fbbf9522",
+        "2109.10452v1-c0043-0b0928f7",
+        "2109.10452v1-c0047-9406c5eb",
+        "2109.10452v1-c0005-80eb07d3",
+        "2109.10452v1-c0022-c1268180"
+      ],
+      "top5_ai_grades": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The POSL paper evaluates predictive performance in simulations and does not report wall-clock time, GPU use or computational runtime.",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "POSL chunks describe practical considerations and simulations; no wall-clock time or GPU use. Top-1 (2.19) is the 'practical considerations' section (graded 1)."
+      }
+    },
+    {
+      "query_id": "q099",
+      "question": "What query latency does xPRT achieve compared with BM25 at retrieval time?",
+      "category": "NLP and Information Retrieval",
+      "top1_score": 4.947,
+      "top5_scores": [
+        4.947,
+        1.0079,
+        0.3494,
+        0.303,
+        -0.1822
+      ],
+      "top5_chunk_ids": [
+        "2610.29722v1-c0187-290be0d3",
+        "2610.29722v1-c0060-d0b4ef35",
+        "2503.17507v1-c0000-41c82ac1",
+        "2610.29722v1-c0186-d3f21272",
+        "2610.29722v1-c0226-d2f96535"
+      ],
+      "top5_ai_grades": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The xPRT paper trains and evaluates the encoder on retrieval quality and analyses objective optima; it reports no query latency, throughput or timing comparison against BM25 (keyword scan for latency/QPS finds nothing in that paper).",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": true,
+        "genuinely_unanswerable": true,
+        "notes": "xPRT chunks report retrieval quality and ablations; no latency or throughput. The highest unanswerable top-1 (4.95) is a latency-overhead-vs-BM25 table from a different paper (RAG compositionality, graded 0): the cross-encoder rewards the 'latency/BM25' wording, and a generator could mistake it for an answer."
+      }
+    },
+    {
+      "query_id": "q100",
+      "question": "Which non-English languages does the math information retrieval study evaluate its formula search models on?",
+      "category": "NLP and Information Retrieval",
+      "top1_score": 2.0857,
+      "top5_scores": [
+        2.0857,
+        1.6704,
+        1.2439,
+        0.4096,
+        -0.8134
+      ],
+      "top5_chunk_ids": [
+        "2203.11163v2-c0000-b64687d4",
+        "2203.11163v2-c0026-53c7673f",
+        "2203.11163v2-c0025-9c4dcddd",
+        "2203.11163v2-c0028-f4b14730",
+        "2203.11163v2-c0004-b43aeb5d"
+      ],
+      "top5_ai_grades": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ai_judged_relevant_in_top5": 0,
+      "unanswerable_reason": "The math IR study uses NTCIR-12 Wiki-Formula and ARQMath-2, which are English; the paper does not evaluate other languages (keyword scan for multilingual / specific languages finds nothing).",
+      "assessment": {
+        "answers_question": false,
+        "partial_evidence": false,
+        "genuinely_unanswerable": true,
+        "notes": "The math IR study evaluates on NTCIR-12 and ARQMath-2 (English); no other languages. Top-1 (2.09) is the paper's title/abstract chunk (graded 1)."
+      }
+    }
+  ],
+  "questions_needing_relabel": [],
+  "partial_evidence": [
+    "q030",
+    "q047",
+    "q057",
+    "q058",
+    "q066",
+    "q067",
+    "q076",
+    "q077",
+    "q089",
+    "q099"
+  ],
+  "caveats": [
+    "No rejection threshold is proposed: the score ranges overlap and the scores are not calibrated probabilities.",
+    "Assessments are AI analysis of the retrieved chunks, not human-validated.",
+    "A question that is unanswerable for the corpus can still retrieve topically close chunks; a high score is not evidence of an answer."
+  ]
+}

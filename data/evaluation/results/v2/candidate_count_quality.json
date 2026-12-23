@@ -1,0 +1,47 @@
+{
+  "dataset_version": "v2",
+  "dataset_semver": "2.0.0",
+  "dataset_file": "evaluation_dataset_v2.jsonl",
+  "dataset_sha256": "3de4e27c18e866531063f932e8035959126fb618dc52a450f7cb6baf2ac0340b",
+  "queries": 104,
+  "label_source": "ai (not human-validated)",
+  "by_candidate_count": {
+    "50": {
+      "queries": 88,
+      "ndcg@5": 0.799576,
+      "precision@5": 0.506818,
+      "recall@5": 0.767133,
+      "mrr": 0.917992,
+      "ndcg@10": 0.831854,
+      "mean_top5_overlap_with_50": 1.0
+    },
+    "30": {
+      "queries": 88,
+      "ndcg@5": 0.800371,
+      "precision@5": 0.504545,
+      "recall@5": 0.764292,
+      "mrr": 0.917992,
+      "ndcg@10": 0.833414,
+      "mean_top5_overlap_with_50": 0.9808
+    },
+    "20": {
+      "queries": 88,
+      "ndcg@5": 0.803449,
+      "precision@5": 0.506818,
+      "recall@5": 0.770542,
+      "mrr": 0.917992,
+      "ndcg@10": 0.835249,
+      "mean_top5_overlap_with_50": 0.9538
+    },
+    "10": {
+      "queries": 88,
+      "ndcg@5": 0.796035,
+      "precision@5": 0.502273,
+      "recall@5": 0.759665,
+      "mrr": 0.919823,
+      "ndcg@10": 0.828706,
+      "mean_top5_overlap_with_50": 0.8462
+    }
+  },
+  "note": "derived offline from full-run cross-encoder scores; ranks 6-10 contain unjudged chunks, so @10 is a lower bound"
+}

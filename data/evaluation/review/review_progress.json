@@ -1,0 +1,37 @@
+{
+  "status": "not_started",
+  "queue_items": 1793,
+  "queries": 104,
+  "required_items": 1790,
+  "human_reviewed_items": 0,
+  "pending_items": 1793,
+  "required_reviewed": 0,
+  "required_pending": 1790,
+  "items_with_ai_grade_reviewed": 0,
+  "items_without_ai_grade_reviewed": 0,
+  "grade_changes_vs_ai": 0,
+  "tiers": {
+    "T1": {
+      "total": 928,
+      "reviewed": 0
+    },
+    "T2": {
+      "total": 830,
+      "reviewed": 0
+    },
+    "T3": {
+      "total": 35,
+      "reviewed": 0
+    },
+    "orphan": {
+      "total": 0,
+      "reviewed": 0
+    }
+  },
+  "fully_human_reviewed_queries": [],
+  "partially_reviewed_queries": [],
+  "agreement_ai_vs_human": {
+    "n": 0
+  },
+  "note": "AI grades are not ground truth; a row is human-reviewed only when the ledger has a reviewed record with a named reviewer."
+}

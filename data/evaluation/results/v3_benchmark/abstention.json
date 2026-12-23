@@ -1,0 +1,388 @@
+{
+ "banner": "AI-annotated, seed-anchored evaluation; no human validation.",
+ "definition": {
+  "answered": "top-1 score >= tau",
+  "correct_abstention_rate": "abstained unanswerable / unanswerable",
+  "false_answer_rate": "answered unanswerable / unanswerable",
+  "false_abstention_rate": "abstained answerable / answerable",
+  "unsupported_answer_rate": "answered questions whose top-5 holds no chunk with grade >= 2, / answered questions"
+ },
+ "calibrated_on_this_set": true,
+ "per_config": {
+  "bm25": {
+   "score_type": "bm25",
+   "auroc_answerable_vs_unanswerable": 0.765753,
+   "never_abstain": {
+    "primary": {
+     "tau": null,
+     "correct_abstention_rate": 0.0,
+     "false_answer_rate": 1.0,
+     "false_abstention_rate": 0.0,
+     "answered_questions": 120,
+     "unsupported_answer_rate": 0.216667,
+     "unsupported_answers": 26,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.216667,
+     "unsupported_answers": 26,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "retain90": {
+    "primary": {
+     "tau": 22.9273,
+     "correct_abstention_rate": 0.380952,
+     "false_answer_rate": 0.619048,
+     "false_abstention_rate": 0.090909,
+     "answered_questions": 103,
+     "unsupported_answer_rate": 0.165049,
+     "unsupported_answers": 17,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.165049,
+     "unsupported_answers": 17,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "youden": {
+    "primary": {
+     "tau": 25.9813,
+     "correct_abstention_rate": 0.619048,
+     "false_answer_rate": 0.380952,
+     "false_abstention_rate": 0.171717,
+     "answered_questions": 90,
+     "unsupported_answer_rate": 0.122222,
+     "unsupported_answers": 11,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.122222,
+     "unsupported_answers": 11,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "top1_scores": {
+    "answerable": {
+     "n": 99,
+     "min": 15.1656,
+     "median": 35.369,
+     "max": 94.1347
+    },
+    "unanswerable": {
+     "n": 21,
+     "min": 12.6598,
+     "median": 24.1964,
+     "max": 41.0094
+    }
+   }
+  },
+  "dense": {
+   "score_type": "cosine",
+   "auroc_answerable_vs_unanswerable": 0.842713,
+   "never_abstain": {
+    "primary": {
+     "tau": null,
+     "correct_abstention_rate": 0.0,
+     "false_answer_rate": 1.0,
+     "false_abstention_rate": 0.0,
+     "answered_questions": 120,
+     "unsupported_answer_rate": 0.241667,
+     "unsupported_answers": 29,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.241667,
+     "unsupported_answers": 29,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "retain90": {
+    "primary": {
+     "tau": 0.7469,
+     "correct_abstention_rate": 0.47619,
+     "false_answer_rate": 0.52381,
+     "false_abstention_rate": 0.090909,
+     "answered_questions": 101,
+     "unsupported_answer_rate": 0.158416,
+     "unsupported_answers": 16,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.158416,
+     "unsupported_answers": 16,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "youden": {
+    "primary": {
+     "tau": 0.777,
+     "correct_abstention_rate": 0.761905,
+     "false_answer_rate": 0.238095,
+     "false_abstention_rate": 0.222222,
+     "answered_questions": 82,
+     "unsupported_answer_rate": 0.109756,
+     "unsupported_answers": 9,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.109756,
+     "unsupported_answers": 9,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "top1_scores": {
+    "answerable": {
+     "n": 99,
+     "min": 0.7003,
+     "median": 0.8234,
+     "max": 0.9066
+    },
+    "unanswerable": {
+     "n": 21,
+     "min": 0.6655,
+     "median": 0.7494,
+     "max": 0.8375
+    }
+   }
+  },
+  "hybrid": {
+   "score_type": "rrf",
+   "auroc_answerable_vs_unanswerable": 0.64911,
+   "never_abstain": {
+    "primary": {
+     "tau": null,
+     "correct_abstention_rate": 0.0,
+     "false_answer_rate": 1.0,
+     "false_abstention_rate": 0.0,
+     "answered_questions": 120,
+     "unsupported_answer_rate": 0.191667,
+     "unsupported_answers": 23,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.191667,
+     "unsupported_answers": 23,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "retain90": {
+    "primary": {
+     "tau": 0.032,
+     "correct_abstention_rate": 0.428571,
+     "false_answer_rate": 0.571429,
+     "false_abstention_rate": 0.070707,
+     "answered_questions": 104,
+     "unsupported_answer_rate": 0.134615,
+     "unsupported_answers": 14,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.134615,
+     "unsupported_answers": 14,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "youden": {
+    "primary": {
+     "tau": 0.0323,
+     "correct_abstention_rate": 0.571429,
+     "false_answer_rate": 0.428571,
+     "false_abstention_rate": 0.151515,
+     "answered_questions": 93,
+     "unsupported_answer_rate": 0.11828,
+     "unsupported_answers": 11,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.11828,
+     "unsupported_answers": 11,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "top1_scores": {
+    "answerable": {
+     "n": 99,
+     "min": 0.0296,
+     "median": 0.0325,
+     "max": 0.0328
+    },
+    "unanswerable": {
+     "n": 21,
+     "min": 0.031,
+     "median": 0.0323,
+     "max": 0.0328
+    }
+   }
+  },
+  "hybrid_rerank": {
+   "score_type": "cross_encoder_logit",
+   "auroc_answerable_vs_unanswerable": 0.896104,
+   "never_abstain": {
+    "primary": {
+     "tau": null,
+     "correct_abstention_rate": 0.0,
+     "false_answer_rate": 1.0,
+     "false_abstention_rate": 0.0,
+     "answered_questions": 120,
+     "unsupported_answer_rate": 0.191667,
+     "unsupported_answers": 23,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.191667,
+     "unsupported_answers": 23,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "retain90": {
+    "primary": {
+     "tau": 2.377,
+     "correct_abstention_rate": 0.714286,
+     "false_answer_rate": 0.285714,
+     "false_abstention_rate": 0.090909,
+     "answered_questions": 96,
+     "unsupported_answer_rate": 0.072917,
+     "unsupported_answers": 7,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.072917,
+     "unsupported_answers": 7,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "youden": {
+    "primary": {
+     "tau": 2.7372,
+     "correct_abstention_rate": 0.809524,
+     "false_answer_rate": 0.190476,
+     "false_abstention_rate": 0.131313,
+     "answered_questions": 90,
+     "unsupported_answer_rate": 0.055556,
+     "unsupported_answers": 5,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.055556,
+     "unsupported_answers": 5,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "top1_scores": {
+    "answerable": {
+     "n": 99,
+     "min": -0.2913,
+     "median": 5.1251,
+     "max": 8.6931
+    },
+    "unanswerable": {
+     "n": 21,
+     "min": -2.5002,
+     "median": 1.6128,
+     "max": 4.947
+    }
+   }
+  },
+  "hybrid_rerank_filter": {
+   "score_type": "cross_encoder_logit",
+   "auroc_answerable_vs_unanswerable": 0.896104,
+   "never_abstain": {
+    "primary": {
+     "tau": null,
+     "correct_abstention_rate": 0.0,
+     "false_answer_rate": 1.0,
+     "false_abstention_rate": 0.0,
+     "answered_questions": 120,
+     "unsupported_answer_rate": 0.191667,
+     "unsupported_answers": 23,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.191667,
+     "unsupported_answers": 23,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "retain90": {
+    "primary": {
+     "tau": 2.377,
+     "correct_abstention_rate": 0.714286,
+     "false_answer_rate": 0.285714,
+     "false_abstention_rate": 0.090909,
+     "answered_questions": 96,
+     "unsupported_answer_rate": 0.072917,
+     "unsupported_answers": 7,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.072917,
+     "unsupported_answers": 7,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "youden": {
+    "primary": {
+     "tau": 2.7372,
+     "correct_abstention_rate": 0.809524,
+     "false_answer_rate": 0.190476,
+     "false_abstention_rate": 0.131313,
+     "answered_questions": 90,
+     "unsupported_answer_rate": 0.055556,
+     "unsupported_answers": 5,
+     "unjudged_chunks_in_top5_of_answered": 0,
+     "n_answerable": 99,
+     "n_unanswerable": 21
+    },
+    "no_seed": {
+     "unsupported_answer_rate": 0.055556,
+     "unsupported_answers": 5,
+     "unjudged_chunks_in_top5_of_answered": 0
+    }
+   },
+   "top1_scores": {
+    "answerable": {
+     "n": 99,
+     "min": -0.2913,
+     "median": 5.1251,
+     "max": 8.6931
+    },
+    "unanswerable": {
+     "n": 21,
+     "min": -2.5002,
+     "median": 1.6128,
+     "max": 4.947
+    }
+   }
+  }
+ }
+}

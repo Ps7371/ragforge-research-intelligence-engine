@@ -1,0 +1,362 @@
+{
+ "q003": {
+  "2406.00030v1-c0010-721b36db": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "B3_minmax_0.5",
+   "F1_metadata_only",
+   "F2_metadata_unless_overview",
+   "minilm_p20",
+   "minilm_p30"
+  ],
+  "2406.00030v1-c0028-e39c8c58": [
+   "B1_rrf_1to1",
+   "B3_minmax_0.5"
+  ]
+ },
+ "q012": {
+  "2402.11035v3-c0006-2c70567c": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "minilm_p20"
+  ]
+ },
+ "q015": {
+  "2612.18472v1-c0004-1fcad927": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "minilm_p20",
+   "minilm_p30"
+  ]
+ },
+ "q024": {
+  "2312.03815v2-c0044-f0a987ae": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "B3_minmax_0.5",
+   "minilm_p20"
+  ]
+ },
+ "q042": {
+  "2502.11705v2-c0000-77e15301": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "B3_minmax_0.5",
+   "minilm_p20",
+   "minilm_p30"
+  ]
+ },
+ "q045": {
+  "2509.14956v2-c0000-c382869c": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "B3_minmax_0.5",
+   "minilm_p20"
+  ]
+ },
+ "q049": {
+  "2501.09223v4-c0291-cb63df8b": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "minilm_p20"
+  ]
+ },
+ "q052": {
+  "2307.05782v2-c0050-dd0835b6": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "B3_minmax_0.5",
+   "minilm_p20",
+   "minilm_p30",
+   "bge_p50"
+  ],
+  "2311.09410v4-c0005-ed3d0e26": [
+   "minilm_p20"
+  ],
+  "2501.09223v4-c0129-a925f591": [
+   "bge_p50"
+  ]
+ },
+ "q061": {
+  "2605.19344v2-c0018-7907e17f": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "B3_minmax_0.5"
+  ]
+ },
+ "q091": {
+  "2109.08133v1-c0004-cfaa431d": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2",
+   "B3_minmax_0.5",
+   "minilm_p20",
+   "minilm_p30"
+  ],
+  "1407.5416v1-c0003-5627788c": [
+   "minilm_p20",
+   "minilm_p30"
+  ]
+ },
+ "q094": {
+  "2203.11163v2-c0024-cdd05680": [
+   "B1_rrf_1to1",
+   "B3_minmax_0.5"
+  ],
+  "2203.11163v2-c0007-24837c80": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview",
+   "minilm_p30"
+  ],
+  "2203.11163v2-c0011-e1ab09d4": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview",
+   "minilm_p20"
+  ]
+ },
+ "q096": {
+  "2503.17507v1-c0008-47387f76": [
+   "B1_rrf_1to1",
+   "B2_rrf_1to2"
+  ],
+  "2503.17507v1-c0007-050e3f6f": [
+   "B3_minmax_0.5"
+  ],
+  "2402.11035v3-c0014-cb97bfc3": [
+   "minilm_p20"
+  ]
+ },
+ "q005": {
+  "2310.10683v2-c0015-cd2b2244": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q014": {
+  "2109.08133v1-c0003-5a1c0bc3": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview",
+   "minilm_p20"
+  ]
+ },
+ "q016": {
+  "2203.11163v2-c0021-db69842e": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q017": {
+  "1901.03415v2-c0067-def88380": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q020": {
+  "2103.00112v3-c0003-82a2b7b2": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q029": {
+  "2501.15915v1-c0018-a0ac8689": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview",
+   "minilm_p20",
+   "minilm_p30"
+  ]
+ },
+ "q043": {
+  "2312.03815v2-c0054-7333e470": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q060": {
+  "2501.09223v4-c0256-23e009c3": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ],
+  "2501.09223v4-c0245-f83619ad": [
+   "minilm_p20"
+  ]
+ },
+ "q064": {
+  "2501.15915v1-c0024-8b63ca1a": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q068": {
+  "2501.17486v1-c0005-35ee4e8b": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q087": {
+  "2007.14870v2-c0004-8eb09660": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview",
+   "minilm_p20",
+   "minilm_p30"
+  ]
+ },
+ "q098": {
+  "2402.11035v3-c0010-43e4e56b": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview",
+   "minilm_p20"
+  ]
+ },
+ "q101": {
+  "2504.01883v1-c0028-014335c7": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q102": {
+  "2103.00112v3-c0003-82a2b7b2": [
+   "F1_metadata_only",
+   "F2_metadata_unless_overview"
+  ]
+ },
+ "q009": {
+  "2504.03524v2-c0018-a85edbb2": [
+   "minilm_p20"
+  ]
+ },
+ "q041": {
+  "2312.03815v2-c0037-b9616f47": [
+   "minilm_p20"
+  ],
+  "2306.03314v1-c0003-0b0dbd35": [
+   "bge_p50"
+  ]
+ },
+ "q048": {
+  "2612.18472v1-c0027-226d2c77": [
+   "minilm_p20"
+  ],
+  "2612.18472v1-c0089-9c27232f": [
+   "minilm_p30"
+  ]
+ },
+ "q053": {
+  "1908.04211v4-c0014-c40e3651": [
+   "minilm_p20"
+  ]
+ },
+ "q069": {
+  "2307.05782v2-c0014-84231b34": [
+   "minilm_p20"
+  ]
+ },
+ "q074": {
+  "2309.12862v4-c0012-180aa48c": [
+   "minilm_p20"
+  ],
+  "2506.17671v2-c0007-34480819": [
+   "minilm_p30"
+  ]
+ },
+ "q079": {
+  "2006.00123v1-c0006-4e83fc87": [
+   "minilm_p20",
+   "minilm_p30"
+  ],
+  "2502.11705v2-c0019-20723122": [
+   "minilm_p30"
+  ]
+ },
+ "q082": {
+  "1901.03415v2-c0024-8811fd43": [
+   "minilm_p20",
+   "minilm_p30"
+  ]
+ },
+ "q106": {
+  "2406.13138v2-c0012-093bb9ed": [
+   "minilm_p20"
+  ],
+  "2406.13138v2-c0033-c1e202c5": [
+   "bge_p50"
+  ],
+  "2501.09223v4-c0250-004df4e4": [
+   "bge_p50"
+  ],
+  "2501.09223v4-c0263-436b9003": [
+   "bge_p50"
+  ],
+  "2501.09223v4-c0247-3628c435": [
+   "bge_p50"
+  ]
+ },
+ "q120": {
+  "2509.14956v2-c0002-d3d334ca": [
+   "minilm_p20"
+  ]
+ },
+ "q028": {
+  "2501.09223v4-c0143-94893bcd": [
+   "minilm_p30"
+  ]
+ },
+ "q085": {
+  "2409.02668v2-c0061-fd3af52f": [
+   "minilm_p30"
+  ]
+ },
+ "q001": {
+  "2501.09223v4-c0133-77990eba": [
+   "bge_p50"
+  ],
+  "2605.30102v1-c0041-95d00566": [
+   "bge_p50"
+  ],
+  "2501.09223v4-c0260-1e17b75a": [
+   "bge_p50"
+  ],
+  "2501.09223v4-c0369-dc1d31ff": [
+   "bge_p50"
+  ]
+ },
+ "q019": {
+  "2506.17671v2-c0006-a69e3ce0": [
+   "bge_p50"
+  ],
+  "2103.00112v3-c0002-1765673c": [
+   "bge_p50"
+  ],
+  "2107.02192v3-c0002-c1f8761e": [
+   "bge_p50"
+  ],
+  "2107.02192v3-c0010-61cce232": [
+   "bge_p50"
+  ],
+  "2501.09223v4-c0142-92b37e11": [
+   "bge_p50"
+  ]
+ },
+ "q062": {
+  "2610.16440v1-c0001-aaae438c": [
+   "bge_p50"
+  ],
+  "2610.16440v1-c0011-bfe61b75": [
+   "bge_p50"
+  ],
+  "2610.16440v1-c0009-174a11e0": [
+   "bge_p50"
+  ]
+ },
+ "q084": {
+  "2409.02668v2-c0533-183fc837": [
+   "bge_p50"
+  ],
+  "2409.02668v2-c0461-79dfb3eb": [
+   "bge_p50"
+  ]
+ },
+ "q095": {
+  "2612.18472v1-c0000-dbd85bde": [
+   "bge_p50"
+  ]
+ }
+}

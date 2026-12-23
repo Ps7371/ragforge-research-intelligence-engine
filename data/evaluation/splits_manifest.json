@@ -1,0 +1,49 @@
+{
+  "splits_manifest_version": 1,
+  "written_at": "2026-12-20T05:27:29+00:00",
+  "development": {
+    "dataset_version": "v3",
+    "dataset_semver": "3.0.0",
+    "dataset_file": "evaluation_dataset_v3.jsonl",
+    "sha256": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6",
+    "queries": 120,
+    "query_ids_sha256": "011b94a19a8482b1cb7ebea8412fbac557a36640ce7b9cd259b5d8a3914657da",
+    "role": "all tuning, error analysis and experiment selection",
+    "seen_by_phase12_analysis": 104
+  },
+  "sealed_test": {
+    "dataset_file": "final_test_v1.jsonl",
+    "sha256": "f245b6af0d62206be39cd4406319bbe3693dfea70dffd2dc22ffe368324cfe02",
+    "query_ids_sha256": "9d887981968f0306cba074d804a52805867605bfcea414b88b3b943660e48425",
+    "queries": 72,
+    "sealed_at": "2026-12-20T05:12:32+00:00",
+    "role": "one-time final evaluation in Stage 6; never used for tuning",
+    "label_policy": {
+      "banner": "AI-annotated, seed-anchored evaluation; no human validation.",
+      "seed_labels": {
+        "source": "seed_chunk_review",
+        "count": 65,
+        "preserved_unchanged": true,
+        "in_primary_metrics": true,
+        "note": "provisional AI author labels, written by the question's author; not human validated"
+      },
+      "pooled_grades": {
+        "file": "sealed_test/pooling/ai_pooled_grades.json",
+        "sha256": "45761a95b388ff81bf84220ee9afc1935b5e04d55f45c35cfea922746d4a75e2",
+        "kind": "blind AI grades of the full depth-10 pool of five configurations, seed chunks included as second opinions"
+      },
+      "views": {
+        "primary": "seed grade where present, else pooled, else keyword (a seed label is never replaced)",
+        "no_seed": "pooled only; seed-only chunks are unjudged (sensitivity analysis)"
+      },
+      "unjudged_chunks": "never graded 0; reported through judged coverage@K",
+      "human_reviewed_judgments": 0,
+      "metrics_before_stage6": "none computed (labels, rankings and coverage only)"
+    }
+  },
+  "rules": [
+    "development and sealed sets share no query id and no near-duplicate question",
+    "no sealed metric is computed before Stage 6",
+    "sealed access is logged in sealed_access_log.jsonl"
+  ]
+}

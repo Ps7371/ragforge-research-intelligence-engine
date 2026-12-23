@@ -1,0 +1,17 @@
+{
+ "q014": {
+  "cause": "relevant_chunk_demoted",
+  "label_or_retrieval": "retrieval behaviour (labels look sound)",
+  "explanation": "Two relevant chunks left the top 5: c0005 (grade 3, hybrid rank 4, cross-encoder rank 12) and c0008 (grade 2, hybrid 5, cross-encoder 17). c0005 opens with the loss equations (eqs. 4-5) and then defines 'Proposed: Collective Self-KD', c0008 is a short technical note; the MS MARCO cross-encoder scored them below the prose introduction c0001 (4.34), the abstract and two general chunks, and below a chunk from a different paper (CoRAG, grade 0) that matched on 'collective'/'low-resource' vocabulary. Rank-1 c0001 is graded 1 (introduces the incomplete-label problem and has Table 1 naming 'Collective Self-KD'); it could deserve a 2 from a human, which would soften but not remove the drop. The answer-bearing chunks are formula-heavy mid-document chunks, a known weak spot for a cross-encoder trained on short web passages. Not a label error as far as the chunk text shows."
+ },
+ "q022": {
+  "cause": "weak_relevance_judgment",
+  "label_or_retrieval": "mostly the label (Phase 11 grade 0 looks too low) plus a marginal reordering",
+  "explanation": "Only one chunk changed: c0006 (grade 3, a figure-caption chunk) fell from hybrid rank 5 to cross-encoder rank 6 (score 2.53 vs 2.66) and c0032 entered the top 5. c0032 opens with 'we investigate whether the model incorporates a bottleneck with a limited capacity to regulate the information flow passing through the workspace' and lists bottleneck sizes and memory slots; a grade of 0 ('does not address the question') is hard to defend for a question about how the workspace bottleneck is used, 1 or 2 is more plausible. With c0032 at grade 1-2 the reranked list loses little or nothing. The 0.20 P@5 drop therefore rests on a doubtful label and a 0.13 score gap."
+ },
+ "q002": {
+  "cause": "other",
+  "label_or_retrieval": "retrieval miss shared by every method; the nDCG drop is a 2-vs-3 ordering swap",
+  "explanation": "The chunk that literally says 'the meta-prompt contains the following two essential parts' (c0006, grade 3) sits at hybrid rank 15 and cross-encoder rank 14 (score -3.96): neither stage surfaces it, because it starts with a section on desirables and the sentence is mid-chunk. Within the top 5 the reranker only swapped c0004 (grade 2: defines the meta-prompt, shows Figure 3) above c0005 (grade 3: overview), and c0012 (a TSP experiment chunk mentioning 'the meta-prompt in Figure 20', hybrid rank 35, grade 0) entered at rank 4 where hybrid had another grade-0 chunk, so P@5 and R@5 are unchanged. The measured loss (nDCG@5 0.739 to 0.637) is a swap between a grade-2 and a grade-3 chunk, i.e. sensitive to a one-level grade difference; the real problem is the missed answer chunk."
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "protected_files": {
+  "checked": 14,
+  "matching": 14,
+  "mismatching": []
+ },
+ "phase11_archive": {
+  "checked": 9,
+  "matching": 9,
+  "mismatching": []
+ },
+ "datasets": {
+  "manifest_problems": [],
+  "v1_sha256": "02de8c3b776b6f94f9ca753b59aef3cfc2993617ccd8ae586556cd7ba6347dae",
+  "v2_sha256": "3de4e27c18e866531063f932e8035959126fb618dc52a450f7cb6baf2ac0340b",
+  "v3_sha256": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6",
+  "v1_equals_phase11_archive": true,
+  "v2_is_exact_prefix_of_v3": true,
+  "v1_v2_v3_start": [
+   "02de8c3b",
+   "3de4e27c",
+   "6bb05636"
+  ]
+ },
+ "embeddings": {
+  "matrix_sha256": "0962cdf8f7a34ed804e384a6ab05943d23d298cf90b7d97693f2888d2562c65d",
+  "matrix_matches_manifest": true,
+  "map_sha256": "c75ec28399087cadd95d18a3c8fb111b5980944f4a0b19c0f40df8c55534ea35",
+  "map_matches_manifest": true,
+  "chunks_sha256": "0447bf5ad312d41ca4c9dc3c175f5d3e1013ff3636994809947f1a379792aac1",
+  "chunks_match_manifest": true,
+  "manifest_sha256": "154e3f39e5343b7c2f7f5605c03a274a1c3e0dfe1bf2d5e6b9c58954d06d303a",
+  "shape": [
+   4161,
+   384
+  ],
+  "dtype": "float32",
+  "norm_min": 1.0,
+  "norm_max": 1.0,
+  "model": {
+   "name": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "dimension": 384,
+   "max_seq_length": 512,
+   "pooling": "cls",
+   "architecture": [
+    "Transformer",
+    "Pooling",
+    "Normalize"
+   ],
+   "prompts_configured_in_model": {
+    "query": "",
+    "document": ""
+   },
+   "default_prompt_name": null
+  }
+ },
+ "held_out": {
+  "dataset_sha256": "f245b6af0d62206be39cd4406319bbe3693dfea70dffd2dc22ffe368324cfe02",
+  "equals_seal_manifest": true,
+  "seal_problems": [],
+  "dataset_read_only": true,
+  "seal_manifest_read_only": true,
+  "seal_manifest_sha256": "97a218f04fbdc731587f1a67602dc4941e72ae119e4ea2169f3083b3fedf5d54",
+  "queries": 72,
+  "answerable": 56,
+  "unanswerable": 16,
+  "access_log_entries": 11,
+  "access_log_by_purpose": {
+   "human_review_queue": 1,
+   "label_creation": 3,
+   "seal_verification": 4,
+   "stage6_final_evaluation": 3
+  },
+  "last_access": "2026-12-20T07:38:33+00:00"
+ },
+ "locked_configuration": {
+  "configuration_sha256": "e1f4664c9b2fcff1bbd8b56221da3ffffead50c9207495b03dddbe3c6816c0f7",
+  "equals_manifest": true,
+  "rerank_candidates": 20,
+  "manifest_read_only": true,
+  "manifest_file_sha256": "2c29d46c1fbcd05000c19d5d7d7fcb9e21b175ee4cd31986c962b6530fc412be",
+  "final_run_used_same_configuration": true,
+  "copy_in_final_results_identical": true
+ },
+ "credentials": {
+  "files_scanned": 339,
+  "credential_shaped_files": [],
+  "env_file_exists": false,
+  "env_example_key_values_empty": true,
+  "gitignore_ignores_env": true,
+  "git_repository": true,
+  "api_key_variables_set_in_this_process": [],
+  "stored_generation_results": {
+   "generation_results.json": "skipped",
+   "citation_results.json": "skipped"
+  }
+ },
+ "final_results": {
+  "run_manifest_input_hashes_match": {
+   "runs_pool20": true,
+   "runs_pool50": true,
+   "runs_pool30": true
+  },
+  "stage4_grade_layer_read_only": true,
+  "files": [
+   "aggregate_metrics.csv",
+   "comparison_table_no_seed.md",
+   "comparison_table_primary.md",
+   "conflicts.csv",
+   "final_metrics.json",
+   "final_verification.json",
+   "judged_coverage.csv",
+   "locked_config_manifest.json",
+   "paired_comparisons.json",
+   "per_query_metrics.csv",
+   "preflight.json",
+   "rankings_per_query.csv",
+   "run_manifest.json",
+   "runs"
+  ]
+ },
+ "checks": {
+  "protected_files": true,
+  "phase11_archive": true,
+  "datasets": true,
+  "embeddings": true,
+  "held_out": true,
+  "locked_configuration": true,
+  "credentials": true,
+  "final_results": true
+ },
+ "all_passed": true
+}

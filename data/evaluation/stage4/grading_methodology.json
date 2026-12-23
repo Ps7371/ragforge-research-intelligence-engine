@@ -1,0 +1,31 @@
+{
+ "layer": "ai_stage4_grades_v3.json",
+ "scope": "70 (question, chunk) pairs in the top 10 of any pre-registered configuration (MiniLM variants for 99 questions; bge-reranker pilot for 12) that had no judgment",
+ "scale": "0 not relevant, 1 partially relevant, 2 relevant, 3 highly relevant",
+ "brief": "data/evaluation/pooling/grading_brief_depth10.md (copied to stage4/grading/grading_brief.md)",
+ "blindness": "grader saw question, reference answer, key points and chunk text; no system name, score, rank, seed grade; candidates shuffled differently per grader",
+ "graders": {
+  "A": "Claude sub-agent, default sub-agent model (same family as the session model, claude-sonnet-5-5)",
+  "B": "Claude sub-agent, model alias opus"
+ },
+ "third_opinion": "not needed: no relevance flips and no gaps of 2+",
+ "merge_rule": "agree -> grade; one apart on same side of the threshold -> lower grade; otherwise median of three",
+ "outcome": {
+  "agree": 64,
+  "one_apart_same_side_lower": 6,
+  "pending": 0
+ },
+ "grade_distribution": {
+  "0": 36,
+  "1": 20,
+  "2": 13,
+  "3": 1
+ },
+ "rankings_frozen_before_grading": true,
+ "original_labels_modified": false,
+ "raw_outputs": [
+  "stage4/grading/grades_A.json",
+  "stage4/grading/grades_B.json"
+ ],
+ "limits": "both graders are AI; the reference answer was visible (as in earlier rounds); no human validation"
+}

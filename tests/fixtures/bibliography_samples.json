@@ -1,0 +1,178 @@
+[
+ {
+  "chunk_id": "2610.29722v1-c0034-e28bd03c",
+  "arxiv_id": "2610.29722",
+  "chunk_index": 34,
+  "is_bibliography": true,
+  "note": "ieee/arxiv-style reference list (the chunk that polluted the RAG answer)",
+  "chunk_text": "Retrieval-augmented generation for large language models: A\nsurvey. arXiv preprint arXiv:2312.10997, 2(1):32, 2023b.\nBernal J Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, and Yu Su. Hipporag: Neurobiologically\ninspired long-term memory for large language models. Advances in neural information processing\nsystems, 37:59532–59569, 2024.\nHuiqiang Jiang, Qianhui Wu, Chin-Yew Lin, Yuqing Yang, and Lili Qiu. Llmlingua: Compressing\nprompts for accelerated inference of large language models. In Proceedings of the 2023 conference\non empirical methods in natural language processing, pp. 13358–13376, 2023a.\nZhengbao Jiang, Frank F Xu, Luyu Gao, Zhiqing Sun, Qian Liu, Jane Dwivedi-Yu, Yiming Yang,\nJamie Callan, and Graham Neubig. Active retrieval augmented generation. In Proceedings of the\n2023 conference on empirical methods in natural language processing, pp. 7969–7992, 2023b.\nJiajie Jin, Yutao Zhu, Zhicheng Dou, Guanting Dong, Xinyu Yang, Chenghao Zhang, Tong Zhao,\nZhao Yang, and Ji-Rong Wen. Flashrag: A modular toolkit for efficient retrieval-augmented\ngeneration research. In Companion Proceedings of the ACM on Web Conference 2025, WWW\n’25, pp. 737–740, New York, NY, USA, 2025. Association for Computing Machinery. ISBN\n9798400713316. doi: 10.1145/3701716.3715313. URL https://doi.org/10.1145/3701716.\n3715313."
+ },
+ {
+  "chunk_id": "2610.29722v1-c0036-212dc904",
+  "arxiv_id": "2610.29722",
+  "chunk_index": 36,
+  "is_bibliography": true,
+  "note": "reference list: 'Autorag: ... arXiv preprint' (the second polluting chunk)",
+  "chunk_text": "Autorag: Automated framework for optimization of retrieval augmented generation pipeline. arXiv preprint arXiv:2410.20878,\n2024.\nSatyapriya Krishna, Kalpesh Krishna, Anhad Mohananey, Steven Schwarcz, Adam Stambler, Shyam\nUpadhyay, and Manaal Faruqui. Fact, fetch, and reason: A unified evaluation of retrievalaugmented generation. In Proceedings of the 2025 Conference of the Nations of the Americas\nChapter of the Association for Computational Linguistics: Human Language Technologies (Volume\n1: Long Papers), pp. 4745–4759, 2025.\nAditya Kusupati, Gantavya Bhatt, Aniket Rege, Matthew Wallingford, Aditya Sinha, Vivek Ra-\nmanujan, William Howard-Snyder, Kaifeng Chen, Sham Kakade, Prateek Jain, et al. Matryoshka\nrepresentation learning. Advances in Neural Information Processing Systems, 35:30233–30249,\n2022.\nPatrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal,\nHeinrich Küttler, Mike Lewis, Wen-tau Yih, Tim Rocktäschel, et al. Retrieval-augmented generation for knowledge-intensive nlp tasks. Advances in neural information processing systems, 33:\n9459–9474, 2020.\nSiran Li, Linus Stenzel, Carsten Eickhoff, and Seyed Ali Bahrainian. Enhancing retrieval-augmented\ngeneration: a study of best practices. In Proceedings of the 31st International Conference on\nComputational Linguistics, pp. 6705–6717, 2025.\nLei Liang, Mengshu Sun, Zhengke Gui, Zhongshu Zhu, Zhouyu Jiang, Ling Zhong, Yuan Qu, Peilong\nZhao, Zhongpu Bo, Jin Yang, et al. Kag: Boosting llms in professional domains via knowledge\naugmented generation. arXiv preprint arXiv:2409.13731, 2024."
+ },
+ {
+  "chunk_id": "2107.02192v3-c0039-f252eff7",
+  "arxiv_id": "2107.02192",
+  "chunk_index": 39,
+  "is_bibliography": true,
+  "note": "numbered reference list with venues",
+  "chunk_text": "[63] Andrew Maas, Raymond E Daly, Peter T Pham, Dan Huang, Andrew Y Ng, and Christopher Potts.\nLearning word vectors for sentiment analysis. In ACL, 2011.\n13\n\n[64] Dragomir R Radev, Pradeep Muthukrishnan, Vahed Qazvinian, and Amjad Abu-Jbara. The acl anthology\nnetwork corpus. Language Resources and Evaluation, 47(4):919–944, 2013.\n[65] Ilya Loshchilov and Frank Hutter. Sgdr: Stochastic gradient descent with warm restarts. arXiv preprint\narXiv:1608.03983, 2016.\n[66] François Chollet. Xception: Deep learning with depthwise separable convolutions. In Proceedings of the\nIEEE conference on computer vision and pattern recognition, pages 1251–1258, 2017.\n[67] Lei Huang, Xianglong Liu, Yang Liu, Bo Lang, and Dacheng Tao. Centered weight normalization in\naccelerating training of deep neural networks. In Proceedings of the IEEE International Conference on\nComputer Vision, pages 2803–2811, 2017.\n[68] Siyuan Qiao, Huiyu Wang, Chenxi Liu, Wei Shen, and Alan Yuille. Micro-batch training with batch-channel\nnormalization and weight standardization. arXiv preprint arXiv:1903.10520, 2019.\n14"
+ },
+ {
+  "chunk_id": "2402.09269v2-c0022-22f613a8",
+  "arxiv_id": "2402.09269",
+  "chunk_index": 22,
+  "is_bibliography": true,
+  "note": "IEEE style [n] initials-first entries",
+  "chunk_text": "23, no. 10, pp. 28–41, 2023.\n[9] H. Lyu, S. Jiang, H. Zeng, Y. Xia, and J. Luo, “Llm-rec: Personalized\nrecommendation via prompting large language models,” arXiv preprint\narXiv:2307.15780, 2023.\n[10] M. Abbasian, I. Azimi, A. M. Rahmani, and R. Jain, “Conversational\nhealth agents: A personalized llm-powered agent framework,” arXiv\npreprint arXiv:2310.02374, 2023.\n[11] Z. Chen, “Palr: Personalization aware llms for recommendation,” arXiv\npreprint arXiv:2305.07622, 2023.\n[12] J. Wu, R. Antonova, A. Kan, M. Lepert, A. Zeng, S. Song, J. Bohg,\nS. Rusinkiewicz, and T. Funkhouser, “Tidybot: Personalized robot assistance with large language models,” arXiv preprint arXiv:2305.05658,\n2023.\n[13] L. Zhu, R. Mao, E. Cambria, and B. J. Jansen, “Neurosymbolic ai for\npersonalized sentiment analysis,” in Proceedings of HCII, 2024.\n[14] J. Koco´n, A. Figas, M. Gruza, D. Puchalska, T. Kajdanowicz, and\nP. Kazienko, “Offensive, aggressive, and hate speech analysis: From"
+ },
+ {
+  "chunk_id": "2311.09410v4-c0020-21d5758e",
+  "arxiv_id": "2311.09410",
+  "chunk_index": 20,
+  "is_bibliography": false,
+  "note": "KNOWN LIMITATION: real reference entries (author-year, no venue words) are kept, because nothing in the text proves they are references",
+  "chunk_text": "2021. Training verifiers to solve math word problems.\nDeep Ganguli, Amanda Askell, Nicholas Schiefer,\nThomas I. Liao, Kamil˙e Lukoši¯ut˙e, Anna Chen,\nAnna Goldie, Azalia Mirhoseini, Catherine Olsson,\nDanny Hernandez, Dawn Drain, Dustin Li, Eli Tran-\nJohnson, Ethan Perez, Jackson Kernion, Jamie Kerr,\nJared Mueller, Joshua Landau, Kamal Ndousse, Ka-\nrina Nguyen, Liane Lovitt, Michael Sellitto, Nelson\nElhage, Noemi Mercado, Nova DasSarma, Oliver\n\nRausch, Robert Lasenby, Robin Larson, Sam Ringer,\nSandipan Kundu, Saurav Kadavath, Scott Johnston,\nShauna Kravec, Sheer El Showk, Tamera Lanham,\nTimothy Telleen-Lawton, Tom Henighan, Tristan\nHume, Yuntao Bai, Zac Hatfield-Dodds, Ben Mann,\nDario Amodei, Nicholas Joseph, Sam McCandlish,\nTom Brown, Christopher Olah, Jack Clark, Samuel R.\nBowman, and Jared Kaplan. 2023. The capacity for\nmoral self-correction in large language models.\nAlbert Q. Jiang, Alexandre Sablayrolles, Arthur Mensch, Chris Bamford, Devendra Singh Chaplot, Diego\nde las Casas, Florian Bressand, Gianna Lengyel, Guillaume Lample, Lucile Saulnier, Lélio Renard Lavaud,\nMarie-Anne Lachaux, Pierre Stock, Teven Le Scao,\nThibaut Lavril, Thomas Wang, Timothée Lacroix,\nand William El Sayed. 2023. Mistral 7b."
+ },
+ {
+  "chunk_id": "2501.09223v4-c0547-0d49d8d4",
+  "arxiv_id": "2501.09223",
+  "chunk_index": 547,
+  "is_bibliography": true,
+  "note": "bracket-label entries [Wang et al., 2023] (textbook chapter bibliography)",
+  "chunk_text": "Rationale-augmented ensembles in language models. arXiv preprint arXiv:2207.00747, 2022a.\n[Wang et al., 2023] Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc V Le, Ed H Chi, Sharan Narang,\nAakanksha Chowdhery, and Denny Zhou. Self-consistency improves chain of thought reasoning in language models. In Proceedings of The Eleventh International Conference on Learning Representations,\n2023b.\n[Wang et al., 2022] Yizhong Wang, Swaroop Mishra, Pegah Alipoormolabashi, Yeganeh Kordi, Amirreza\nMirzaei, Atharva Naik, Arjun Ashok, Arut Selvan Dhanasekaran, Anjana Arunkumar, David Stap, Es-\nhaan Pathak, Giannis Karamanolakis, Haizhi Gary Lai, Ishan Purohit, Ishani Mondal, Jacob Anderson,\nKirby Kuznia, Krima Doshi, Kuntal Kumar Pal, Maitreya Patel, Mehrad Moradshahi, Mihir Parmar, Mi-\nrali Purohit, Neeraj Varshney, Phani Rohitha Kaza, Pulkit Verma, Ravsehaj Singh Puri, Rushang Karia,\nSavan Doshi, Shailaja Keyur Sampat, Siddhartha Mishra, Sujan Reddy A, Sumanta Patro, Tanay Dixit,\nand Xudong Shen. Super-naturalinstructions: Generalization via declarative instructions on 1600+ nlp\ntasks. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing,\npages 5085–5109, 2022b.\n[Wang et al., 2023] Yizhong Wang, Hamish Ivison, Pradeep Dasigi, Jack Hessel, Tushar Khot, Khyathi Raghavi Chandu, David Wadden, Kelsey MacMillan, Noah A. Smith, Iz Beltagy, and Hannaneh\nHajishirzi."
+ },
+ {
+  "chunk_id": "1908.00868v2-c0023-51577254",
+  "arxiv_id": "1908.00868",
+  "chunk_index": 23,
+  "is_bibliography": true,
+  "note": "physics-style reference list, no 'References' heading in the paper",
+  "chunk_text": "[3] C. Cortes and V. Vapnik, Machine learning 20, 273\n(1995).\n[4] B. Sch¨olkopf, A. J. Smola, F. Bach, et al., Learning with\nkernels: support vector machines, regularization, optimization, and beyond (2002).\n[5] V. Vapnik, The nature of statistical learning theory\n(Springer science & business media, 2013).\n[6] R. MacArthur, Theoretical Population Biology 1, 1\n(1970).\n[7] P. Chesson, Theoretical Population Biology 37, 1 (1990).\n[8] P. Mehta, W. Cui, C.-H. Wang, and R. Marsland, Phys.\nRev. E 99, 052111 (2019).\n[9] R. MacArthur and R. Levins, The American Naturalist\n101, 3949 (1967).\n[10] M. Advani, G. Bunin, and P. Mehta, arXiv preprint\narXiv:1707.03957 (2017).\n[11] R. MacArthur and R. Levins, The American Naturalist\n101, 377 (1967).\n[12] R. K. Colwell and D. J. Futuyma, Ecology 52, 567 (1971).\n[13] B. Sch¨olkopf, R. Williamson, A. Smola, J. Shawe-Taylor,\nand J. Platt, in Proceedings of the 12th International\nConference on Neural Information Processing Systems,\nNIPS’99 (MIT Press, Cambridge, MA, USA, 1999) pp.\n582–588.\n[14] D. M. J. Tax and R. P. W. Duin, Mach. Learn. 54, 45\n(2004).\n[15] H. Jiang, H. Wang, W. Hu, D. Kakde, and A. Chaudhuri, in Proceedings of the AAAI Conference on Artificial\nIntelligence, Vol. 33 (2019) pp. 3991–3998.\n[16] S. Boyd and L."
+ },
+ {
+  "chunk_id": "2306.03314v1-c0025-fa2ee900",
+  "arxiv_id": "2306.03314",
+  "chunk_index": 25,
+  "is_bibliography": true,
+  "note": "numbered reference list, short entries",
+  "chunk_text": "[9] Xinyun Chen, Maxwell Lin, Nathanael Schärli, and Denny Zhou. Teaching large language models to self-debug,\n2023.\n[10] Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha\nDziri, Shrimai Prabhumoye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann,\nSean Welleck, Amir Yazdanbakhsh, and Peter Clark. Self-refine: Iterative refinement with self-feedback, 2023.\n[11] OpenAI. Introducing chatgpt. https://openai.com/blog/chatgpt, 2022. Accessed: 2023-06-04.\n[12] Shishir G. Patil, Tianjun Zhang, Xin Wang, and Joseph E. Gonzalez. Gorilla: Large language model connected\nwith massive apis, 2023.\n[13] Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix,\nBaptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, et al. Llama: Open and efficient foundation language\nmodels. arXiv preprint arXiv:2302.13971, 2023.\n[14] Sil Hamilton. Blind judgement: Agent-based supreme court modelling with gpt, 2023.\n11"
+ },
+ {
+  "chunk_id": "2504.03524v2-c0005-60e9b74c",
+  "arxiv_id": "2504.03524",
+  "chunk_index": 5,
+  "is_bibliography": false,
+  "note": "related-work paragraph: dozens of in-text (Author et al., year) citations",
+  "chunk_text": "These methods depend\non accurate sensor models, filtering, dynamical models and optimization schemes. In contrast to them,\n2\n\nend-to-end models aim to learn deep representations such as flat recurrent states (Yadav et al., 2023a; Bono\net al., 2024a), occupancy maps (Chaplot et al., 2020b), semantic maps (Chaplot et al., 2020a), latent metric\nmaps (Henriques & Vedaldi, 2018; Parisotto & Salakhutdinov, 2018; Beeching et al., 2020b; Marza et al.,\n2022), topological maps (Savinov et al., 2018; Beeching et al., 2020a; Chaplot et al., 2020c; Sridhar et al.,\n2024), self-attention (Fang et al., 2019; Du et al., 2021; Chen et al., 2022; Reed et al., 2022; Zeng et al., 2025)\nor implicit representations (Marza et al., 2023; Kwon et al., 2023). Then, they map these representations into\nactions, using RL (Jaderberg et al., 2017; Mirowski et al., 2017; Bono et al., 2024c), imitation learning (Ding\net al., 2019) or by maximizing navigability (Bono et al., 2024b)."
+ },
+ {
+  "chunk_id": "2402.11035v3-c0002-70c758f6",
+  "arxiv_id": "2402.11035",
+  "chunk_index": 2,
+  "is_bibliography": false,
+  "note": "introduction prose with several citations",
+  "chunk_text": "However, this approach adds the computational and maintenance\ncost of an additional model to the pipeline and can\nalso introduce errors. The alternative option is to\nimprove retrieval models to directly retrieve and\nrank passages well.\nRetrieval methods can be broadly categorized\ninto two types: sparse and dense (Zhao et al.,\n2024). Sparse methods encode queries and passages into sparse vectors, usually based on terms\nthat appear in the queries and passages (Robertson\nand Zaragoza, 2009; Sparck Jones, 1972). Dense\nmethods employ language models to encode the\nsemantic information in queries and passages into\ndense vectors (Karpukhin et al., 2020; Huang et al.,\n2013). Dense methods often share two common\narXiv:2402.11035v3 [cs.CL] 3 Oct 2024"
+ },
+ {
+  "chunk_id": "2309.03409v3-c0002-a88706fc",
+  "arxiv_id": "2309.03409",
+  "chunk_index": 2,
+  "is_bibliography": false,
+  "note": "introduction with arXiv id header and (Wei et al., 2022; ...) citations",
+  "chunk_text": "74.5\n1\narXiv:2309.03409v3 [cs.LG] 15 Apr 2024\n\nLarge Language Models as Optimizers\n1 INTRODUCTION\nOptimization is critical for all areas. Many optimization techniques are iterative: the optimization\nstarts from an initial solution, then iteratively updates the solution to optimize the objective function (Amari, 1993; Qian, 1999; Kingma & Ba, 2015; Bäck & Schwefel, 1993; Rios & Sahinidis,\n2013; Reeves, 1993). The optimization algorithm typically needs to be customized for an individual\ntask to deal with the specific challenges posed by the decision space and the performance landscape,\nespecially for derivative-free optimization.\nIn this work, we propose Optimization by PROmpting (OPRO), a simple and effective approach to\nutilize large language models (LLMs) as optimizers. With the advancement of prompting techniques,\nLLMs have achieved impressive performance in various domains (Wei et al., 2022; Kojima et al.,\n2022; Wang et al., 2022; Zhou et al., 2022a; Madaan et al., 2023; Bai et al., 2022; Chen et al., 2023e).\nTheir ability to understand natural language lays out a new possibility for optimization: instead of\nformally defining the optimization problem and deriving the update step with a programmed solver,\nwe describe the optimization problem in natural language, then instruct the LLM to iteratively generate\nnew solutions based on the problem description and the previously found solutions. Optimization\nwith LLMs enables quick adaptation to different tasks by changing the problem description in the\nprompt, and the optimization process can be customized by adding instructions to specify the desired\nproperties of the solutions."
+ },
+ {
+  "chunk_id": "2312.03815v2-c0008-ca890670",
+  "arxiv_id": "2312.03815",
+  "chunk_index": 8,
+  "is_bibliography": false,
+  "note": "prose with footnote URLs",
+  "chunk_text": "As a result, infusing intelligence into the OS-level through LLM makes it possible for easily distributing intelligent abilities into the application-level, providing a promising way to democratize\nintelligence across various applications.\nInspired by the architecture of traditional OS (as shown in Figure. 2a), we present a general framework\nfor LLM as OS (LLMOS) with several key components in Section 3 (as shown in Figure. 2b): LLM\nas Kernel, Context Window as Memory, External Storage as File, Tools as Devices/Libraries, User\n3https://www.microsoft.com/en-us/windows/\n4https://www.apple.com/macos/\n5https://www.apple.com/ios/\n6https://www.android.com/\n7https://www.microsoft.com/en-us/microsoft-365/word/\n8https://www.google.com/docs/about/\n9https://www.microsoft.com/en-us/microsoft-365/outlook/\n10https://www.google.com/gmail/about/\n4\n\nUsers\nOS\nUser Interface (CLI/GUI)\nKernel\nMemory\nManagement\nTask\nScheduling\nFile\nsystem Device Drivers\nCPU DRAM Storage Peripheral Devices\nApplications\n(a) Architecture of Operating System (OS).\nLLM\nContext\nWindow\nExternal StorageTools\nAgent Applications (AAPs)\nUsers\nUser Prompt\nTool-API Retrieval\nAIOS\n(b) Architecture of Large Language Model as OS (LLMOS) for AIOS.\nFigure 2: Illustrations of the architectures of OS and AIOS (LLMOS)."
+ },
+ {
+  "chunk_id": "2409.02668v2-c0835-8bd079bb",
+  "arxiv_id": "2409.02668",
+  "chunk_index": 835,
+  "is_bibliography": false,
+  "note": "mathematical derivation",
+  "chunk_text": "Then\nΓµ(ek,ek) =\n∞∑\nj=1\nλ2 j (α(j) k )2.\n\n21.1. PRINCIPAL COMPONENT ANALYSIS 525\nWe have\nF(e1,...,ep) =\np∑\nk=1\n∞∑\nj=1\nλ2 j (α(j) k )2 =\np∑\nk=1\np∑\nj=1\nλ2 j (α(j) k )2 +\np∑\nk=1\n∞∑\nj=p+1\nλ2 j (α(j) k )2\n≤\np∑\nk=1\np∑\nj=1\nλ2 j (α(j) k )2 +\np∑\nk=1\n∞∑\nj=p+1\nλ2 p+1(α(j) k )2 =\np∑\nj=1\n(λ2 j −λ2 p+1)\np∑\nk=1\n(α(j) k )2 + pλ2 p+1.\nLet P denote the orthogonal projection operator from H to span(e1,...,ep). We have,\nfor any h∈H, ∥Ph∥2 H ≤∥h∥2 H with equality if and only if h∈ span(e1,...,ep). Applying\nthis to h = fj, with P (fj) = ∑p k=1 α(j) k ek, we get ∑p k=1(α(j) k )2 ≤ 1 with equality if and only\nif fj∈ span(e1,...,ep).\nAs a consequence, the previous upper bound on F(e1,...,ep) implies\nF(e1,...,ep) ≤\np∑\nj=1\nλ2 j."
+ },
+ {
+  "chunk_id": "2107.02192v3-c0025-3ab31869",
+  "arxiv_id": "2107.02192",
+  "chunk_index": 25,
+  "is_bibliography": false,
+  "note": "results table of numbers",
+  "chunk_text": "CvT∗-LS-17 23.7 2242 9.8 82.5 87.2 71.6 -\nCvT∗-LS-21 32.1 2242 7.9 82.7 87.5 71.9 0.122\nCvT∗-LS-21S 30.1 2242 11.3 82.9 87.4 71.7 -\nCvT-13 [6] 20 3842 31.9 83.0 87.9 71.9 -\nCvT-21 [6] 32 3842 45.0 83.3 87.7 71.9 -\nCvT∗-LS-21 32.1 3842 23.9 83.2 88.0 72.5 -\nCvT∗-LS-21 32.1 4482 34.2 83.6 88.2 72.9 -\nViL-Small [14] 24.6 2242 4.9 82.4 - - -\nViL-Medium [14] 39.7 2242 8.7 83.5 - - 0.106\nViL-Base [14] 55.7 2242 13.4 83.7 - - 0.164\nViL-LS-Medium 39.8 2242 8.7 83.8 - - 0.075\nViL-LS-Base 55.8 2242 13.4 84.1 - - 0.113\nViL-LS-Medium 39.9 3842 28.7 84.4 - - 0.271\n4.3 ImageNet Classification"
+ },
+ {
+  "chunk_id": "2309.03409v3-c0071-994336ea",
+  "arxiv_id": "2309.03409",
+  "chunk_index": 71,
+  "is_bibliography": false,
+  "note": "benchmark score table",
+  "chunk_text": "salient_translation_error_detection PaLM 2-L 62.0 / 67.0 / 66.0 42.0 / 50.0 / 48.4 58.0 / 46.0 / 48.4 56.0 / 56.5 / 56.4\nsnarks PaLM 2-L 85.7 / 83.2 / 83.7 60.0 / 62.2 / 61.8 54.3 / 53.1 / 53.4 51.4 / 60.1 / 58.4\nsports_understanding PaLM 2-L 98.0 / 88.0 / 90.0 50.0 / 46.5 / 47.2 60.0 / 52.5 / 54.0 52.0 / 41.5 / 43.6\ntemporal_sequences PaLM 2-L 100.0 / 100.0 / 100.0 100.0 / 96.0 / 96.8 90.0 / 87.0 / 87.6 100.0 / 99.5 / 99.6\ntracking_shuffled_objects_seven_objects PaLM 2-L 32.0 / 16.5 / 19.6 58.0 / 61.5 / 60.8 54.0 / 55.5 / 55.2 14.0 / 23.5 / 21.6\nweb_of_lies PaLM 2-L 62.0 / 52.0 / 54.0 46.0 / 41.5 / 42.4 24.0 / 31.0 / 29.6 54.0 / 54.0 / 54.0\nword_sorting PaLM 2-L 54.0 / 54.5 / 54.4 2.0 / 4.5 / 4.0 12.0 / 9.5 / 10.0 20.0 / 22.5 / 22.0\nboolean_expressions text-bison 98.0 / 87.0 / 89.2 72.0 / 61.5 / 63.6 88.0 / 78.0 / 80.0 80.0 / 68.5 / 70.8"
+ },
+ {
+  "chunk_id": "2409.02668v2-c0009-f1c9103c",
+  "arxiv_id": "2409.02668",
+  "chunk_index": 9,
+  "is_bibliography": false,
+  "note": "table of contents with dotted leaders",
+  "chunk_text": "175\n8.1.1 General Framework . . . . . . . . . . . . . . . . . . . . . . . . . 175\n8.1.2 Conditional log-likelihood . . . . . . . . . . . . . . . . . . . . . 176\n8.1.3 Training algorithm . . . . . . . . . . . . . . . . . . . . . . . . . 180\n8.1.4 Penalized Logistic Regression . . . . . . . . . . . . . . . . . . . 182\n8.1.5 Kernel logistic regression . . . . . . . . . . . . . . . . . . . . . . 184\n8.2 Linear Discriminant analysis . . . . . . . . . . . . . . . . . . . . . . . . 185\n8.2.1 Generative model in classification and LDA . . . . . . . . . . . 185\n8.2.2 Dimension reduction . . . . . . . . . . . . . . . . . . . . . . . . 188\n8.2.3 Fisher’s LDA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 190\n8.2.4 Kernel LDA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 191\n8.3 Optimal Scoring . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 196\n8.3.1 Kernel optimal scoring . . . . . . . . . . . . . . . . . . . . . . . 201\n8.4 Separating hyperplanes and SVMs . . . . . . . . . . . . . . . . . . . . 203"
+ },
+ {
+  "chunk_id": "2412.15246v1-c0031-221b9695",
+  "arxiv_id": "2412.15246",
+  "chunk_index": 31,
+  "is_bibliography": false,
+  "note": "memory-layout figure text",
+  "chunk_text": "Within a block, the\nembedding vectors are stored in column-major order. This\nlayout allows for efficient batching of corpus vectors, as each\nByte Offset\n134420Physica Address\nEV[67][0]…EV[2][0]EV[1][0]EV[0][0]B\nEV[67][1]…EV[2][1]EV[1][1]EV[0][1]B + 0*136*VD + 136*1\nEV[67][2]…EV[2][2]EV[1][2]EV[0][2]B + 0*136*VD + 136*2\n………………\nEV[67][VD-1]…EV[2][VD-1]EV[1][VD-1]EV[0][VD-1]B + 0*136*VD + 136*(VD-1)\nEV[135][0]…EV[70][0]EV[69][0]EV[68][0]B + 1*136*VD\n………………\nEV[135][VD-1]…EV[70][VD-1]EV[69][VD-1]EV[68][VD-1]B + 1*136*VD + 136*(VD-1)\n………………\nEV[N-1][0]…EV[N-66][0]EV[N-67][0]EV[N-68][0]B + (N-67)*136*VD\nEV[N-1][1]…EV[N-66][1]EV[N-67][1]EV[N-68][1]B + (N-67)*136*VD + 136*1\n……………"
+ },
+ {
+  "chunk_id": "1908.04211v4-c0004-bcd8f644",
+  "arxiv_id": "1908.04211",
+  "chunk_index": 4,
+  "is_bibliography": false,
+  "note": "attention equations with prose",
+  "chunk_text": "The output of an attention head is given by:\nAttention(Q,K,V ) = A · V with A = softmax\n(\nQKT\n√\ndq\n)\n(1)\nThe attention matrix A ∈ Rds×ds calculates, for each token in the sequence, how much the computation of the hidden embedding at this sequence position should be influenced by each of the other\n(hidden) embeddings. Self-attention is a non-local operator, which means that at any layer a token\ncan attend to all other tokens regardless of the distance in the input. Self-attention thus produces socalled contextual word embeddings, as successive layers gradually aggregate contextual information\ninto the embedding of the input word.\nWe focus on a Transformer model called BERT (Devlin et al., 2019), although our analysis can be\neasily extended to other models such as GPT, (Radford et al., 2018; 2019) RoBERTa (Liu et al.,\n2019), XLNet (Yang et al., 2019b), or ALBERT (Lan et al., 2020). BERT operates on input sequences of length ds. We denote input tokens in the sentence as xi, where i ∈ [1,...,ds]. We use\nxi ∈ Rd with embedding dimension d to refer to the sum of the token-, segment- and position\nembeddings corresponding to the input word at position i. We denote the contextual embedding at\nposition i and layer l as el i. Lastly, we refer to the inputs and embeddings of all sequence positions as\nmatrices X and E, respectively, both in Rds×d. For all experiments we use the pre-trained uncased\nBERT-Base model as provided by Devlin et al. (2019)1.\n3 ATTENTION IDENTIFIABILITY"
+ },
+ {
+  "chunk_id": "2103.00112v3-c0001-3ca91942",
+  "arxiv_id": "2103.00112",
+  "chunk_index": 1,
+  "is_bibliography": false,
+  "note": "introduction with numeric in-text citations [19, 13, 12]",
+  "chunk_text": "1 Introduction\nIn the past decade, the mainstream deep neural architectures used in the computer vision (CV) are\nmainly established on convolutional neural networks (CNNs) [19, 13, 12]. Differently, transformer\nis a type of neural network mainly based on self-attention mechanism [39], which can provide the\nrelationships between different features. Transformer is widely used in the field of natural language\nprocessing (NLP), e.g., the famous BERT [9] and GPT-3 [2] models. The power of these transformer\nmodels inspires the whole community to investigate the use of transformer for visual tasks.\nTo utilize the transformer architectures for conducting visual tasks, a number of researchers have\nexplored for representing the sequence information from different data. For example, Wang et al. explore self-attention mechanism in non-local networks [41] for capturing long-range dependencies\nin video and image recognition. Carion et al. present DETR [3], which treats object detection\nas a direct set prediction problem and solve it using a transformer encoder-decoder architecture.\nChen et al. propose the iGPT [6], which is the pioneering work applying pure transformer model (i.e.,\nwithout convolution) on image recognition by self-supervised pre-training.\n∗Corresponding author.\n35th Conference on Neural Information Processing Systems (NeurIPS 2021).\narXiv:2103.00112v3 [cs.CV] 26 Oct 2021\n\n…\n2\n1 2 3\n4 5 6\n7 8 9\n1\n1 2 3\n4 5 6\n7 8 9\n9\n1 2 3\n4 5 6\n7 8 9\nLinear Projection of Visual Sentences and Words\n0 *\nOutput\nInner\nTransformer\nBlock\nInner\nTransformer\nBlock\nInner\nTransformer\nBlock\n+ + +\nOuter Transformer Block\n𝐿 ×\n1\n1\n*\nSentence position\nencoding\nSentence\nembedding\nWord embedding\nWord position\nencoding\nClass token…\n…\nFigure 1: Illustration of the proposed Transformer-iN-Transformer (TNT) framework. The inner\ntransformer block is shared in the same layer. The word position encodings are shared across visual\nsentences."
+ },
+ {
+  "chunk_id": "2305.06983v2-c0006-3b07a7bc",
+  "arxiv_id": "2305.06983",
+  "chunk_index": 6,
+  "is_bibliography": false,
+  "note": "explanatory prose about retrieval augmented LMs",
+  "chunk_text": "In retrieval augmented LM, the LM typically\npairs with a retriever that can retrieve a list of\ndocuments Dq = ret(q) for a query q; the LM\nconditions on both the user input x and retrieved\ndocuments Dq to generate the answer. Since we\nfocus on examining various methods of determining when and what to retrieve, we follow existing methods (Ram et al., 2023; Trivedi et al.,\n2022) to prepend the retrieved documents before\nthe user input to aid future generation for both\nbaselines and our method for fair comparisons:\ny = LM([Dq, x]), where [·, ·] is concatenation following the specified order.\n2.2 Single-time Retrieval Augmented\nGeneration\nThe most common choice is to directly use the user\ninput as the query for retrieval and generate the\ncomplete answer at once y = LM([Dx, x]).\n2.3 Active Retrieval Augmented Generation\nTo aid long-form generation with retrieval, we propose active retrieval augmented generation. It is a\ngeneric framework that actively decides when and\nwhat to retrieve through the generation process,\nresulting in the interleaving of retrieval and generation. Formally, at step t(t ≥ 1), the retrieval query\nqt is formulated based on both the user input x and\npreviously generated output y<t = [y0, ..., yt−1]:\nqt = qry(x, y<t),\nwhere qry(·) is the query formulation function. At\nthe beginning (t = 1), the previous generation is\nempty (y<1 = ∅), and the user input is used as the\ninitial query (q1 = x). Given retrieved documents\nDqt, LMs continually generate the answer until the\nnext retrieval is triggered or reaches the end:\nyt = LM([Dqt, x, y<t]),\nwhere yt represents the generated tokens at the current step t, and the input to LMs is the concatenation of the retrieved documents Dqt, the user input\nx, and the previous generation y<t."
+ },
+ {
+  "chunk_id": "2402.09269v2-c0020-810ecdee",
+  "arxiv_id": "2402.09269",
+  "chunk_index": 20,
+  "is_bibliography": false,
+  "note": "MIXED: acknowledgements prose followed by the start of the reference list",
+  "chunk_text": "This could further enhance the precision\nand user-relevance of LLM outputs in personalized NLP\napplications.\nACKNOWLEDGMENT\nThis work was financed by (1) the National Science Centre,\nPoland, project no. 2021/41/B/ST6/04471; (2) the statutory\nfunds of the Department of Artificial Intelligence, Wroclaw\nUniversity of Science and Technology; (3) the Polish Ministry\nof Education and Science within the programme “International Projects Co-Funded”; (4) CLARIN ERIC – European\nResearch Infrastructure Consortium: Common Language Re-\nsources and Technology Infrastructure (period: 2024-2026)\nfunded by the Polish Minister of Science under the programme: \"Support for the participation of Polish scientific\nteams in international research infrastructure projects\", agreement number 2024/WK/01; (5) the European Union under the\nHorizon Europe, grant no. 101086321 (OMINO). However,\nthe views and opinions expressed are those of the author(s)\nonly and do not necessarily reflect those of the European\nUnion or the European Research Executive Agency. Neither\nthe European Union nor European Research Executive Agency\ncan be held responsible for them.\nREFERENCES\n[1] A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez,\nŁ. Kaiser, and I. Polosukhin, “Attention is all you need,” Advances in\nneural information processing systems, vol. 30, 2017.\n[2] T. Kojima, S. S. Gu, M. Reid, Y. Matsuo, and Y. Iwasawa, “Large language models are zero-shot reasoners,” Advances in neural information\nprocessing systems, vol. 35, pp. 22 199–22 213, 2022.\n[3] Q. Dong, L. Li, D. Dai, C. Zheng, Z. Wu, B. Chang, X. Sun,\nJ. Xu, and Z. Sui, “A survey for in-context learning,” arXiv preprint"
+ },
+ {
+  "chunk_id": "2103.00112v3-c0024-6567b5bb",
+  "arxiv_id": "2103.00112",
+  "chunk_index": 24,
+  "is_bibliography": false,
+  "note": "MIXED: results paragraph followed by the start of the reference list",
+  "chunk_text": "We evaluate TNT-S and DeiT-S on Faster RCNN with FPN [21]. The DeiT\nmodel is used in the same way. The COCO2017 val results are shown in Table 13. TNT achieves\nmuch better performance than ResNet and DeiT backbones, indicating its generalization for FPN-like\nframework.\nTable 13: Results of Faster RCNN object detection on COCO minival set with ImageNet pre-training.\n†Results from our implementation.\nBackbone Params (M) Epochs AP AP50 AP75 APS APM APL\nResNet-50 [21, 5] 41.5 12 37.4 58.1 40.4 21.2 41.0 48.1\nDeiT-S† [35] 46.4 12 39.9 62.8 42.6 23.4 42.5 54.0\nTNT-S 48.1 12 41.5 64.1 44.5 25.7 44.6 55.4\nReferences\n[1] Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E Hinton. Layer normalization. arXiv preprint\narXiv:1607.06450, 2016.\n[2] Tom B Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind\nNeelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot learners.\nIn NeurIPS, 2020.\n[3] Nicolas Carion, Francisco Massa, Gabriel Synnaeve, Nicolas Usunier, Alexander Kirillov, and Sergey\nZagoruyko. End-to-end object detection with transformers. In ECCV, 2020.\n[4] Hanting Chen, Yunhe Wang, Tianyu Guo, Chang Xu, Yiping Deng, Zhenhua Liu, Siwei Ma, Chunjing Xu,\nChao Xu, and Wen Gao. Pre-trained image processing transformer. In CVPR, 2021."
+ }
+]

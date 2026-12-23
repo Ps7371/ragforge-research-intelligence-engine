@@ -1,0 +1,2551 @@
+{
+  "dataset_version": "v2",
+  "dataset_semver": "2.0.0",
+  "dataset_file": "evaluation_dataset_v2.jsonl",
+  "dataset_sha256": "3de4e27c18e866531063f932e8035959126fb618dc52a450f7cb6baf2ac0340b",
+  "queries": 104,
+  "hurt_query_signal_patterns": {
+    "relevant_demoted_and_nonrelevant_promoted": [
+      "q061",
+      "q081",
+      "q014",
+      "q044",
+      "q052",
+      "q050",
+      "q098",
+      "q084",
+      "q018",
+      "q022",
+      "q075",
+      "q102",
+      "q054",
+      "q008",
+      "q051",
+      "q012",
+      "q055"
+    ],
+    "relevant_demoted_only": [
+      "q023",
+      "q028"
+    ],
+    "nonrelevant_promoted_only": [
+      "q053",
+      "q002",
+      "q026",
+      "q083",
+      "q042",
+      "q063",
+      "q013",
+      "q007",
+      "q037",
+      "q034",
+      "q003",
+      "q092",
+      "q065"
+    ],
+    "reorder_within_relevant_only": [
+      "q010",
+      "q072",
+      "q060",
+      "q090"
+    ]
+  },
+  "label_source": "ai (not human-validated)",
+  "n_queries_with_relevant": 88,
+  "n_reranker_hurts_ndcg5": 36,
+  "n_reranker_helps_ndcg5": 47,
+  "n_unchanged": 5,
+  "per_query_deltas": [
+    {
+      "query_id": "q061",
+      "precision@5_hybrid": 1.0,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.936476,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.8,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.59411,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.2,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.342366
+    },
+    {
+      "query_id": "q081",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 0.2,
+      "ndcg@5_hybrid": 0.557089,
+      "precision@5_hybrid_rerank": 0.0,
+      "recall@5_hybrid_rerank": 0.0,
+      "mrr_hybrid_rerank": 0.0,
+      "ndcg@5_hybrid_rerank": 0.248894,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -1.0,
+      "delta_mrr": -0.2,
+      "delta_ndcg@5": -0.308195
+    },
+    {
+      "query_id": "q014",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.569099,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 0.25,
+      "mrr_hybrid_rerank": 0.5,
+      "ndcg@5_hybrid_rerank": 0.261964,
+      "delta_precision@5": -0.4,
+      "delta_recall@5": -0.5,
+      "delta_mrr": -0.5,
+      "delta_ndcg@5": -0.307135
+    },
+    {
+      "query_id": "q044",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.728514,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.481277,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.25,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.247237
+    },
+    {
+      "query_id": "q052",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 1.0,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.76565,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.5,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.23435
+    },
+    {
+      "query_id": "q050",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 0.333333,
+      "ndcg@5_hybrid": 0.676477,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.666667,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.510437,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.333333,
+      "delta_mrr": 0.666667,
+      "delta_ndcg@5": -0.16604
+    },
+    {
+      "query_id": "q098",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.959562,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.80537,
+      "delta_precision@5": -0.4,
+      "delta_recall@5": -0.5,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.154192
+    },
+    {
+      "query_id": "q084",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.888209,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 0.25,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.741278,
+      "delta_precision@5": -0.4,
+      "delta_recall@5": -0.5,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.146931
+    },
+    {
+      "query_id": "q018",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.840945,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.712106,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.166667,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.128839
+    },
+    {
+      "query_id": "q022",
+      "precision@5_hybrid": 1.0,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.976294,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.8,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.848979,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.2,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.127315
+    },
+    {
+      "query_id": "q053",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 1.0,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.873916,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.126084
+    },
+    {
+      "query_id": "q075",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 0.8,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.949658,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.6,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.827776,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.2,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.121882
+    },
+    {
+      "query_id": "q102",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.816457,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.703618,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.25,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.112839
+    },
+    {
+      "query_id": "q002",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.738565,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.637418,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.101147
+    },
+    {
+      "query_id": "q026",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 0.5,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.785263,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.685581,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.099682
+    },
+    {
+      "query_id": "q083",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 1.0,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.91256,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.08744
+    },
+    {
+      "query_id": "q042",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 0.5,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.484653,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 0.5,
+      "ndcg@5_hybrid_rerank": 0.412359,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": -0.5,
+      "delta_ndcg@5": -0.072294
+    },
+    {
+      "query_id": "q063",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 1.0,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.929493,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.070507
+    },
+    {
+      "query_id": "q054",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.915582,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.859538,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.166667,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.056044
+    },
+    {
+      "query_id": "q008",
+      "precision@5_hybrid": 1.0,
+      "recall@5_hybrid": 0.833333,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.909767,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.666667,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.854717,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.166666,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.05505
+    },
+    {
+      "query_id": "q010",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.869989,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.666667,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.820558,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.049431
+    },
+    {
+      "query_id": "q023",
+      "precision@5_hybrid": 1.0,
+      "recall@5_hybrid": 0.625,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.886061,
+      "precision@5_hybrid_rerank": 1.0,
+      "recall@5_hybrid_rerank": 0.625,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.844105,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.041956
+    },
+    {
+      "query_id": "q072",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.936465,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.898981,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.037484
+    },
+    {
+      "query_id": "q013",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.940985,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.90498,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.036005
+    },
+    {
+      "query_id": "q051",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.843696,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.810132,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.25,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.033564
+    },
+    {
+      "query_id": "q007",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 0.8,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.775355,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.8,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.742238,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.033117
+    },
+    {
+      "query_id": "q028",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 0.4,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.582213,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.4,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.55038,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.031833
+    },
+    {
+      "query_id": "q037",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.956769,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.929493,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.027276
+    },
+    {
+      "query_id": "q034",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.6,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.881917,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.6,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.859644,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.022273
+    },
+    {
+      "query_id": "q012",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.945119,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.92548,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.25,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.019639
+    },
+    {
+      "query_id": "q060",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.778048,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.761034,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.017014
+    },
+    {
+      "query_id": "q003",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.90864,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.895996,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.012644
+    },
+    {
+      "query_id": "q055",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 0.333333,
+      "ndcg@5_hybrid": 0.644649,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.666667,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.635941,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.333333,
+      "delta_mrr": 0.666667,
+      "delta_ndcg@5": -0.008708
+    },
+    {
+      "query_id": "q092",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.917161,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.909901,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.00726
+    },
+    {
+      "query_id": "q065",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.70618,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.699847,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.5,
+      "delta_ndcg@5": -0.006333
+    },
+    {
+      "query_id": "q090",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.927188,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.926324,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.333333,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": -0.000864
+    },
+    {
+      "query_id": "q039",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 1.0,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.0
+    },
+    {
+      "query_id": "q041",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 1.0,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.0
+    },
+    {
+      "query_id": "q078",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.869989,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.666667,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.869989,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.0
+    },
+    {
+      "query_id": "q079",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 0.5,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.772439,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.772439,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.0
+    },
+    {
+      "query_id": "q091",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.969621,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.969621,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.0
+    },
+    {
+      "query_id": "q049",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.457697,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.666667,
+      "mrr_hybrid_rerank": 0.5,
+      "ndcg@5_hybrid_rerank": 0.464779,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": -0.5,
+      "delta_ndcg@5": 0.007082
+    },
+    {
+      "query_id": "q025",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 0.8,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.922151,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.8,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.932945,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.010794
+    },
+    {
+      "query_id": "q073",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.944124,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.956769,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.012645
+    },
+    {
+      "query_id": "q095",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.86297,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.877661,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.25,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.014691
+    },
+    {
+      "query_id": "q024",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.895046,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.909937,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.014891
+    },
+    {
+      "query_id": "q064",
+      "precision@5_hybrid": 0.0,
+      "recall@5_hybrid": 0.0,
+      "mrr_hybrid": 0.125,
+      "ndcg@5_hybrid": 0.168314,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 0.333333,
+      "mrr_hybrid_rerank": 0.2,
+      "ndcg@5_hybrid_rerank": 0.186546,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.333333,
+      "delta_mrr": 0.075,
+      "delta_ndcg@5": 0.018232
+    },
+    {
+      "query_id": "q103",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.6,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.645203,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.6,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.666368,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.5,
+      "delta_ndcg@5": 0.021165
+    },
+    {
+      "query_id": "q056",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.974353,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.025647
+    },
+    {
+      "query_id": "q062",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.711983,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.737736,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.025753
+    },
+    {
+      "query_id": "q096",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.965491,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.034509
+    },
+    {
+      "query_id": "q038",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.936465,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.974353,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.037888
+    },
+    {
+      "query_id": "q086",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.961867,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.038133
+    },
+    {
+      "query_id": "q071",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 0.25,
+      "ndcg@5_hybrid": 0.506514,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 0.333333,
+      "ndcg@5_hybrid_rerank": 0.552996,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.083333,
+      "delta_ndcg@5": 0.046482
+    },
+    {
+      "query_id": "q017",
+      "precision@5_hybrid": 1.0,
+      "recall@5_hybrid": 0.714286,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.838736,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.571429,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.887065,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.142857,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.048329
+    },
+    {
+      "query_id": "q080",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.95103,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.04897
+    },
+    {
+      "query_id": "q070",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.937612,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.062388
+    },
+    {
+      "query_id": "q085",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.936465,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.063535
+    },
+    {
+      "query_id": "q040",
+      "precision@5_hybrid": 1.0,
+      "recall@5_hybrid": 0.833333,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.851826,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.666667,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.924488,
+      "delta_precision@5": -0.2,
+      "delta_recall@5": -0.166666,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.072662
+    },
+    {
+      "query_id": "q020",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.78792,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.861715,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.073795
+    },
+    {
+      "query_id": "q082",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.92548,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.25,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.07452
+    },
+    {
+      "query_id": "q101",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.6,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.815366,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.6,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.893614,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.078248
+    },
+    {
+      "query_id": "q097",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.895996,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.104004
+    },
+    {
+      "query_id": "q093",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.887438,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.333333,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.112562
+    },
+    {
+      "query_id": "q074",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.671927,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.785866,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.333333,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.113939
+    },
+    {
+      "query_id": "q059",
+      "precision@5_hybrid": 0.0,
+      "recall@5_hybrid": 0.0,
+      "mrr_hybrid": 0.142857,
+      "ndcg@5_hybrid": 0.288772,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 0.5,
+      "ndcg@5_hybrid_rerank": 0.412359,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.5,
+      "delta_mrr": 0.357143,
+      "delta_ndcg@5": 0.123587
+    },
+    {
+      "query_id": "q035",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.6,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.491463,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.6,
+      "mrr_hybrid_rerank": 0.5,
+      "ndcg@5_hybrid_rerank": 0.620169,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.128706
+    },
+    {
+      "query_id": "q015",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 0.571429,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.639465,
+      "precision@5_hybrid_rerank": 1.0,
+      "recall@5_hybrid_rerank": 0.714286,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.777579,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.142857,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.138114
+    },
+    {
+      "query_id": "q094",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 0.333333,
+      "ndcg@5_hybrid": 0.538451,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 0.5,
+      "ndcg@5_hybrid_rerank": 0.679984,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.166667,
+      "delta_ndcg@5": 0.141533
+    },
+    {
+      "query_id": "q043",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.752536,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.895996,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.5,
+      "delta_ndcg@5": 0.14346
+    },
+    {
+      "query_id": "q048",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.855413,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.144587
+    },
+    {
+      "query_id": "q029",
+      "precision@5_hybrid": 0.8,
+      "recall@5_hybrid": 0.363636,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.528593,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.363636,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.675305,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.5,
+      "delta_ndcg@5": 0.146712
+    },
+    {
+      "query_id": "q005",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.5,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.845965,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.4,
+      "delta_recall@5": 0.5,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.154035
+    },
+    {
+      "query_id": "q068",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 0.5,
+      "mrr_hybrid": 0.333333,
+      "ndcg@5_hybrid": 0.436751,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 0.25,
+      "ndcg@5_hybrid_rerank": 0.616744,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.5,
+      "delta_mrr": -0.083333,
+      "delta_ndcg@5": 0.179993
+    },
+    {
+      "query_id": "q019",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.6,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.761192,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.8,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.945702,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.2,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.18451
+    },
+    {
+      "query_id": "q027",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.6,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.717014,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 0.8,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.909652,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.2,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.192638
+    },
+    {
+      "query_id": "q016",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.5,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.802339,
+      "precision@5_hybrid_rerank": 1.0,
+      "recall@5_hybrid_rerank": 0.833333,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.4,
+      "delta_recall@5": 0.333333,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.197661
+    },
+    {
+      "query_id": "q036",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.75,
+      "mrr_hybrid": 1.0,
+      "ndcg@5_hybrid": 0.778319,
+      "precision@5_hybrid_rerank": 0.8,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.976689,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.25,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.19837
+    },
+    {
+      "query_id": "q011",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.333333,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.264882,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.501381,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.166667,
+      "delta_mrr": 0.5,
+      "delta_ndcg@5": 0.236499
+    },
+    {
+      "query_id": "q087",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 0.25,
+      "ndcg@5_hybrid": 0.395068,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 0.5,
+      "ndcg@5_hybrid_rerank": 0.644287,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.25,
+      "delta_ndcg@5": 0.249219
+    },
+    {
+      "query_id": "q001",
+      "precision@5_hybrid": 0.6,
+      "recall@5_hybrid": 0.6,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.424972,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.6,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.695215,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.5,
+      "delta_ndcg@5": 0.270243
+    },
+    {
+      "query_id": "q006",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 0.2,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.306267,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.6,
+      "mrr_hybrid_rerank": 0.5,
+      "ndcg@5_hybrid_rerank": 0.608873,
+      "delta_precision@5": 0.4,
+      "delta_recall@5": 0.4,
+      "delta_mrr": 0.0,
+      "delta_ndcg@5": 0.302606
+    },
+    {
+      "query_id": "q009",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.5,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.494328,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.821873,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.25,
+      "delta_mrr": 0.5,
+      "delta_ndcg@5": 0.327545
+    },
+    {
+      "query_id": "q004",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 1.0,
+      "mrr_hybrid": 0.2,
+      "ndcg@5_hybrid": 0.533005,
+      "precision@5_hybrid_rerank": 0.2,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.886262,
+      "delta_precision@5": 0.0,
+      "delta_recall@5": 0.0,
+      "delta_mrr": 0.8,
+      "delta_ndcg@5": 0.353257
+    },
+    {
+      "query_id": "q045",
+      "precision@5_hybrid": 0.4,
+      "recall@5_hybrid": 0.666667,
+      "mrr_hybrid": 0.333333,
+      "ndcg@5_hybrid": 0.599641,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.987632,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.333333,
+      "delta_mrr": 0.666667,
+      "delta_ndcg@5": 0.387991
+    },
+    {
+      "query_id": "q021",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 0.25,
+      "mrr_hybrid": 0.5,
+      "ndcg@5_hybrid": 0.382467,
+      "precision@5_hybrid_rerank": 0.6,
+      "recall@5_hybrid_rerank": 0.75,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.827581,
+      "delta_precision@5": 0.4,
+      "delta_recall@5": 0.5,
+      "delta_mrr": 0.5,
+      "delta_ndcg@5": 0.445114
+    },
+    {
+      "query_id": "q104",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 0.25,
+      "mrr_hybrid": 0.333333,
+      "ndcg@5_hybrid": 0.407557,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 0.5,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 0.87247,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.25,
+      "delta_mrr": 0.666667,
+      "delta_ndcg@5": 0.464913
+    },
+    {
+      "query_id": "q069",
+      "precision@5_hybrid": 0.2,
+      "recall@5_hybrid": 0.5,
+      "mrr_hybrid": 0.2,
+      "ndcg@5_hybrid": 0.113665,
+      "precision@5_hybrid_rerank": 0.4,
+      "recall@5_hybrid_rerank": 1.0,
+      "mrr_hybrid_rerank": 1.0,
+      "ndcg@5_hybrid_rerank": 1.0,
+      "delta_precision@5": 0.2,
+      "delta_recall@5": 0.5,
+      "delta_mrr": 0.8,
+      "delta_ndcg@5": 0.886335
+    }
+  ],
+  "cases": [
+    {
+      "query_id": "q014",
+      "query": "What is collective self-knowledge distillation for passage retrieval label supervision?",
+      "relevant_chunks": [
+        {
+          "chunk_id": "2205.03273v2-c0003-901c9297",
+          "grade": 3,
+          "rationale": "contribution: set of relevant passages from the bi-encoder teacher as collective knowledge",
+          "hybrid_rank": 7,
+          "cross_encoder_rank": 6,
+          "cross_encoder_score": -0.6455
+        },
+        {
+          "chunk_id": "2205.03273v2-c0005-12c7268a",
+          "grade": 3,
+          "rationale": "proposed collective self-KD using collective knowledge to estimate relevance",
+          "hybrid_rank": 4,
+          "cross_encoder_rank": 12,
+          "cross_encoder_score": -2.3369
+        },
+        {
+          "chunk_id": "2205.03273v2-c0000-7e32f6f3",
+          "grade": 2,
+          "rationale": "abstract of the collective relevance labeling paper",
+          "hybrid_rank": 1,
+          "cross_encoder_rank": 2,
+          "cross_encoder_score": 3.8064
+        },
+        {
+          "chunk_id": "2205.03273v2-c0008-140cc5a1",
+          "grade": 2,
+          "rationale": "collective knowledge distillation strategy where the student shares the teacher architecture",
+          "hybrid_rank": 5,
+          "cross_encoder_rank": 17,
+          "cross_encoder_score": -2.832
+        }
+      ],
+      "bm25_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2205.03273v2-c0001-27fc2789",
+          "score": 33.3812,
+          "grade": 1,
+          "snippet": "While label supervision has a critical role in training bi-encoders, only incomplete labels are ∗Corresponding author. Training strategy KD capacity Efficiency Standard KD (cross-encoder) Self-KD (bi-encoder) Ours Collec"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2205.03273v2-c0014-f11d89db",
+          "score": 32.4871,
+          "grade": 1,
+          "snippet": "Such efficiency gain comes from the difference in the encoding phase. More precisely, given |Q| queries and |D| documents, cross-encoder spends quadratic complexity for encoding, e.g., |Q|×|D| BERT encoding, while our te"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2205.03273v2-c0000-7e32f6f3",
+          "score": 26.8352,
+          "grade": 2,
+          "snippet": "Collective Relevance Labeling for Passage Retrieval Jihyuk Kim Yonsei University jihyukkim@yonsei.ac.kr Minsoo Kim Seoul National University minsoo9574@snu.ac.kr Seung-won Hwang∗ Seoul National University seungwonh@snu.a"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2205.03273v2-c0003-901c9297",
+          "score": 26.6575,
+          "grade": 3,
+          "snippet": "However, while increasing efficiency due to independent encoding of q and p, the bi-encoder teacher provides little additional knowledge to the student. Our contribution is devising a more informed bi-encoder teacher ach"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2205.03273v2-c0005-12c7268a",
+          "score": 25.9522,
+          "grade": 3,
+          "snippet": "= 0 for the others by assuming them to be negatives {p−}: L = − log Rq(p+) (4) = − log eφq(p+) eφq(p+) + ∑ p−eφq(p−) , (5) where, in the official train samples of MSMARCO, p− is randomly sampled from the top-1000 ranked "
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2205.03273v2-c0008-140cc5a1",
+          "score": 24.6083,
+          "grade": 2,
+          "snippet": "Note that, we can reuse the collective centroids for estimating the R∗ q(p) of any p, avoiding redundant BERT encoding. 2.3.2 Collective Knowledge Distillation We now propose efficient distillation strategies for teachin"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2205.03273v2-c0013-f65f6868",
+          "score": 23.6499,
+          "grade": 1,
+          "snippet": "As a result, our student shows closest performance to ColBERT-PRF. This indicates collective knowledge from PRF helps to better labeling relevance and our collective self-KD effectively transfers collective knowledge to "
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2205.03273v2-c0007-54ef55d3",
+          "score": 22.3908,
+          "grade": null,
+          "snippet": "From these, we obtain the top-fp ranked passages, as feedback passages Πl≤fp q = {pl}fp l=1. To extract collective knowledge present in Πl≤fp q , we apply k-means clustering on the token embeddings in Πl≤fp q , i.e., {Wp"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2205.03273v2-c0011-09e49638",
+          "score": 22.1674,
+          "grade": null,
+          "snippet": "The training and evaluation sets contain approximately 500,000 queries and 6,980 queries, respectively, with roughly one relevant positive passage label per query, with binary relevance labels. TREC-DL 2019/2020 (Craswel"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2205.03273v2-c0002-ae16d118",
+          "score": 20.1238,
+          "grade": null,
+          "snippet": "Table 1 contrasts two existing KD strategies with arXiv:2205.03273v2 [cs.IR] 9 May 2022 q Is caffeine a narcotic? p1 An opioid is sometimes called a (relevant) narcotic. The combination of aspirin, butalbital, caffeine, "
+        }
+      ],
+      "dense_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2205.03273v2-c0000-7e32f6f3",
+          "score": 0.8467,
+          "grade": 2,
+          "snippet": "Collective Relevance Labeling for Passage Retrieval Jihyuk Kim Yonsei University jihyukkim@yonsei.ac.kr Minsoo Kim Seoul National University minsoo9574@snu.ac.kr Seung-won Hwang∗ Seoul National University seungwonh@snu.a"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2205.03273v2-c0005-12c7268a",
+          "score": 0.8054,
+          "grade": 3,
+          "snippet": "= 0 for the others by assuming them to be negatives {p−}: L = − log Rq(p+) (4) = − log eφq(p+) eφq(p+) + ∑ p−eφq(p−) , (5) where, in the official train samples of MSMARCO, p− is randomly sampled from the top-1000 ranked "
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2205.03273v2-c0014-f11d89db",
+          "score": 0.7998,
+          "grade": 1,
+          "snippet": "Such efficiency gain comes from the difference in the encoding phase. More precisely, given |Q| queries and |D| documents, cross-encoder spends quadratic complexity for encoding, e.g., |Q|×|D| BERT encoding, while our te"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2205.03273v2-c0001-27fc2789",
+          "score": 0.7997,
+          "grade": 1,
+          "snippet": "While label supervision has a critical role in training bi-encoders, only incomplete labels are ∗Corresponding author. Training strategy KD capacity Efficiency Standard KD (cross-encoder) Self-KD (bi-encoder) Ours Collec"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2205.03273v2-c0008-140cc5a1",
+          "score": 0.7838,
+          "grade": 2,
+          "snippet": "Note that, we can reuse the collective centroids for estimating the R∗ q(p) of any p, avoiding redundant BERT encoding. 2.3.2 Collective Knowledge Distillation We now propose efficient distillation strategies for teachin"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2205.03273v2-c0013-f65f6868",
+          "score": 0.7743,
+          "grade": 1,
+          "snippet": "As a result, our student shows closest performance to ColBERT-PRF. This indicates collective knowledge from PRF helps to better labeling relevance and our collective self-KD effectively transfers collective knowledge to "
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2504.01883v1-c0018-7be8bac9",
+          "score": 0.7737,
+          "grade": null,
+          "snippet": "Centralized RAG has shown impressive performance in various tasks, including fewshot learning, open-ended question answering, and knowledge-grounded generation. Data-Centric RAG. Recent works have explored the impact of "
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2402.11035v3-c0000-e0a931f2",
+          "score": 0.7704,
+          "grade": null,
+          "snippet": "Dense Passage Retrieval: Is it Retrieving? Benjamin Reichman Georgia Institute of Technology bzr@gatech.edu Larry Heck Georgia Institute of Technology larryheck@gatech.edu Abstract Large Language Models (LLMs) internally"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2610.40122v1-c0047-4c647a79",
+          "score": 0.7696,
+          "grade": null,
+          "snippet": "This result highlights promising directions for future work by improving how cross-passage training pairs are constructed for self-supervised retrieval model training. The analysis does not imply that within-passage sign"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2205.03273v2-c0003-901c9297",
+          "score": 0.7688,
+          "grade": 3,
+          "snippet": "However, while increasing efficiency due to independent encoding of q and p, the bi-encoder teacher provides little additional knowledge to the student. Our contribution is devising a more informed bi-encoder teacher ach"
+        }
+      ],
+      "hybrid_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2205.03273v2-c0000-7e32f6f3",
+          "score": 0.0323,
+          "grade": 2,
+          "snippet": "Collective Relevance Labeling for Passage Retrieval Jihyuk Kim Yonsei University jihyukkim@yonsei.ac.kr Minsoo Kim Seoul National University minsoo9574@snu.ac.kr Seung-won Hwang∗ Seoul National University seungwonh@snu.a"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2205.03273v2-c0001-27fc2789",
+          "score": 0.032,
+          "grade": 1,
+          "snippet": "While label supervision has a critical role in training bi-encoders, only incomplete labels are ∗Corresponding author. Training strategy KD capacity Efficiency Standard KD (cross-encoder) Self-KD (bi-encoder) Ours Collec"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2205.03273v2-c0014-f11d89db",
+          "score": 0.032,
+          "grade": 1,
+          "snippet": "Such efficiency gain comes from the difference in the encoding phase. More precisely, given |Q| queries and |D| documents, cross-encoder spends quadratic complexity for encoding, e.g., |Q|×|D| BERT encoding, while our te"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2205.03273v2-c0005-12c7268a",
+          "score": 0.0315,
+          "grade": 3,
+          "snippet": "= 0 for the others by assuming them to be negatives {p−}: L = − log Rq(p+) (4) = − log eφq(p+) eφq(p+) + ∑ p−eφq(p−) , (5) where, in the official train samples of MSMARCO, p− is randomly sampled from the top-1000 ranked "
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2205.03273v2-c0008-140cc5a1",
+          "score": 0.0305,
+          "grade": 2,
+          "snippet": "Note that, we can reuse the collective centroids for estimating the R∗ q(p) of any p, avoiding redundant BERT encoding. 2.3.2 Collective Knowledge Distillation We now propose efficient distillation strategies for teachin"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2205.03273v2-c0013-f65f6868",
+          "score": 0.0301,
+          "grade": 1,
+          "snippet": "As a result, our student shows closest performance to ColBERT-PRF. This indicates collective knowledge from PRF helps to better labeling relevance and our collective self-KD effectively transfers collective knowledge to "
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2205.03273v2-c0003-901c9297",
+          "score": 0.0299,
+          "grade": 3,
+          "snippet": "However, while increasing efficiency due to independent encoding of q and p, the bi-encoder teacher provides little additional knowledge to the student. Our contribution is devising a more informed bi-encoder teacher ach"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2205.03273v2-c0011-09e49638",
+          "score": 0.0282,
+          "grade": null,
+          "snippet": "The training and evaluation sets contain approximately 500,000 queries and 6,980 queries, respectively, with roughly one relevant positive passage label per query, with binary relevance labels. TREC-DL 2019/2020 (Craswel"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2205.03273v2-c0007-54ef55d3",
+          "score": 0.028,
+          "grade": null,
+          "snippet": "From these, we obtain the top-fp ranked passages, as feedback passages Πl≤fp q = {pl}fp l=1. To extract collective knowledge present in Πl≤fp q , we apply k-means clustering on the token embeddings in Πl≤fp q , i.e., {Wp"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2205.03273v2-c0006-c5502e57",
+          "score": 0.0276,
+          "grade": null,
+          "snippet": "Our distinction is leveraging PRF for labeling (at train time) to augment the capacity of bi-encoder teacher. This is an important distinction, as it provides substantial benefits as follows: (1) Train-time PRF is more r"
+        }
+      ],
+      "reranked_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2205.03273v2-c0001-27fc2789",
+          "score": 4.3355,
+          "grade": 1,
+          "snippet": "While label supervision has a critical role in training bi-encoders, only incomplete labels are ∗Corresponding author. Training strategy KD capacity Efficiency Standard KD (cross-encoder) Self-KD (bi-encoder) Ours Collec",
+          "hybrid_rank": 2
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2205.03273v2-c0000-7e32f6f3",
+          "score": 3.8064,
+          "grade": 2,
+          "snippet": "Collective Relevance Labeling for Passage Retrieval Jihyuk Kim Yonsei University jihyukkim@yonsei.ac.kr Minsoo Kim Seoul National University minsoo9574@snu.ac.kr Seung-won Hwang∗ Seoul National University seungwonh@snu.a",
+          "hybrid_rank": 1
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2205.03273v2-c0014-f11d89db",
+          "score": 2.3786,
+          "grade": 1,
+          "snippet": "Such efficiency gain comes from the difference in the encoding phase. More precisely, given |Q| queries and |D| documents, cross-encoder spends quadratic complexity for encoding, e.g., |Q|×|D| BERT encoding, while our te",
+          "hybrid_rank": 3
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2205.03273v2-c0013-f65f6868",
+          "score": 0.012,
+          "grade": 1,
+          "snippet": "As a result, our student shows closest performance to ColBERT-PRF. This indicates collective knowledge from PRF helps to better labeling relevance and our collective self-KD effectively transfers collective knowledge to ",
+          "hybrid_rank": 6
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2504.01883v1-c0003-92c75201",
+          "score": -0.159,
+          "grade": 0,
+          "snippet": "This is particularly advantageous in low-resource settings, where individual clients may have limited local data. By pooling their knowledge through a shared passage store, clients gain access to a broader and more diver",
+          "hybrid_rank": 16
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2205.03273v2-c0003-901c9297",
+          "score": -0.6455,
+          "grade": 3,
+          "snippet": "However, while increasing efficiency due to independent encoding of q and p, the bi-encoder teacher provides little additional knowledge to the student. Our contribution is devising a more informed bi-encoder teacher ach",
+          "hybrid_rank": 7
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2610.40122v1-c0026-b84c0590",
+          "score": -0.7973,
+          "grade": null,
+          "snippet": "Our machinery is standard: soft targets from a better-informed view (Hinton et al., 2015), distillation that transfers geometry rather than logits (Park et al., 2019; Tung & Mori, 2019), and InfoNCE read through alignmen",
+          "hybrid_rank": 26
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2610.40122v1-c0004-f9c51094",
+          "score": -1.1964,
+          "grade": null,
+          "snippet": "Contrastive methods look beyond the span, but pair it with a second span chosen by position or at random. They reduce the relation between the two to a single label, same document or not, applied with equal weight whethe",
+          "hybrid_rank": 11
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2610.40122v1-c0001-beafdd17",
+          "score": -1.3806,
+          "grade": null,
+          "snippet": "1 INTRODUCTION Dense retrievers are a core component of modern search, open-domain question answering and retrieval-augmented generation (RAG). A dual encoder maps queries and passages to vectors in a shared space and re",
+          "hybrid_rank": 15
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2610.40122v1-c0006-0574703d",
+          "score": -1.629,
+          "grade": null,
+          "snippet": "2 CROSS-PASSAGE RETRIEVAL PRE-TRAINING Established retrieval pre-training objectives learn a passage’s embedding from the passage itself or from heuristic pairs, such as random crops or adjacent spans. xPRT instead learn",
+          "hybrid_rank": 28
+        }
+      ],
+      "metrics": {
+        "hybrid": {
+          "precision@5": 0.6,
+          "recall@5": 0.75,
+          "mrr": 1.0,
+          "ndcg@5": 0.569099
+        },
+        "hybrid_rerank": {
+          "precision@5": 0.2,
+          "recall@5": 0.25,
+          "mrr": 0.5,
+          "ndcg@5": 0.261964
+        },
+        "delta": {
+          "precision@5": -0.4,
+          "recall@5": -0.5,
+          "mrr": -0.5,
+          "ndcg@5": -0.307135
+        }
+      },
+      "signals": {
+        "relevant_demoted_out_of_top5": [
+          "2205.03273v2-c0005-12c7268a",
+          "2205.03273v2-c0008-140cc5a1"
+        ],
+        "entered_top5": [
+          "2205.03273v2-c0013-f65f6868",
+          "2504.01883v1-c0003-92c75201"
+        ],
+        "entered_top5_judged_not_relevant": [
+          "2205.03273v2-c0013-f65f6868",
+          "2504.01883v1-c0003-92c75201"
+        ],
+        "entered_top5_unjudged": [],
+        "relevant_in_hybrid_top5": [
+          "2205.03273v2-c0000-7e32f6f3",
+          "2205.03273v2-c0005-12c7268a",
+          "2205.03273v2-c0008-140cc5a1"
+        ],
+        "relevant_in_reranked_top5": [
+          "2205.03273v2-c0000-7e32f6f3"
+        ],
+        "relevant_chunks_not_in_reranked_top10": [
+          "2205.03273v2-c0005-12c7268a",
+          "2205.03273v2-c0008-140cc5a1"
+        ]
+      }
+    },
+    {
+      "query_id": "q022",
+      "query": "How does the Associative Transformer use a shared workspace bottleneck?",
+      "relevant_chunks": [
+        {
+          "chunk_id": "2309.12862v4-c0000-d5f0a275",
+          "grade": 3,
+          "rationale": "Global Workspace Theory: modules compete to write to a shared workspace through a bottleneck",
+          "hybrid_rank": 4,
+          "cross_encoder_rank": 2,
+          "cross_encoder_score": 3.8308
+        },
+        {
+          "chunk_id": "2309.12862v4-c0001-348ccd27",
+          "grade": 3,
+          "rationale": "describes the bottleneck/shared workspace architecture",
+          "hybrid_rank": 1,
+          "cross_encoder_rank": 1,
+          "cross_encoder_score": 4.8369
+        },
+        {
+          "chunk_id": "2309.12862v4-c0004-2d399e8a",
+          "grade": 3,
+          "rationale": "Global Workspace Layer: low-rank explicit memory, bottleneck attention, associative memory",
+          "hybrid_rank": 2,
+          "cross_encoder_rank": 3,
+          "cross_encoder_score": 3.5571
+        },
+        {
+          "chunk_id": "2309.12862v4-c0006-ba7b4d8a",
+          "grade": 3,
+          "rationale": "Figure 1: sparse bottleneck selection updates the explicit memory; Hopfield network reads it",
+          "hybrid_rank": 5,
+          "cross_encoder_rank": 6,
+          "cross_encoder_score": 2.5301
+        },
+        {
+          "chunk_id": "2309.12862v4-c0024-f0914b56",
+          "grade": 2,
+          "rationale": "conclusion: bottleneck attention in explicit memory plus associative memory",
+          "hybrid_rank": 3,
+          "cross_encoder_rank": 4,
+          "cross_encoder_score": 3.5055
+        }
+      ],
+      "bm25_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2309.12862v4-c0001-348ccd27",
+          "score": 31.3172,
+          "grade": 3,
+          "snippet": "GWT explains a fundamental cognitive architecture for working memory where diverse specialized modules compete to write information into a shared workspace through a communication bottle- *Both authors contributed equall"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2309.12862v4-c0003-2ba078b0",
+          "score": 29.2235,
+          "grade": 1,
+          "snippet": "Unlike the vast majority of methods that employ latent memory, our proposed method leverages both explicit memory and associative memory for enhanced contextual learning capability. In a similar approach to constructing "
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2309.12862v4-c0000-d5f0a275",
+          "score": 28.2486,
+          "grade": 3,
+          "snippet": "Associative Transformer Yuwei Sun1,2, Hideya Ochiai3, Zhirong Wu4, Stephen Lin4* , Ryota Kanai1* 1Araya Research, 2RIKEN AIP, 3The University of Tokyo, 4Microsoft Research Abstract Emerging from the pairwise attention in"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2309.12862v4-c0004-2d399e8a",
+          "score": 26.0259,
+          "grade": 3,
+          "snippet": "This approach is fundamentally different from the previous studies such as Energy Transformer [35] that mainly focused on utilizing Hopfield networks independently of the attention mechanism. 3. Associative Transformer T"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2309.12862v4-c0024-f0914b56",
+          "score": 24.4644,
+          "grade": 2,
+          "snippet": "By contrast, AiT utilized the concatenated tokens of images and questions for the same operations in the proposed Global Workspace Layer. 5. Conclusions We proposed the Associative Transformer (AiT) based on the bottlene"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2309.12862v4-c0006-ba7b4d8a",
+          "score": 23.4506,
+          "grade": 3,
+          "snippet": "FF Global workspace layer X Multi-head self attention (0.45M) … ViT Blocks (12) … AiT Blocks (6) Enhanced layer efficiency 𝑉! Ξ! 𝑉\"! EWMA Ξ#! Ξ! Figure 1. The scheme of the Associative Transformer (AiT). (a) In a global "
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2309.12862v4-c0013-95eac88f",
+          "score": 22.2607,
+          "grade": null,
+          "snippet": "We compare AiT with a broad range of conventional sparse Transformers in terms of model performance and parameter efficiency. Comprehensive ablation studies demonstrate the effectiveness of the bottleneck attention and a"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2309.12862v4-c0032-0ebf9e70",
+          "score": 21.7599,
+          "grade": 0,
+          "snippet": "Lastly, we investigate whether the model incorporates a bottleneck with a limited capacity to regulate the information flow passing through the workspace. C. Experimental settings and hyperparameters Table 8 presents the"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2309.12862v4-c0002-2fe013da",
+          "score": 20.6975,
+          "grade": null,
+          "snippet": "Overall, our main contributions are three-fold: 1) We propose the Associative Transformer (AiT) to tackle inefficient sparse attention mechanisms in conventional Transformers, leveraging emerging specialized priors for g"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2309.12862v4-c0005-73fa0d2b",
+          "score": 20.5845,
+          "grade": null,
+          "snippet": "In practice, the GWL can be integrated with conventional attention layers to enhance the efficiency of Transformer models, boosting their ability to learn abstract spatial relations across samples and time steps. 3.1. Vi"
+        }
+      ],
+      "dense_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2309.12862v4-c0001-348ccd27",
+          "score": 0.7681,
+          "grade": 3,
+          "snippet": "GWT explains a fundamental cognitive architecture for working memory where diverse specialized modules compete to write information into a shared workspace through a communication bottle- *Both authors contributed equall"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2309.12862v4-c0004-2d399e8a",
+          "score": 0.7639,
+          "grade": 3,
+          "snippet": "This approach is fundamentally different from the previous studies such as Energy Transformer [35] that mainly focused on utilizing Hopfield networks independently of the attention mechanism. 3. Associative Transformer T"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2309.12862v4-c0024-f0914b56",
+          "score": 0.7611,
+          "grade": 2,
+          "snippet": "By contrast, AiT utilized the concatenated tokens of images and questions for the same operations in the proposed Global Workspace Layer. 5. Conclusions We proposed the Associative Transformer (AiT) based on the bottlene"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2309.12862v4-c0006-ba7b4d8a",
+          "score": 0.7539,
+          "grade": 3,
+          "snippet": "FF Global workspace layer X Multi-head self attention (0.45M) … ViT Blocks (12) … AiT Blocks (6) Enhanced layer efficiency 𝑉! Ξ! 𝑉\"! EWMA Ξ#! Ξ! Figure 1. The scheme of the Associative Transformer (AiT). (a) In a global "
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2501.09223v4-c0119-c502ceaa",
+          "score": 0.7507,
+          "grade": 0,
+          "snippet": "Consider, for example, a Transformer decoder withL stacked blocks. To distribute the computation load, each block is assigned to a worker. See the following illustration for a single run of the forward and backward passe"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2309.12862v4-c0000-d5f0a275",
+          "score": 0.7476,
+          "grade": 3,
+          "snippet": "Associative Transformer Yuwei Sun1,2, Hideya Ochiai3, Zhirong Wu4, Stephen Lin4* , Ryota Kanai1* 1Araya Research, 2RIKEN AIP, 3The University of Tokyo, 4Microsoft Research Abstract Emerging from the pairwise attention in"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2501.09223v4-c0120-fb05f95d",
+          "score": 0.742,
+          "grade": null,
+          "snippet": "As a result, we distribute a large matrix multiplication across multiple devices, each of which may have relatively small memory. From the perspective of modern GPU design, tensor parallelism over GPUs provides a two-lev"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2309.12862v4-c0034-bbac29b0",
+          "score": 0.7415,
+          "grade": null,
+          "snippet": "D. Algorithm Algorithm 1 Global Workspace Layer 1: Main program 2: Input: tokens from the previous layers: V ∈ RB×N×E; learnable low-rank priors: γ ∈ RM×D 3: Squash layer concatenates tokens in the batch: Ξ ∈ RBN×E ← V ∈"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2309.12862v4-c0032-0ebf9e70",
+          "score": 0.7286,
+          "grade": 0,
+          "snippet": "Lastly, we investigate whether the model incorporates a bottleneck with a limited capacity to regulate the information flow passing through the workspace. C. Experimental settings and hyperparameters Table 8 presents the"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2309.12862v4-c0013-95eac88f",
+          "score": 0.7243,
+          "grade": null,
+          "snippet": "We compare AiT with a broad range of conventional sparse Transformers in terms of model performance and parameter efficiency. Comprehensive ablation studies demonstrate the effectiveness of the bottleneck attention and a"
+        }
+      ],
+      "hybrid_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2309.12862v4-c0001-348ccd27",
+          "score": 0.0328,
+          "grade": 3,
+          "snippet": "GWT explains a fundamental cognitive architecture for working memory where diverse specialized modules compete to write information into a shared workspace through a communication bottle- *Both authors contributed equall"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2309.12862v4-c0004-2d399e8a",
+          "score": 0.0318,
+          "grade": 3,
+          "snippet": "This approach is fundamentally different from the previous studies such as Energy Transformer [35] that mainly focused on utilizing Hopfield networks independently of the attention mechanism. 3. Associative Transformer T"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2309.12862v4-c0024-f0914b56",
+          "score": 0.0313,
+          "grade": 2,
+          "snippet": "By contrast, AiT utilized the concatenated tokens of images and questions for the same operations in the proposed Global Workspace Layer. 5. Conclusions We proposed the Associative Transformer (AiT) based on the bottlene"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2309.12862v4-c0000-d5f0a275",
+          "score": 0.031,
+          "grade": 3,
+          "snippet": "Associative Transformer Yuwei Sun1,2, Hideya Ochiai3, Zhirong Wu4, Stephen Lin4* , Ryota Kanai1* 1Araya Research, 2RIKEN AIP, 3The University of Tokyo, 4Microsoft Research Abstract Emerging from the pairwise attention in"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2309.12862v4-c0006-ba7b4d8a",
+          "score": 0.0308,
+          "grade": 3,
+          "snippet": "FF Global workspace layer X Multi-head self attention (0.45M) … ViT Blocks (12) … AiT Blocks (6) Enhanced layer efficiency 𝑉! Ξ! 𝑉\"! EWMA Ξ#! Ξ! Figure 1. The scheme of the Associative Transformer (AiT). (a) In a global "
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2309.12862v4-c0013-95eac88f",
+          "score": 0.0292,
+          "grade": null,
+          "snippet": "We compare AiT with a broad range of conventional sparse Transformers in terms of model performance and parameter efficiency. Comprehensive ablation studies demonstrate the effectiveness of the bottleneck attention and a"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2309.12862v4-c0032-0ebf9e70",
+          "score": 0.0292,
+          "grade": 0,
+          "snippet": "Lastly, we investigate whether the model incorporates a bottleneck with a limited capacity to regulate the information flow passing through the workspace. C. Experimental settings and hyperparameters Table 8 presents the"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2309.12862v4-c0034-bbac29b0",
+          "score": 0.0284,
+          "grade": null,
+          "snippet": "D. Algorithm Algorithm 1 Global Workspace Layer 1: Main program 2: Input: tokens from the previous layers: V ∈ RB×N×E; learnable low-rank priors: γ ∈ RM×D 3: Squash layer concatenates tokens in the batch: Ξ ∈ RBN×E ← V ∈"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2309.12862v4-c0003-2ba078b0",
+          "score": 0.028,
+          "grade": 1,
+          "snippet": "Unlike the vast majority of methods that employ latent memory, our proposed method leverages both explicit memory and associative memory for enhanced contextual learning capability. In a similar approach to constructing "
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2309.12862v4-c0002-2fe013da",
+          "score": 0.0278,
+          "grade": null,
+          "snippet": "Overall, our main contributions are three-fold: 1) We propose the Associative Transformer (AiT) to tackle inefficient sparse attention mechanisms in conventional Transformers, leveraging emerging specialized priors for g"
+        }
+      ],
+      "reranked_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2309.12862v4-c0001-348ccd27",
+          "score": 4.8369,
+          "grade": 3,
+          "snippet": "GWT explains a fundamental cognitive architecture for working memory where diverse specialized modules compete to write information into a shared workspace through a communication bottle- *Both authors contributed equall",
+          "hybrid_rank": 1
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2309.12862v4-c0000-d5f0a275",
+          "score": 3.8308,
+          "grade": 3,
+          "snippet": "Associative Transformer Yuwei Sun1,2, Hideya Ochiai3, Zhirong Wu4, Stephen Lin4* , Ryota Kanai1* 1Araya Research, 2RIKEN AIP, 3The University of Tokyo, 4Microsoft Research Abstract Emerging from the pairwise attention in",
+          "hybrid_rank": 4
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2309.12862v4-c0004-2d399e8a",
+          "score": 3.5571,
+          "grade": 3,
+          "snippet": "This approach is fundamentally different from the previous studies such as Energy Transformer [35] that mainly focused on utilizing Hopfield networks independently of the attention mechanism. 3. Associative Transformer T",
+          "hybrid_rank": 2
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2309.12862v4-c0024-f0914b56",
+          "score": 3.5055,
+          "grade": 2,
+          "snippet": "By contrast, AiT utilized the concatenated tokens of images and questions for the same operations in the proposed Global Workspace Layer. 5. Conclusions We proposed the Associative Transformer (AiT) based on the bottlene",
+          "hybrid_rank": 3
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2309.12862v4-c0032-0ebf9e70",
+          "score": 2.6559,
+          "grade": 0,
+          "snippet": "Lastly, we investigate whether the model incorporates a bottleneck with a limited capacity to regulate the information flow passing through the workspace. C. Experimental settings and hyperparameters Table 8 presents the",
+          "hybrid_rank": 7
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2309.12862v4-c0006-ba7b4d8a",
+          "score": 2.5301,
+          "grade": 3,
+          "snippet": "FF Global workspace layer X Multi-head self attention (0.45M) … ViT Blocks (12) … AiT Blocks (6) Enhanced layer efficiency 𝑉! Ξ! 𝑉\"! EWMA Ξ#! Ξ! Figure 1. The scheme of the Associative Transformer (AiT). (a) In a global ",
+          "hybrid_rank": 5
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2309.12862v4-c0003-2ba078b0",
+          "score": 2.2808,
+          "grade": 1,
+          "snippet": "Unlike the vast majority of methods that employ latent memory, our proposed method leverages both explicit memory and associative memory for enhanced contextual learning capability. In a similar approach to constructing ",
+          "hybrid_rank": 9
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2309.12862v4-c0002-2fe013da",
+          "score": 0.7842,
+          "grade": null,
+          "snippet": "Overall, our main contributions are three-fold: 1) We propose the Associative Transformer (AiT) to tackle inefficient sparse attention mechanisms in conventional Transformers, leveraging emerging specialized priors for g",
+          "hybrid_rank": 10
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2309.12862v4-c0013-95eac88f",
+          "score": 0.7739,
+          "grade": null,
+          "snippet": "We compare AiT with a broad range of conventional sparse Transformers in terms of model performance and parameter efficiency. Comprehensive ablation studies demonstrate the effectiveness of the bottleneck attention and a",
+          "hybrid_rank": 6
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2309.12862v4-c0005-73fa0d2b",
+          "score": 0.2775,
+          "grade": null,
+          "snippet": "In practice, the GWL can be integrated with conventional attention layers to enhance the efficiency of Transformer models, boosting their ability to learn abstract spatial relations across samples and time steps. 3.1. Vi",
+          "hybrid_rank": 28
+        }
+      ],
+      "metrics": {
+        "hybrid": {
+          "precision@5": 1.0,
+          "recall@5": 1.0,
+          "mrr": 1.0,
+          "ndcg@5": 0.976294
+        },
+        "hybrid_rerank": {
+          "precision@5": 0.8,
+          "recall@5": 0.8,
+          "mrr": 1.0,
+          "ndcg@5": 0.848979
+        },
+        "delta": {
+          "precision@5": -0.2,
+          "recall@5": -0.2,
+          "mrr": 0.0,
+          "ndcg@5": -0.127315
+        }
+      },
+      "signals": {
+        "relevant_demoted_out_of_top5": [
+          "2309.12862v4-c0006-ba7b4d8a"
+        ],
+        "entered_top5": [
+          "2309.12862v4-c0032-0ebf9e70"
+        ],
+        "entered_top5_judged_not_relevant": [
+          "2309.12862v4-c0032-0ebf9e70"
+        ],
+        "entered_top5_unjudged": [],
+        "relevant_in_hybrid_top5": [
+          "2309.12862v4-c0001-348ccd27",
+          "2309.12862v4-c0004-2d399e8a",
+          "2309.12862v4-c0024-f0914b56",
+          "2309.12862v4-c0000-d5f0a275",
+          "2309.12862v4-c0006-ba7b4d8a"
+        ],
+        "relevant_in_reranked_top5": [
+          "2309.12862v4-c0001-348ccd27",
+          "2309.12862v4-c0000-d5f0a275",
+          "2309.12862v4-c0004-2d399e8a",
+          "2309.12862v4-c0024-f0914b56"
+        ],
+        "relevant_chunks_not_in_reranked_top10": []
+      }
+    },
+    {
+      "query_id": "q002",
+      "query": "What two essential parts does the meta-prompt in OPRO contain?",
+      "relevant_chunks": [
+        {
+          "chunk_id": "2309.03409v3-c0005-89e6071b",
+          "grade": 3,
+          "rationale": "OPRO overview: meta-prompt holds solution-score pairs and a task description",
+          "hybrid_rank": 1,
+          "cross_encoder_rank": 2,
+          "cross_encoder_score": 2.8178
+        },
+        {
+          "chunk_id": "2309.03409v3-c0006-f1aa1840",
+          "grade": 3,
+          "rationale": "'the meta-prompt contains the following two essential parts' and describes them",
+          "hybrid_rank": 15,
+          "cross_encoder_rank": 14,
+          "cross_encoder_score": -3.9632
+        },
+        {
+          "chunk_id": "2309.03409v3-c0004-5c460844",
+          "grade": 2,
+          "rationale": "prompt-optimisation version of the meta-prompt: past prompts with accuracies plus problem description",
+          "hybrid_rank": 3,
+          "cross_encoder_rank": 1,
+          "cross_encoder_score": 3.3714
+        },
+        {
+          "chunk_id": "2309.03409v3-c0018-47000e18",
+          "grade": 2,
+          "rationale": "meta-prompt design for prompt optimisation: exemplars and instructions in the meta-prompt",
+          "hybrid_rank": 2,
+          "cross_encoder_rank": 3,
+          "cross_encoder_score": 0.992
+        }
+      ],
+      "bm25_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2309.03409v3-c0006-f1aa1840",
+          "score": 25.5648,
+          "grade": 3,
+          "snippet": "We first outline the desired features of LLMs for optimization, then describe the key design choices based on these desirables. 2.1 DESIRABLES OF OPTIMIZATION BY LLMS Making use of natural language descriptions. The main"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2309.03409v3-c0042-05beee14",
+          "score": 25.362,
+          "grade": 1,
+          "snippet": "Of course, overfitting still occurs in the instructions found by our prompt optimization: in Table 7 and 10, our training accuracies are often 5%-20% higher than our test accuracies, despite that our test and overall acc"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2309.03409v3-c0005-89e6071b",
+          "score": 24.0237,
+          "grade": 3,
+          "snippet": "Starting from initial prompts with low task accuracies, we show that all LLMs in our evaluation are able to 2 Large Language Models as Optimizers scores generated solutions LLM as optimizer objective function evaluator r"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2309.03409v3-c0018-47000e18",
+          "score": 21.7131,
+          "grade": 2,
+          "snippet": "This is applicable to pretrained LLMs without instruction tuning, where the prompt is formatted as a sequence of QA pairs. We exemplify these prompting formats in Appendix B. 4.2 META-PROMPT DESIGN Figure 3 shows an exam"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2309.03409v3-c0004-5c460844",
+          "score": 21.2439,
+          "grade": 2,
+          "snippet": "The prompt to the LLM serves as a call to the optimizer, and we name it the meta-prompt. Figure 3 shows an example. The meta-prompt contains two core pieces of information. The first piece is previously generated prompts"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2309.03409v3-c0044-6cf1e2d4",
+          "score": 16.8509,
+          "grade": null,
+          "snippet": "Figure 12: Comparison with EvoPrompt in prompt optimization. We use the gpt-3.5-turbo optimizer for both experiments. “EvoPrompt (GA)” uses the meta-prompt from Guo et al. (2023), Figure 1; “EvoPrompt (DE)” uses the meta"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2309.03409v3-c0000-51742f9b",
+          "score": 16.5443,
+          "grade": null,
+          "snippet": "LARGE LANGUAGE MODELS AS OPTIMIZERS Chengrun Yang* Xuezhi Wang Yifeng Lu Hanxiao Liu Quoc V. Le Denny Zhou Xinyun Chen* {chengrun, xuezhiw, yifenglu, hanxiaol}@google.com {qvl, dennyzhou, xinyunchen}@google.com Google De"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2309.03409v3-c0019-888dff50",
+          "score": 16.5398,
+          "grade": 0,
+          "snippet": "5 PROMPT OPTIMIZATION EXPERIMENTS We present the evaluation results for prompt optimization in this section. Our experiments demonstrate that OPRO brings a significant performance gain across the board, with different co"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2309.03409v3-c0017-da0a81e4",
+          "score": 15.8397,
+          "grade": 1,
+          "snippet": "We say your output is wrong if your output is different from the given output, and we say your output is correct if they are the same. input: Q: Alannah, Beatrix, and Queen are preparing for the new school year and have "
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2309.03409v3-c0020-17b72372",
+          "score": 15.6516,
+          "grade": null,
+          "snippet": "Since text-bison has been instruction-tuned, the optimizer LLM generates Q_begin and Q_end instructions when text-bison is used as the scorer. Benchmarks. Our primary evaluation benchmarks are GSM8K (Cobbe et al., 2021) "
+        }
+      ],
+      "dense_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2309.03409v3-c0016-e70f2643",
+          "score": 0.714,
+          "grade": 1,
+          "snippet": "In addition, the optimization landscape of some objective functions are too bumpy for the LLM to propose a correct descending direction, causing the optimization to get stuck halfway. We further elaborate our observed fa"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2309.03409v3-c0005-89e6071b",
+          "score": 0.7118,
+          "grade": 3,
+          "snippet": "Starting from initial prompts with low task accuracies, we show that all LLMs in our evaluation are able to 2 Large Language Models as Optimizers scores generated solutions LLM as optimizer objective function evaluator r"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2309.03409v3-c0018-47000e18",
+          "score": 0.7088,
+          "grade": 2,
+          "snippet": "This is applicable to pretrained LLMs without instruction tuning, where the prompt is formatted as a sequence of QA pairs. We exemplify these prompting formats in Appendix B. 4.2 META-PROMPT DESIGN Figure 3 shows an exam"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2309.03409v3-c0019-888dff50",
+          "score": 0.706,
+          "grade": 0,
+          "snippet": "5 PROMPT OPTIMIZATION EXPERIMENTS We present the evaluation results for prompt optimization in this section. Our experiments demonstrate that OPRO brings a significant performance gain across the board, with different co"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2309.03409v3-c0004-5c460844",
+          "score": 0.7034,
+          "grade": 2,
+          "snippet": "The prompt to the LLM serves as a call to the optimizer, and we name it the meta-prompt. Figure 3 shows an example. The meta-prompt contains two core pieces of information. The first piece is previously generated prompts"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2309.03409v3-c0031-198e3d74",
+          "score": 0.6834,
+          "grade": null,
+          "snippet": "Meta-prompt design. The meta-prompt design is crucial in achieving good prompt optimization performance. We investigate the following core design choices: • The order of the previous instructions. We compare the followin"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2501.17486v1-c0017-d42d6cc2",
+          "score": 0.6758,
+          "grade": null,
+          "snippet": "URL https: //arxiv.org/abs/2402.08268. Lu, Y., Bartolo, M., Moore, A., Riedel, S., and Stenetorp, P. Fantastically ordered prompts and where to find them: Overcoming few-shot prompt order sensitivity. arXiv preprint arXi"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2309.03409v3-c0043-3f161fc1",
+          "score": 0.6693,
+          "grade": null,
+          "snippet": "Again, we observe that OPRO performance steadily improves with more optimization steps. On the other hand, both versions of EvoPrompt even degrade the performance on GSM8K. The main reason is because EvoPrompt does not u"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2309.03409v3-c0065-4be1eaa5",
+          "score": 0.6603,
+          "grade": null,
+          "snippet": "It is</TEXT> Precision: 19 <TEXT>So how can we find out what this equation means?</TEXT> Precision: 20 <TEXT>Solutions:</TEXT> Figure 21: An example of the meta-prompt for prompt optimization with pre-trained PaLM 2-L on"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2501.09223v4-c0192-73959fdc",
+          "score": 0.6569,
+          "grade": null,
+          "snippet": "For example, we can delimit sections of text using quotes and prompt LLMs accordingly (e.g., adding a sentence like “the input text is delimited by double quotes” to the prompt). Above, we have discussed only a few strat"
+        }
+      ],
+      "hybrid_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2309.03409v3-c0005-89e6071b",
+          "score": 0.032,
+          "grade": 3,
+          "snippet": "Starting from initial prompts with low task accuracies, we show that all LLMs in our evaluation are able to 2 Large Language Models as Optimizers scores generated solutions LLM as optimizer objective function evaluator r"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2309.03409v3-c0018-47000e18",
+          "score": 0.0315,
+          "grade": 2,
+          "snippet": "This is applicable to pretrained LLMs without instruction tuning, where the prompt is formatted as a sequence of QA pairs. We exemplify these prompting formats in Appendix B. 4.2 META-PROMPT DESIGN Figure 3 shows an exam"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2309.03409v3-c0004-5c460844",
+          "score": 0.0308,
+          "grade": 2,
+          "snippet": "The prompt to the LLM serves as a call to the optimizer, and we name it the meta-prompt. Figure 3 shows an example. The meta-prompt contains two core pieces of information. The first piece is previously generated prompts"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2309.03409v3-c0019-888dff50",
+          "score": 0.0303,
+          "grade": 0,
+          "snippet": "5 PROMPT OPTIMIZATION EXPERIMENTS We present the evaluation results for prompt optimization in this section. Our experiments demonstrate that OPRO brings a significant performance gain across the board, with different co"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2309.03409v3-c0042-05beee14",
+          "score": 0.0295,
+          "grade": 1,
+          "snippet": "Of course, overfitting still occurs in the instructions found by our prompt optimization: in Table 7 and 10, our training accuracies are often 5%-20% higher than our test accuracies, despite that our test and overall acc"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2309.03409v3-c0016-e70f2643",
+          "score": 0.0291,
+          "grade": 1,
+          "snippet": "In addition, the optimization landscape of some objective functions are too bumpy for the LLM to propose a correct descending direction, causing the optimization to get stuck halfway. We further elaborate our observed fa"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2309.03409v3-c0043-3f161fc1",
+          "score": 0.0284,
+          "grade": null,
+          "snippet": "Again, we observe that OPRO performance steadily improves with more optimization steps. On the other hand, both versions of EvoPrompt even degrade the performance on GSM8K. The main reason is because EvoPrompt does not u"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2309.03409v3-c0000-51742f9b",
+          "score": 0.0281,
+          "grade": null,
+          "snippet": "LARGE LANGUAGE MODELS AS OPTIMIZERS Chengrun Yang* Xuezhi Wang Yifeng Lu Hanxiao Liu Quoc V. Le Denny Zhou Xinyun Chen* {chengrun, xuezhiw, yifenglu, hanxiaol}@google.com {qvl, dennyzhou, xinyunchen}@google.com Google De"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2309.03409v3-c0065-4be1eaa5",
+          "score": 0.0275,
+          "grade": null,
+          "snippet": "It is</TEXT> Precision: 19 <TEXT>So how can we find out what this equation means?</TEXT> Precision: 20 <TEXT>Solutions:</TEXT> Figure 21: An example of the meta-prompt for prompt optimization with pre-trained PaLM 2-L on"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2309.03409v3-c0024-e36547e7",
+          "score": 0.0266,
+          "grade": null,
+          "snippet": "The optimization curve in Figure 4(a) shows a similar upward trend, during which a few leaps in the training accuracy include: • “Solve the following problems using the given information.” at Step 2 with training accurac"
+        }
+      ],
+      "reranked_top10": [
+        {
+          "rank": 1,
+          "chunk_id": "2309.03409v3-c0004-5c460844",
+          "score": 3.3714,
+          "grade": 2,
+          "snippet": "The prompt to the LLM serves as a call to the optimizer, and we name it the meta-prompt. Figure 3 shows an example. The meta-prompt contains two core pieces of information. The first piece is previously generated prompts",
+          "hybrid_rank": 3
+        },
+        {
+          "rank": 2,
+          "chunk_id": "2309.03409v3-c0005-89e6071b",
+          "score": 2.8178,
+          "grade": 3,
+          "snippet": "Starting from initial prompts with low task accuracies, we show that all LLMs in our evaluation are able to 2 Large Language Models as Optimizers scores generated solutions LLM as optimizer objective function evaluator r",
+          "hybrid_rank": 1
+        },
+        {
+          "rank": 3,
+          "chunk_id": "2309.03409v3-c0018-47000e18",
+          "score": 0.992,
+          "grade": 2,
+          "snippet": "This is applicable to pretrained LLMs without instruction tuning, where the prompt is formatted as a sequence of QA pairs. We exemplify these prompting formats in Appendix B. 4.2 META-PROMPT DESIGN Figure 3 shows an exam",
+          "hybrid_rank": 2
+        },
+        {
+          "rank": 4,
+          "chunk_id": "2309.03409v3-c0012-e6940b07",
+          "score": 0.3268,
+          "grade": 0,
+          "snippet": "We present the meta-prompt in Figure 20 of Appendix C.1. We generate the problem instances by sampling n nodes with both x and y coordinates in [−100, 100]. We use the Gurobi solver (Optimization et al., 2020) to constru",
+          "hybrid_rank": 35
+        },
+        {
+          "rank": 5,
+          "chunk_id": "2309.03409v3-c0042-05beee14",
+          "score": 0.2273,
+          "grade": 1,
+          "snippet": "Of course, overfitting still occurs in the instructions found by our prompt optimization: in Table 7 and 10, our training accuracies are often 5%-20% higher than our test accuracies, despite that our test and overall acc",
+          "hybrid_rank": 5
+        },
+        {
+          "rank": 6,
+          "chunk_id": "2309.03409v3-c0019-888dff50",
+          "score": -0.496,
+          "grade": 0,
+          "snippet": "5 PROMPT OPTIMIZATION EXPERIMENTS We present the evaluation results for prompt optimization in this section. Our experiments demonstrate that OPRO brings a significant performance gain across the board, with different co",
+          "hybrid_rank": 4
+        },
+        {
+          "rank": 7,
+          "chunk_id": "2309.03409v3-c0031-198e3d74",
+          "score": -0.8831,
+          "grade": null,
+          "snippet": "Meta-prompt design. The meta-prompt design is crucial in achieving good prompt optimization performance. We investigate the following core design choices: • The order of the previous instructions. We compare the followin",
+          "hybrid_rank": 13
+        },
+        {
+          "rank": 8,
+          "chunk_id": "2309.03409v3-c0016-e70f2643",
+          "score": -0.9496,
+          "grade": 1,
+          "snippet": "In addition, the optimization landscape of some objective functions are too bumpy for the LLM to propose a correct descending direction, causing the optimization to get stuck halfway. We further elaborate our observed fa",
+          "hybrid_rank": 6
+        },
+        {
+          "rank": 9,
+          "chunk_id": "2309.03409v3-c0025-98ab296a",
+          "score": -1.7568,
+          "grade": null,
+          "snippet": "The top instructions kept in the meta-prompt gradually improves in this procedure. At a point when the meta-prompt only triggers higher quality instructions, the leap happens. Finally, Figure 4(b) shows that the pre-trai",
+          "hybrid_rank": 14
+        },
+        {
+          "rank": 10,
+          "chunk_id": "2309.03409v3-c0035-c7f4858e",
+          "score": -2.1036,
+          "grade": null,
+          "snippet": "First, we will read and discuss the problem together to make sure we understand it. Then, we will work together to find the solution. I will give you hints and help you work through the problem if you get stuck. 96.8 37.",
+          "hybrid_rank": 19
+        }
+      ],
+      "metrics": {
+        "hybrid": {
+          "precision@5": 0.6,
+          "recall@5": 0.75,
+          "mrr": 1.0,
+          "ndcg@5": 0.738565
+        },
+        "hybrid_rerank": {
+          "precision@5": 0.6,
+          "recall@5": 0.75,
+          "mrr": 1.0,
+          "ndcg@5": 0.637418
+        },
+        "delta": {
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "mrr": 0.0,
+          "ndcg@5": -0.101147
+        }
+      },
+      "signals": {
+        "relevant_demoted_out_of_top5": [],
+        "entered_top5": [
+          "2309.03409v3-c0012-e6940b07"
+        ],
+        "entered_top5_judged_not_relevant": [
+          "2309.03409v3-c0012-e6940b07"
+        ],
+        "entered_top5_unjudged": [],
+        "relevant_in_hybrid_top5": [
+          "2309.03409v3-c0005-89e6071b",
+          "2309.03409v3-c0018-47000e18",
+          "2309.03409v3-c0004-5c460844"
+        ],
+        "relevant_in_reranked_top5": [
+          "2309.03409v3-c0004-5c460844",
+          "2309.03409v3-c0005-89e6071b",
+          "2309.03409v3-c0018-47000e18"
+        ],
+        "relevant_chunks_not_in_reranked_top10": [
+          "2309.03409v3-c0006-f1aa1840"
+        ]
+      }
+    }
+  ],
+  "assessments": {
+    "q014": {
+      "cause": "relevant_chunk_demoted",
+      "label_or_retrieval": "retrieval behaviour (labels look sound)",
+      "explanation": "Two relevant chunks left the top 5: c0005 (grade 3, hybrid rank 4, cross-encoder rank 12) and c0008 (grade 2, hybrid 5, cross-encoder 17). c0005 opens with the loss equations (eqs. 4-5) and then defines 'Proposed: Collective Self-KD', c0008 is a short technical note; the MS MARCO cross-encoder scored them below the prose introduction c0001 (4.34), the abstract and two general chunks, and below a chunk from a different paper (CoRAG, grade 0) that matched on 'collective'/'low-resource' vocabulary. Rank-1 c0001 is graded 1 (introduces the incomplete-label problem and has Table 1 naming 'Collective Self-KD'); it could deserve a 2 from a human, which would soften but not remove the drop. The answer-bearing chunks are formula-heavy mid-document chunks, a known weak spot for a cross-encoder trained on short web passages. Not a label error as far as the chunk text shows."
+    },
+    "q022": {
+      "cause": "weak_relevance_judgment",
+      "label_or_retrieval": "mostly the label (Phase 11 grade 0 looks too low) plus a marginal reordering",
+      "explanation": "Only one chunk changed: c0006 (grade 3, a figure-caption chunk) fell from hybrid rank 5 to cross-encoder rank 6 (score 2.53 vs 2.66) and c0032 entered the top 5. c0032 opens with 'we investigate whether the model incorporates a bottleneck with a limited capacity to regulate the information flow passing through the workspace' and lists bottleneck sizes and memory slots; a grade of 0 ('does not address the question') is hard to defend for a question about how the workspace bottleneck is used, 1 or 2 is more plausible. With c0032 at grade 1-2 the reranked list loses little or nothing. The 0.20 P@5 drop therefore rests on a doubtful label and a 0.13 score gap."
+    },
+    "q002": {
+      "cause": "other",
+      "label_or_retrieval": "retrieval miss shared by every method; the nDCG drop is a 2-vs-3 ordering swap",
+      "explanation": "The chunk that literally says 'the meta-prompt contains the following two essential parts' (c0006, grade 3) sits at hybrid rank 15 and cross-encoder rank 14 (score -3.96): neither stage surfaces it, because it starts with a section on desirables and the sentence is mid-chunk. Within the top 5 the reranker only swapped c0004 (grade 2: defines the meta-prompt, shows Figure 3) above c0005 (grade 3: overview), and c0012 (a TSP experiment chunk mentioning 'the meta-prompt in Figure 20', hybrid rank 35, grade 0) entered at rank 4 where hybrid had another grade-0 chunk, so P@5 and R@5 are unchanged. The measured loss (nDCG@5 0.739 to 0.637) is a swap between a grade-2 and a grade-3 chunk, i.e. sensitive to a one-level grade difference; the real problem is the missed answer chunk."
+    }
+  }
+}

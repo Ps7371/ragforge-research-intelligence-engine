@@ -1,0 +1,3368 @@
+{
+ "depth": 10,
+ "order_seed": 12,
+ "configs": [
+  "bm25",
+  "dense",
+  "hybrid",
+  "hybrid_rerank",
+  "hybrid_rerank_filter"
+ ],
+ "queries": {
+  "q105": {
+   "query": "In BERT-style masked language model pre-training, what share of tokens is picked for prediction and what happens to those picked tokens?",
+   "candidates": [
+    {
+     "chunk_id": "2501.09223v4-c0048-d0672a20",
+     "document_id": "2501.09223",
+     "sources": {
+      "dense": 5,
+      "hybrid": 10,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0063-2366785b",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 10,
+      "dense": 4,
+      "hybrid": 5
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0029-dccdbccb",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 4,
+      "dense": 10,
+      "hybrid": 4,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0043-a32e31af",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 3,
+      "hybrid": 7
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1908.04211v4-c0042-37e067a3",
+     "document_id": "1908.04211",
+     "sources": {
+      "dense": 7,
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0062-937f4b61",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 7,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0052-815d4e7a",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 6,
+      "dense": 2,
+      "hybrid": 1,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0049-4a3ca75b",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 1,
+      "hybrid": 9,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0032-1bdb0e15",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 8,
+      "dense": 1,
+      "hybrid": 2,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0053-0058e842",
+     "document_id": "2501.09223",
+     "sources": {
+      "dense": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0064-66ea07d8",
+     "document_id": "2501.09223",
+     "sources": {
+      "dense": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0044-c25b8b02",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 5,
+      "hybrid": 6,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0055-29131241",
+     "document_id": "2501.09223",
+     "sources": {
+      "dense": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0045-cc05f147",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 2,
+      "hybrid": 8,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0030-a95057a4",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 9,
+      "dense": 3,
+      "hybrid": 3,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    }
+   ]
+  },
+  "q106": {
+   "query": "Which parts of an LLM can be simplified by dropping bias terms, and what benefit is reported for doing so?",
+   "candidates": [
+    {
+     "chunk_id": "2406.13138v2-c0020-ee92d412",
+     "document_id": "2406.13138",
+     "sources": {
+      "dense": 8,
+      "hybrid": 3,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2307.05782v2-c0007-71d00b87",
+     "document_id": "2307.05782",
+     "sources": {
+      "bm25": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.40122v1-c0023-8cb1b4b9",
+     "document_id": "2610.40122",
+     "sources": {
+      "bm25": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0262-b3847f03",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0273-d0268b0c",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0116-b00c4031",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 3,
+      "dense": 3,
+      "hybrid": 2,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2406.13138v2-c0025-5f16e4ab",
+     "document_id": "2406.13138",
+     "sources": {
+      "hybrid": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0233-f5349a04",
+     "document_id": "2501.09223",
+     "sources": {
+      "dense": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2406.13138v2-c0021-9530a37e",
+     "document_id": "2406.13138",
+     "sources": {
+      "dense": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2406.13138v2-c0022-7966db56",
+     "document_id": "2406.13138",
+     "sources": {
+      "bm25": 2,
+      "hybrid": 8,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2406.13138v2-c0034-b6f01048",
+     "document_id": "2406.13138",
+     "sources": {
+      "hybrid": 7,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2311.09410v4-c0031-be25aa65",
+     "document_id": "2311.09410",
+     "sources": {
+      "dense": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0007-97a3c986",
+     "document_id": "2310.10683",
+     "sources": {
+      "dense": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0178-099ce777",
+     "document_id": "2501.09223",
+     "sources": {
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0003-1c15fe56",
+     "document_id": "2310.10683",
+     "sources": {
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0483-0294c3dd",
+     "document_id": "2501.09223",
+     "sources": {
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2406.13138v2-c0036-5dab4e12",
+     "document_id": "2406.13138",
+     "sources": {
+      "hybrid": 9,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0163-89093861",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2406.13138v2-c0031-ce217783",
+     "document_id": "2406.13138",
+     "sources": {
+      "dense": 2,
+      "hybrid": 10
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2406.13138v2-c0037-60b89646",
+     "document_id": "2406.13138",
+     "sources": {
+      "hybrid": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2406.13138v2-c0004-be47c452",
+     "document_id": "2406.13138",
+     "sources": {
+      "bm25": 7,
+      "hybrid": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0111-1c25d347",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 1,
+      "dense": 4,
+      "hybrid": 1,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0004-e1317c0d",
+     "document_id": "2310.10683",
+     "sources": {
+      "dense": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0183-780cef98",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2406.13138v2-c0029-845d7c0a",
+     "document_id": "2406.13138",
+     "sources": {
+      "dense": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0463-8facf5b0",
+     "document_id": "2501.09223",
+     "sources": {
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q107": {
+   "query": "How well does gradient-ascent unlearning work on Pythia models compared with OPT, according to the LLM unlearning study?",
+   "candidates": [
+    {
+     "chunk_id": "2310.10683v2-c0012-ba64187f",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 1,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0014-d0e7c591",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 4,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0034-c11a7614",
+     "document_id": "2310.10683",
+     "sources": {
+      "dense": 10,
+      "hybrid": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2310.10683v2-c0020-79c7386a",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 2,
+      "hybrid": 8,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0015-cd2b2244",
+     "document_id": "2310.10683",
+     "sources": {
+      "dense": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2310.10683v2-c0017-767d1cf1",
+     "document_id": "2310.10683",
+     "sources": {
+      "dense": 4,
+      "hybrid": 6,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0011-61912fb2",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 5,
+      "dense": 3,
+      "hybrid": 3,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0004-e1317c0d",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 8,
+      "dense": 6,
+      "hybrid": 4,
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0021-189dd48a",
+     "document_id": "2310.10683",
+     "sources": {
+      "dense": 5,
+      "hybrid": 10,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0032-68d6351e",
+     "document_id": "2310.10683",
+     "sources": {
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0036-534e5862",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 6,
+      "hybrid": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2310.10683v2-c0010-593db293",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 9,
+      "hybrid": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2310.10683v2-c0005-b9671ee4",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 3,
+      "dense": 2,
+      "hybrid": 2,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2309.03409v3-c0047-9575e948",
+     "document_id": "2309.03409",
+     "sources": {
+      "dense": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2310.10683v2-c0000-22db9e65",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2310.10683v2-c0006-92d48431",
+     "document_id": "2310.10683",
+     "sources": {
+      "dense": 7,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2310.10683v2-c0035-632355d3",
+     "document_id": "2310.10683",
+     "sources": {
+      "bm25": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q108": {
+   "query": "In the game-theoretic analysis of collaborative RAG over a shared passage store, how is a client's tiered access level computed from how much it contributes?",
+   "candidates": [
+    {
+     "chunk_id": "2504.01883v1-c0025-d89f7294",
+     "document_id": "2504.01883",
+     "sources": {
+      "dense": 10,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2504.01883v1-c0011-7c5ddd5a",
+     "document_id": "2504.01883",
+     "sources": {
+      "dense": 3,
+      "hybrid": 5
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0023-19cdeaf8",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 5,
+      "hybrid": 8
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0010-487fb96b",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 3,
+      "dense": 2,
+      "hybrid": 3,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0024-f5bede4b",
+     "document_id": "2504.01883",
+     "sources": {
+      "dense": 5,
+      "hybrid": 10
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0003-92c75201",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 8,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0004-69709522",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 10,
+      "dense": 8,
+      "hybrid": 7,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0001-1bab7fac",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 9,
+      "hybrid": 9,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2504.01883v1-c0006-a05305f8",
+     "document_id": "2504.01883",
+     "sources": {
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2504.01883v1-c0000-14f52882",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2504.01883v1-c0027-30eea9be",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 2,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0002-2e7993e1",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 4,
+      "dense": 6,
+      "hybrid": 4,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0021-146c8e56",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 6,
+      "dense": 9,
+      "hybrid": 6,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2504.01883v1-c0028-014335c7",
+     "document_id": "2504.01883",
+     "sources": {
+      "bm25": 1,
+      "dense": 4,
+      "hybrid": 2,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.01883v1-c0018-7be8bac9",
+     "document_id": "2504.01883",
+     "sources": {
+      "dense": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q109": {
+   "query": "What number of nearest hedging expressions worked best in the sensitivity study of the calibration-by-retrieval pipeline, and was performance very sensitive to this choice?",
+   "candidates": [
+    {
+     "chunk_id": "2605.19344v2-c0002-40872c88",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 10,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0172-b996af98",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 7,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2605.19344v2-c0017-382a357d",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 8,
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2605.19344v2-c0023-d729af3b",
+     "document_id": "2605.19344",
+     "sources": {
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2605.19344v2-c0011-aae32e4c",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 5,
+      "hybrid": 7,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.19344v2-c0010-8992fc30",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 6,
+      "hybrid": 5,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.19344v2-c0047-bc4835a5",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 1,
+      "dense": 2,
+      "hybrid": 2,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.19344v2-c0009-00f92940",
+     "document_id": "2605.19344",
+     "sources": {
+      "dense": 5,
+      "hybrid": 6
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.19344v2-c0051-32485dae",
+     "document_id": "2605.19344",
+     "sources": {
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0252-27e6bf37",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 9,
+      "hybrid": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2605.19344v2-c0048-75a8c1af",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 3,
+      "dense": 3,
+      "hybrid": 3,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.19344v2-c0043-773e19b4",
+     "document_id": "2605.19344",
+     "sources": {
+      "dense": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2605.19344v2-c0018-7907e17f",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2605.19344v2-c0046-d3933280",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 4,
+      "dense": 4,
+      "hybrid": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.19344v2-c0045-d7623b39",
+     "document_id": "2605.19344",
+     "sources": {
+      "dense": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2605.19344v2-c0008-b3e9615c",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 2,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.19344v2-c0005-3df973ff",
+     "document_id": "2605.19344",
+     "sources": {
+      "dense": 6,
+      "hybrid": 9
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2605.19344v2-c0007-2a637426",
+     "document_id": "2605.19344",
+     "sources": {
+      "bm25": 7,
+      "hybrid": 10
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q110": {
+   "query": "In the RAG compositionality study, how much did swapping the default cross-encoder for Cohere Rerank v3 improve NDCG@10 for the standard profile?",
+   "candidates": [
+    {
+     "chunk_id": "2610.29722v1-c0207-26ec35a8",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0235-0e356ff1",
+     "document_id": "2610.29722",
+     "sources": {
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0115-c2551411",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 5,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0166-256bdba5",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 2,
+      "dense": 3,
+      "hybrid": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0222-fc9897cf",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 4,
+      "dense": 8,
+      "hybrid": 3,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0154-8a239bb3",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 8,
+      "dense": 4,
+      "hybrid": 2,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0052-cfa8f8ce",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 7,
+      "hybrid": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0220-d8876094",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 5,
+      "hybrid": 6
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0157-e1cff0f7",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0187-290be0d3",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0025-b9c213fe",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 1,
+      "hybrid": 4,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0252-27e6bf37",
+     "document_id": "2610.29722",
+     "sources": {
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0251-2806027b",
+     "document_id": "2610.29722",
+     "sources": {
+      "hybrid": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0003-97b21451",
+     "document_id": "2610.29722",
+     "sources": {
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0017-48cc5671",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 9,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0221-7ca1fe28",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 6,
+      "hybrid": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0204-518938fe",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0005-68109a86",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 2,
+      "hybrid": 8,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0205-9e980257",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0165-9ae6254e",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 3,
+      "hybrid": 9,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.29722v1-c0242-cb9fad7b",
+     "document_id": "2610.29722",
+     "sources": {
+      "dense": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q111": {
+   "query": "What does the context-aware framework imply about the coupling of LSTM's forget and input gates, and how does it relate the GRU update to its own formulation?",
+   "candidates": [
+    {
+     "chunk_id": "1901.03415v2-c0079-0fc0605e",
+     "document_id": "1901.03415",
+     "sources": {
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0035-c2418dcc",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 1,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0034-9b19fd4d",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 9,
+      "dense": 9,
+      "hybrid": 4,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2506.17671v2-c0021-0b522cc1",
+     "document_id": "2506.17671",
+     "sources": {
+      "dense": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2506.17671v2-c0014-72143d41",
+     "document_id": "2506.17671",
+     "sources": {
+      "dense": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0028-80d2b01e",
+     "document_id": "1901.03415",
+     "sources": {
+      "hybrid": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0002-6ff6918b",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 8,
+      "hybrid": 8,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0031-1d8cd44a",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 10,
+      "hybrid": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0004-30510e3c",
+     "document_id": "1901.03415",
+     "sources": {
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0066-4c92a8f3",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0032-26f57628",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0047-a69c275c",
+     "document_id": "1901.03415",
+     "sources": {
+      "hybrid": 7,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0033-0bb4f6a8",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 2,
+      "dense": 7,
+      "hybrid": 2,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0001-f3d690c9",
+     "document_id": "1901.03415",
+     "sources": {
+      "dense": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0036-d69ceac6",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 6,
+      "dense": 3,
+      "hybrid": 3,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2312.03815v2-c0031-eccc9736",
+     "document_id": "2312.03815",
+     "sources": {
+      "dense": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0000-05f2593a",
+     "document_id": "1901.03415",
+     "sources": {
+      "dense": 10,
+      "hybrid": 6,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0037-7cfeac21",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.03524v2-c0052-529ba448",
+     "document_id": "2504.03524",
+     "sources": {
+      "dense": 4,
+      "hybrid": 5
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0005-d23f2b6b",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 4,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    }
+   ]
+  },
+  "q112": {
+   "query": "Which pre-trained word vectors and similarity measure did the context-aware sentence re-embedding experiments use, and how fast was the algorithm on small datasets?",
+   "candidates": [
+    {
+     "chunk_id": "2503.17507v1-c0009-77589251",
+     "document_id": "2503.17507",
+     "sources": {
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0078-6ef89927",
+     "document_id": "1901.03415",
+     "sources": {
+      "dense": 3,
+      "hybrid": 9,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0054-7625e28a",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 6,
+      "dense": 8,
+      "hybrid": 6,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0023-2984d8fc",
+     "document_id": "1901.03415",
+     "sources": {
+      "dense": 9,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0004-30510e3c",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 5,
+      "dense": 4,
+      "hybrid": 3,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0051-8264ad8a",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0052-43d63b1d",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 1,
+      "hybrid": 5,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0053-be377394",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 4,
+      "dense": 5,
+      "hybrid": 4,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 4,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.03524v2-c0014-a630e5fb",
+     "document_id": "2504.03524",
+     "sources": {
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0016-7b1f2f51",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 7,
+      "dense": 2,
+      "hybrid": 2,
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0022-b507cfd3",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 3,
+      "hybrid": 8
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1901.03415v2-c0003-3801e128",
+     "document_id": "1901.03415",
+     "sources": {
+      "dense": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0020-a256e473",
+     "document_id": "1901.03415",
+     "sources": {
+      "dense": 7,
+      "hybrid": 10
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1901.03415v2-c0019-c0dd3ad9",
+     "document_id": "1901.03415",
+     "sources": {
+      "bm25": 2,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2504.03524v2-c0015-c8e0273e",
+     "document_id": "2504.03524",
+     "sources": {
+      "bm25": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2610.29722v1-c0245-e73e1b78",
+     "document_id": "2610.29722",
+     "sources": {
+      "bm25": 9,
+      "dense": 6,
+      "hybrid": 7
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q113": {
+   "query": "What forecasting error did the personalized online super learner achieve on the eICU Collaborative Research Database?",
+   "candidates": [
+    {
+     "chunk_id": "2109.10452v1-c0051-bee7e76d",
+     "document_id": "2109.10452",
+     "sources": {
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.10452v1-c0052-8a1a68db",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 4,
+      "hybrid": 10,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.10452v1-c0054-3916b21b",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 3,
+      "hybrid": 8,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.10452v1-c0000-a9c8e21b",
+     "document_id": "2109.10452",
+     "sources": {
+      "dense": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.10452v1-c0057-d3761ff5",
+     "document_id": "2109.10452",
+     "sources": {
+      "hybrid_rerank": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.10452v1-c0042-a45cbfa3",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 10,
+      "dense": 2,
+      "hybrid": 6,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.10452v1-c0047-9406c5eb",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 1,
+      "dense": 7,
+      "hybrid": 1,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.10452v1-c0005-80eb07d3",
+     "document_id": "2109.10452",
+     "sources": {
+      "dense": 1,
+      "hybrid": 7,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.10452v1-c0028-fbbf9522",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 5,
+      "dense": 3,
+      "hybrid": 2,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.10452v1-c0041-de2402f1",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 9,
+      "dense": 8,
+      "hybrid": 9
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.10452v1-c0001-7c62144b",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.10452v1-c0022-c1268180",
+     "document_id": "2109.10452",
+     "sources": {
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.10452v1-c0027-ef98c01c",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 6,
+      "dense": 5,
+      "hybrid": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.10452v1-c0029-5ea10175",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 7,
+      "dense": 4,
+      "hybrid": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.10452v1-c0003-6a1f1253",
+     "document_id": "2109.10452",
+     "sources": {
+      "dense": 6,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.10452v1-c0043-0b0928f7",
+     "document_id": "2109.10452",
+     "sources": {
+      "bm25": 2,
+      "dense": 9,
+      "hybrid": 3,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    }
+   ]
+  },
+  "q114": {
+   "query": "How does Hidden Token Attribution quantify the relative contribution of each input token to an intermediate hidden embedding in BERT?",
+   "candidates": [
+    {
+     "chunk_id": "1908.04211v4-c0022-99710ce7",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 10,
+      "hybrid": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1908.04211v4-c0018-08a691a6",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 5,
+      "dense": 1,
+      "hybrid": 2,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1908.04211v4-c0048-e7239841",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1908.04211v4-c0044-6cbeffdd",
+     "document_id": "1908.04211",
+     "sources": {
+      "dense": 10,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1908.04211v4-c0047-2ed5723e",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 7,
+      "dense": 2,
+      "hybrid": 6,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1908.04211v4-c0019-7e978c9d",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 1,
+      "dense": 4,
+      "hybrid": 1,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1908.04211v4-c0004-bcd8f644",
+     "document_id": "1908.04211",
+     "sources": {
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1908.04211v4-c0024-cd46b399",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 6,
+      "dense": 6,
+      "hybrid": 7
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1908.04211v4-c0015-e294cd6c",
+     "document_id": "1908.04211",
+     "sources": {
+      "dense": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1908.04211v4-c0021-b6de2ac9",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 8,
+      "hybrid": 8,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1908.04211v4-c0042-37e067a3",
+     "document_id": "1908.04211",
+     "sources": {
+      "dense": 8,
+      "hybrid": 10,
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1908.04211v4-c0045-31be5e1d",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 3,
+      "dense": 5,
+      "hybrid": 4,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1908.04211v4-c0003-1d578264",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 2,
+      "dense": 7,
+      "hybrid": 5,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1908.04211v4-c0020-2bcaf910",
+     "document_id": "1908.04211",
+     "sources": {
+      "bm25": 4,
+      "dense": 3,
+      "hybrid": 3,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    }
+   ]
+  },
+  "q115": {
+   "query": "What training data, epochs and hyperparameters were used to fine-tune the roughly 1B-parameter models in the TPTT experiments?",
+   "candidates": [
+    {
+     "chunk_id": "2501.09223v4-c0278-63e9c23c",
+     "document_id": "2501.09223",
+     "sources": {
+      "dense": 4,
+      "hybrid": 7
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2203.11163v2-c0010-54c168b9",
+     "document_id": "2203.11163",
+     "sources": {
+      "bm25": 2,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2402.09269v2-c0008-bb674a13",
+     "document_id": "2402.09269",
+     "sources": {
+      "bm25": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2103.00112v3-c0011-13073b4f",
+     "document_id": "2103.00112",
+     "sources": {
+      "dense": 6,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2503.17507v1-c0009-77589251",
+     "document_id": "2503.17507",
+     "sources": {
+      "bm25": 4,
+      "hybrid": 10,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2309.12862v4-c0014-5f79ea7b",
+     "document_id": "2309.12862",
+     "sources": {
+      "bm25": 7,
+      "hybrid": 9,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2506.17671v2-c0018-00cdfbab",
+     "document_id": "2506.17671",
+     "sources": {
+      "bm25": 6,
+      "dense": 5,
+      "hybrid": 5
+     },
+     "best_rank": 5,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.09223v4-c0287-45784835",
+     "document_id": "2501.09223",
+     "sources": {
+      "dense": 9,
+      "hybrid": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2504.01883v1-c0019-92efb43a",
+     "document_id": "2504.01883",
+     "sources": {
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2103.00112v3-c0019-00179cc8",
+     "document_id": "2103.00112",
+     "sources": {
+      "bm25": 5,
+      "dense": 8,
+      "hybrid": 6,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2506.17671v2-c0000-b63f4d18",
+     "document_id": "2506.17671",
+     "sources": {
+      "bm25": 1,
+      "dense": 7,
+      "hybrid": 2
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2307.05782v2-c0016-734a031e",
+     "document_id": "2307.05782",
+     "sources": {
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2307.05782v2-c0015-d8f3ee99",
+     "document_id": "2307.05782",
+     "sources": {
+      "bm25": 9,
+      "dense": 2,
+      "hybrid": 3
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2506.17671v2-c0020-03f6ada0",
+     "document_id": "2506.17671",
+     "sources": {
+      "bm25": 3,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2506.17671v2-c0026-ced9d6d0",
+     "document_id": "2506.17671",
+     "sources": {
+      "dense": 10,
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2506.17671v2-c0019-d027a2de",
+     "document_id": "2506.17671",
+     "sources": {
+      "bm25": 8,
+      "dense": 3,
+      "hybrid": 4,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    }
+   ]
+  },
+  "q116": {
+   "query": "What score does DINT Transformer obtain on the LongBench long-context benchmark?",
+   "candidates": [
+    {
+     "chunk_id": "2501.17486v1-c0006-7b2f8015",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 6,
+      "dense": 7,
+      "hybrid": 7,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.17486v1-c0008-c5fac52e",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 4,
+      "dense": 3,
+      "hybrid": 3,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.17486v1-c0001-c42a8400",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.17486v1-c0010-f3ce5e82",
+     "document_id": "2501.17486",
+     "sources": {
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.17486v1-c0007-3cb2d1b5",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 3,
+      "dense": 4,
+      "hybrid": 2,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.17486v1-c0015-6a3c0aba",
+     "document_id": "2501.17486",
+     "sources": {
+      "dense": 1,
+      "hybrid": 8,
+      "hybrid_rerank": 5
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2107.02192v3-c0000-44990442",
+     "document_id": "2107.02192",
+     "sources": {
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.17486v1-c0012-2ae383b8",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 10,
+      "dense": 9,
+      "hybrid": 10,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.17486v1-c0014-7ec4c3e8",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 7,
+      "dense": 10,
+      "hybrid": 9
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.17486v1-c0002-709bee12",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 5,
+      "dense": 6,
+      "hybrid": 5,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.17486v1-c0013-5708e602",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 8,
+      "dense": 5,
+      "hybrid": 6,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.17486v1-c0000-09bcbc18",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 2,
+      "dense": 8,
+      "hybrid": 4,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2501.17486v1-c0009-a2d6b835",
+     "document_id": "2501.17486",
+     "sources": {
+      "bm25": 1,
+      "dense": 2,
+      "hybrid": 1,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    }
+   ]
+  },
+  "q117": {
+   "query": "Why did the privacy-preserving important passage retrieval work choose secure binary embeddings over encryption, homomorphic encryption or locality-sensitive hashing?",
+   "candidates": [
+    {
+     "chunk_id": "1407.5416v1-c0012-74c59d0e",
+     "document_id": "1407.5416",
+     "sources": {
+      "dense": 7,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1407.5416v1-c0016-969b13c9",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 4,
+      "dense": 3,
+      "hybrid": 3,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1407.5416v1-c0000-b0997e9a",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 5,
+      "dense": 2,
+      "hybrid": 2,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1407.5416v1-c0008-deff666f",
+     "document_id": "1407.5416",
+     "sources": {
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1407.5416v1-c0011-e0a17b2c",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 8,
+      "dense": 4,
+      "hybrid": 7,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1407.5416v1-c0004-3722a117",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 3,
+      "dense": 8,
+      "hybrid": 5,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1407.5416v1-c0017-03e6ae2a",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 9,
+      "hybrid": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1407.5416v1-c0005-3923c5d9",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 1,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1407.5416v1-c0020-63187c4f",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 10,
+      "dense": 9,
+      "hybrid": 8,
+      "hybrid_rerank": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1407.5416v1-c0019-526c607e",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "1407.5416v1-c0002-24938f37",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 2,
+      "dense": 6,
+      "hybrid": 4,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1407.5416v1-c0001-8e291a5f",
+     "document_id": "1407.5416",
+     "sources": {
+      "bm25": 6,
+      "dense": 5,
+      "hybrid": 6,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "1407.5416v1-c0014-9a88980f",
+     "document_id": "1407.5416",
+     "sources": {
+      "dense": 10,
+      "hybrid": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q118": {
+   "query": "How well does DensePhrases trained with the document-level loss perform on the T-REx and zero-shot relation extraction slot-filling tasks of KILT?",
+   "candidates": [
+    {
+     "chunk_id": "2109.08133v1-c0023-07da4aa6",
+     "document_id": "2109.08133",
+     "sources": {
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.08133v1-c0017-960ca177",
+     "document_id": "2109.08133",
+     "sources": {
+      "dense": 4,
+      "hybrid": 7,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2610.40122v1-c0016-cccfe3f6",
+     "document_id": "2610.40122",
+     "sources": {
+      "bm25": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.08133v1-c0009-28649f23",
+     "document_id": "2109.08133",
+     "sources": {
+      "dense": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0196-22adf396",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.08133v1-c0015-4d735025",
+     "document_id": "2109.08133",
+     "sources": {
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.08133v1-c0002-1aed14d3",
+     "document_id": "2109.08133",
+     "sources": {
+      "bm25": 5,
+      "dense": 7,
+      "hybrid": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.08133v1-c0021-bfb18f92",
+     "document_id": "2109.08133",
+     "sources": {
+      "dense": 9,
+      "hybrid": 9,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2504.03524v2-c0028-27a44feb",
+     "document_id": "2504.03524",
+     "sources": {
+      "bm25": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.08133v1-c0018-e4d0c270",
+     "document_id": "2109.08133",
+     "sources": {
+      "bm25": 4,
+      "hybrid": 8
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.08133v1-c0019-11eb47ca",
+     "document_id": "2109.08133",
+     "sources": {
+      "bm25": 1,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.08133v1-c0013-4d959e0e",
+     "document_id": "2109.08133",
+     "sources": {
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2412.15246v1-c0036-bb6fdd3a",
+     "document_id": "2412.15246",
+     "sources": {
+      "bm25": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.08133v1-c0025-b5898980",
+     "document_id": "2109.08133",
+     "sources": {
+      "dense": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.08133v1-c0000-a83ef80c",
+     "document_id": "2109.08133",
+     "sources": {
+      "hybrid": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2109.08133v1-c0016-9bc3e6fd",
+     "document_id": "2109.08133",
+     "sources": {
+      "dense": 6,
+      "hybrid": 5,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.08133v1-c0003-5a1c0bc3",
+     "document_id": "2109.08133",
+     "sources": {
+      "bm25": 3,
+      "dense": 3,
+      "hybrid": 3,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.08133v1-c0020-2114d8f7",
+     "document_id": "2109.08133",
+     "sources": {
+      "bm25": 2,
+      "dense": 2,
+      "hybrid": 2,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.08133v1-c0011-c3f9924e",
+     "document_id": "2109.08133",
+     "sources": {
+      "dense": 5,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2109.08133v1-c0007-285a5336",
+     "document_id": "2109.08133",
+     "sources": {
+      "hybrid": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2501.09223v4-c0280-ff927330",
+     "document_id": "2501.09223",
+     "sources": {
+      "bm25": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q119": {
+   "query": "How is the execution environment of the repository-to-tool agent isolated and made reproducible, and how does it return to a clean state after failed attempts?",
+   "candidates": [
+    {
+     "chunk_id": "2605.30102v1-c0057-26f7a5dd",
+     "document_id": "2605.30102",
+     "sources": {
+      "hybrid": 10,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2502.11705v2-c0026-6582063e",
+     "document_id": "2502.11705",
+     "sources": {
+      "dense": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2502.11705v2-c0012-87b85f34",
+     "document_id": "2502.11705",
+     "sources": {
+      "dense": 6,
+      "hybrid": 5,
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2502.11705v2-c0003-3e70ce5b",
+     "document_id": "2502.11705",
+     "sources": {
+      "dense": 5
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2502.11705v2-c0010-cd27eb77",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 5,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 5,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2502.11705v2-c0025-f0702d66",
+     "document_id": "2502.11705",
+     "sources": {
+      "dense": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2502.11705v2-c0045-c91cfb8e",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 3,
+      "hybrid": 6,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.30102v1-c0045-36b57f26",
+     "document_id": "2605.30102",
+     "sources": {
+      "bm25": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2502.11705v2-c0022-4681acdf",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 9,
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2502.11705v2-c0020-14c355df",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 7,
+      "hybrid": 8
+     },
+     "best_rank": 7,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2502.11705v2-c0015-5b36d2af",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 4,
+      "dense": 1,
+      "hybrid": 2,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2502.11705v2-c0014-06b0babd",
+     "document_id": "2502.11705",
+     "sources": {
+      "dense": 7,
+      "hybrid": 7,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2502.11705v2-c0044-ca5da4fa",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 8,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2502.11705v2-c0008-ff85c7fd",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 6,
+      "dense": 3,
+      "hybrid": 4
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.30102v1-c0049-1cc0f84c",
+     "document_id": "2605.30102",
+     "sources": {
+      "hybrid": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2502.11705v2-c0043-e91ce9c9",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 1,
+      "dense": 2,
+      "hybrid": 1,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 1,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2502.11705v2-c0013-f582bc50",
+     "document_id": "2502.11705",
+     "sources": {
+      "bm25": 2,
+      "dense": 4,
+      "hybrid": 3,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2605.30102v1-c0050-1fe11cf3",
+     "document_id": "2605.30102",
+     "sources": {
+      "dense": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  },
+  "q120": {
+   "query": "How was the evaluation corpus for the Sentinel Agent detectors constructed, and how many attack messages did it contain in each attack category?",
+   "candidates": [
+    {
+     "chunk_id": "2509.14956v2-c0013-1954bc38",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 3,
+      "hybrid": 6,
+      "hybrid_rerank": 3,
+      "hybrid_rerank_filter": 3
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2509.14956v2-c0000-c382869c",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 4,
+      "dense": 5,
+      "hybrid": 3,
+      "hybrid_rerank": 9,
+      "hybrid_rerank_filter": 9
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2509.14956v2-c0011-78377897",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 7,
+      "dense": 2,
+      "hybrid": 2,
+      "hybrid_rerank": 4,
+      "hybrid_rerank_filter": 4
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2509.14956v2-c0004-b262e0ba",
+     "document_id": "2509.14956",
+     "sources": {
+      "dense": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2509.14956v2-c0017-6e0e71a3",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 6,
+      "hybrid": 8
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2509.14956v2-c0027-e2dc7748",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 2,
+      "hybrid": 9,
+      "hybrid_rerank": 7,
+      "hybrid_rerank_filter": 7
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2509.14956v2-c0033-aa5588d0",
+     "document_id": "2509.14956",
+     "sources": {
+      "dense": 4
+     },
+     "best_rank": 4,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2509.14956v2-c0001-c8480895",
+     "document_id": "2509.14956",
+     "sources": {
+      "dense": 9,
+      "hybrid_rerank": 8,
+      "hybrid_rerank_filter": 8
+     },
+     "best_rank": 8,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2509.14956v2-c0032-f7dad634",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 8,
+      "dense": 3,
+      "hybrid": 4,
+      "hybrid_rerank": 5,
+      "hybrid_rerank_filter": 5
+     },
+     "best_rank": 3,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2509.14956v2-c0026-ae50ebe2",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 10,
+      "hybrid_rerank": 6,
+      "hybrid_rerank_filter": 6
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2509.14956v2-c0009-553692a7",
+     "document_id": "2509.14956",
+     "sources": {
+      "dense": 6,
+      "hybrid": 7
+     },
+     "best_rank": 6,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2509.14956v2-c0018-96cdbbe8",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 5,
+      "dense": 7,
+      "hybrid": 5,
+      "hybrid_rerank": 2,
+      "hybrid_rerank_filter": 2
+     },
+     "best_rank": 2,
+     "ai_grade": null,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2509.14956v2-c0012-cff753cb",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 1,
+      "dense": 1,
+      "hybrid": 1,
+      "hybrid_rerank": 1,
+      "hybrid_rerank_filter": 1
+     },
+     "best_rank": 1,
+     "ai_grade": 3,
+     "in_top5": true
+    },
+    {
+     "chunk_id": "2509.14956v2-c0010-7bab075b",
+     "document_id": "2509.14956",
+     "sources": {
+      "dense": 10,
+      "hybrid": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2509.14956v2-c0014-6828262a",
+     "document_id": "2509.14956",
+     "sources": {
+      "bm25": 9
+     },
+     "best_rank": 9,
+     "ai_grade": null,
+     "in_top5": false
+    },
+    {
+     "chunk_id": "2509.14956v2-c0023-5478ac76",
+     "document_id": "2509.14956",
+     "sources": {
+      "hybrid_rerank": 10,
+      "hybrid_rerank_filter": 10
+     },
+     "best_rank": 10,
+     "ai_grade": null,
+     "in_top5": false
+    }
+   ]
+  }
+ }
+}

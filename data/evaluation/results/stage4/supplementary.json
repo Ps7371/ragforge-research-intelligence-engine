@@ -1,0 +1,98 @@
+{
+ "bonferroni_98.33_ci_[mean,lo,hi]": {
+  "B1_rrf_1to1": {
+   "ndcg@5": [
+    0.000514,
+    -0.022938,
+    0.023739
+   ],
+   "ndcg@10": [
+    0.001163,
+    -0.022487,
+    0.024771
+   ],
+   "mrr": [
+    -0.009247,
+    -0.05849,
+    0.041919
+   ]
+  },
+  "B2_rrf_1to2": {
+   "ndcg@5": [
+    0.018307,
+    0.003682,
+    0.034509
+   ],
+   "ndcg@10": [
+    0.016113,
+    0.002195,
+    0.032406
+   ],
+   "mrr": [
+    0.01532,
+    -0.015993,
+    0.04899
+   ]
+  },
+  "B3_minmax_0.5": {
+   "ndcg@5": [
+    0.011564,
+    -0.00932,
+    0.03334
+   ],
+   "ndcg@10": [
+    0.01398,
+    -0.006659,
+    0.034203
+   ],
+   "mrr": [
+    0.007195,
+    -0.030532,
+    0.044497
+   ]
+  }
+ },
+ "pilot_quality_12_questions_descriptive": {
+  "minilm_p50": {
+   "hit_rate@1": 1.0,
+   "hit_rate@5": 1.0,
+   "mrr": 1.0,
+   "ndcg@5": 0.794,
+   "ndcg@10": 0.847,
+   "judged@10": 1.0
+  },
+  "bge_p50": {
+   "hit_rate@1": 0.5,
+   "hit_rate@5": 1.0,
+   "mrr": 0.736,
+   "ndcg@5": 0.716,
+   "ndcg@10": 0.763,
+   "judged@10": 1.0
+  }
+ },
+ "pilot_ids": [
+  "q001",
+  "q010",
+  "q019",
+  "q028",
+  "q041",
+  "q052",
+  "q062",
+  "q073",
+  "q084",
+  "q095",
+  "q106",
+  "q120"
+ ],
+ "front_matter_share": {
+  "corpus": 0.0365,
+  "hybrid_pool_50": 0.1154,
+  "hybrid_top5": 0.1697,
+  "rerank_top5": 0.1535,
+  "labelled_relevant_chunks": 0.1717,
+  "nonrelevant_in_top5_hybrid": 0.1594,
+  "nonrelevant_in_top5_rerank": 0.126,
+  "questions_with_front_matter_relevant_chunk": 43,
+  "questions_matching_overview_terms": 0
+ }
+}

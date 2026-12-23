@@ -1,0 +1,53 @@
+﻿{
+    "description":  "Immutable copy of the Phase 11 evaluation dataset (v1) and baseline results. Never edit or regenerate.",
+    "dataset_version":  "v1",
+    "created":  "2026-12-20",
+    "original_dataset_path":  "data/evaluation/evaluation_dataset.jsonl",
+    "files":  [
+                  {
+                      "path":  "evaluation_dataset_schema_v1.md",
+                      "sha256":  "72d3bb3343842c2c60c0167a4a2b2a46e806aad7491fbeb4c1d5cb61ea851688",
+                      "bytes":  6233
+                  },
+                  {
+                      "path":  "evaluation_dataset_v1.jsonl",
+                      "sha256":  "02de8c3b776b6f94f9ca753b59aef3cfc2993617ccd8ae586556cd7ba6347dae",
+                      "bytes":  156051
+                  },
+                  {
+                      "path":  "results/citation_results.json",
+                      "sha256":  "a08d0b02ecd7c8549f321898fecc65fce85f96f4aa10b4a93d5bc0aee5260fd4",
+                      "bytes":  2842
+                  },
+                  {
+                      "path":  "results/context_results.json",
+                      "sha256":  "75c84ad960da1df84566d68b6d3d73f4e7953f76b81557299ec725516ce938f8",
+                      "bytes":  79991
+                  },
+                  {
+                      "path":  "results/evaluation_report.md",
+                      "sha256":  "8563db8ded49b72d9d0577518bbcf77128c78324d1fc157897a6c223af0830b5",
+                      "bytes":  14038
+                  },
+                  {
+                      "path":  "results/generation_results.json",
+                      "sha256":  "8f3f9275a76c87eca52e6b467859b78ebfe73dfca12105d141515a7dc417392e",
+                      "bytes":  2844
+                  },
+                  {
+                      "path":  "results/performance_results.json",
+                      "sha256":  "85683d21c82e899614f9a13c5ca9bae275d468ef4ece8b4b1a58cf7d718375e4",
+                      "bytes":  12467
+                  },
+                  {
+                      "path":  "results/retrieval_results.json",
+                      "sha256":  "5ab015bd591d1ec1713601bd1a85c4cdd9133dad519329ade994e02ccab2000a",
+                      "bytes":  478688
+                  },
+                  {
+                      "path":  "results/retrieval_summary.csv",
+                      "sha256":  "9c9e01c21e94262077815e565126d07839167e4936f9d5f9e8ebd5a3cfd66162",
+                      "bytes":  1213
+                  }
+              ]
+}

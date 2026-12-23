@@ -1,0 +1,133 @@
+{
+  "profile_mode": {
+    "queries": 4,
+    "repeats": 2,
+    "shortened": true
+  },
+  "dataset_version": "v2",
+  "queries_profiled": [
+    "q001",
+    "q023",
+    "q051",
+    "q079"
+  ],
+  "repeats": 2,
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "cpu_count": 16,
+    "torch": "2.16.0+cpu",
+    "device": "cpu",
+    "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "parameters": 22713601
+  },
+  "cold_start": {
+    "import_torch_s": 3.465,
+    "import_sentence_transformers_s": 6.859,
+    "first_hybrid_search_incl_index_load_s": 3.057,
+    "model_load_s": 0.2,
+    "first_inference_s": 3.454
+  },
+  "warm_stage_breakdown_median": {
+    "total": {
+      "median_s": 3.4479,
+      "share_of_total": 1.0
+    },
+    "token_count": {
+      "median_s": 0.06857,
+      "share_of_total": 0.0199
+    },
+    "score": {
+      "median_s": 3.38414,
+      "share_of_total": 0.9815
+    },
+    "score_precheck_tokenize": {
+      "median_s": 0.01787,
+      "share_of_total": 0.0052
+    },
+    "score_predict": {
+      "median_s": 3.3639,
+      "share_of_total": 0.9756
+    },
+    "other": {
+      "median_s": 0.00074,
+      "share_of_total": 0.0002
+    }
+  },
+  "warm_total_per_call": {
+    "n": 8,
+    "median_s": 3.4479,
+    "mean_s": 3.44953,
+    "min_s": 3.38583,
+    "max_s": 3.51155,
+    "p90_s": 3.51155
+  },
+  "tokenize_vs_forward_50_pairs": {
+    "tokenize_median_s": 0.02762,
+    "forward_median_s": 3.36793,
+    "example_padded_tokens": 23750,
+    "example_real_tokens": 20458
+  },
+  "experiments": {
+    "candidate_count": {
+      "50": {
+        "median_total_s": 3.45073
+      },
+      "30": {
+        "median_total_s": 2.0913
+      },
+      "20": {
+        "median_total_s": 1.36932
+      },
+      "10": {
+        "median_total_s": 0.66501
+      }
+    },
+    "batch_size": {
+      "8": {
+        "median_total_s": 3.30888
+      },
+      "16": {
+        "median_total_s": 3.41669
+      },
+      "32": {
+        "median_total_s": 3.43425
+      },
+      "50": {
+        "median_total_s": 3.49036
+      }
+    },
+    "duplicate_text_elimination": {
+      "queries": 4,
+      "candidates": 200,
+      "unique_texts": 200,
+      "duplicates": 0,
+      "duplicate_share": 0.0,
+      "note": "the production Reranker already scores identical chunk texts once"
+    },
+    "length_bucketing": {
+      "unsorted_median_s": 3.38538,
+      "sorted_median_s": 3.17964,
+      "note": "same scores; only batch composition (padding) differs"
+    },
+    "torch_threads": {
+      "default": 8,
+      "1": 13.32898,
+      "2": 9.36879,
+      "4": 6.72474,
+      "8": 3.38694
+    },
+    "dynamic_int8_quantization": {
+      "queries": 4,
+      "fp32_forward_median_s": 3.48569,
+      "int8_forward_median_s": 1.90971,
+      "max_abs_logit_diff_max": 1.6273,
+      "top5_overlap_mean": 0.85,
+      "note": "measured only; changes scores, so it would need its own evaluation before any adoption"
+    }
+  },
+  "notes": [
+    "stage timings come from the unchanged production Reranker wrapped by TimedBackend; score internals are measured on the same batches separately",
+    "numbers are wall-clock on this machine and vary with load; the ordering of stages is the finding, not the decimals"
+  ]
+}

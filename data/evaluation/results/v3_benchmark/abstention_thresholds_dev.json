@@ -1,0 +1,27 @@
+{
+ "banner": "AI-annotated, seed-anchored evaluation; no human validation.",
+ "calibrated_on": "development set only",
+ "calibration_dataset_sha256": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6",
+ "thresholds": {
+  "bm25": {
+   "retain90": 22.9273,
+   "youden": 25.9813
+  },
+  "dense": {
+   "retain90": 0.7469,
+   "youden": 0.777
+  },
+  "hybrid": {
+   "retain90": 0.032,
+   "youden": 0.0323
+  },
+  "hybrid_rerank": {
+   "retain90": 2.377,
+   "youden": 2.7372
+  },
+  "hybrid_rerank_filter": {
+   "retain90": 2.377,
+   "youden": 2.7372
+  }
+ }
+}

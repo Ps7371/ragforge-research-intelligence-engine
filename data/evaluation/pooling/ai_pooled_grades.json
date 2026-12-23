@@ -1,0 +1,2378 @@
+{
+ "q037": {
+  "2605.30102v1-c0005-256d0ab6": {
+   "grade": 0,
+   "rationale": "Surveys MAS design space and hybrid AI; says nothing about inter-agent or self-feedback."
+  },
+  "2306.03314v1-c0002-da97c24f": {
+   "grade": 1,
+   "rationale": "Describes the multi-agent framework and agent collaboration generally but never distinguishes feedback types."
+  },
+  "2312.03815v2-c0052-c9f5d5f9": {
+   "grade": 0,
+   "rationale": "Lists multi-agent applications; only passing mention of AI critic feedback in negotiation, no feedback taxonomy."
+  },
+  "2306.03314v1-c0004-40936333": {
+   "grade": 1,
+   "rationale": "Defines agent representation in the same framework but contains no feedback distinction."
+  },
+  "2312.03815v2-c0054-7333e470": {
+   "grade": 0,
+   "rationale": "Human-agent applications and OS future directions; unrelated to feedback types."
+  },
+  "2605.30102v1-c0009-feef0d4f": {
+   "grade": 0,
+   "rationale": "Hybrid cloud-edge MAS design desiderata; no inter-agent or self-feedback discussion."
+  },
+  "2306.03314v1-c0003-0b0dbd35": {
+   "grade": 1,
+   "rationale": "Objectives and outline of the framework paper; no mention of the two feedback kinds."
+  },
+  "2306.03314v1-c0017-329e475d": {
+   "grade": 1,
+   "rationale": "Case study intro on court simulation roles in the same framework; no feedback content."
+  },
+  "2605.30102v1-c0003-49760b1b": {
+   "grade": 0,
+   "rationale": "Contributions of a hybrid cloud-edge MAS study; no feedback types."
+  },
+  "2306.03314v1-c0000-81e96a7d": {
+   "grade": 1,
+   "rationale": "Abstract and intro of the multi-agent framework paper; does not mention feedback kinds."
+  },
+  "2501.09223v4-c0301-9f9752cd": {
+   "grade": 0,
+   "rationale": "Reinforcement learning basics for LLM alignment; reward feedback, not agent feedback types."
+  },
+  "2306.03314v1-c0012-5fa9dbfb": {
+   "grade": 1,
+   "rationale": "Introduces use cases of the framework (Auto-GPT, BabyAGI); no feedback distinction."
+  }
+ },
+ "q038": {
+  "2306.03314v1-c0017-329e475d": {
+   "grade": 1,
+   "rationale": "Describes court-simulation case study in the same multi-agent framework with plugins; says nothing about BabyAGI or a vector database."
+  },
+  "2306.03314v1-c0006-a6d763c8": {
+   "grade": 1,
+   "rationale": "Defines plugin parameters and messages and mentions storage plugins as shared databases, but not BabyAGI's agents or vector database."
+  },
+  "2605.30102v1-c0003-49760b1b": {
+   "grade": 0,
+   "rationale": "About hybrid cloud-edge multi-agent systems; unrelated to BabyAGI or a vector database plugin."
+  },
+  "2202.08417v4-c0068-e096ac27": {
+   "grade": 0,
+   "rationale": "RL hyperparameters for BabyAI environment; keyword overlap only, nothing on BabyAGI."
+  },
+  "2306.03314v1-c0012-5fa9dbfb": {
+   "grade": 1,
+   "rationale": "Introduces Auto-GPT and BabyAGI as use cases for the framework but gives no BabyAGI modelling details."
+  },
+  "2306.03314v1-c0014-84ad81fc": {
+   "grade": 2,
+   "rationale": "States BabyAGI has task creation, prioritization and execution chains; model section and vector database plugin role are not included."
+  },
+  "2306.03314v1-c0000-81e96a7d": {
+   "grade": 1,
+   "rationale": "Abstract/intro of the framework paper mentioning BabyAGI case study only in passing."
+  }
+ },
+ "q039": {
+  "2306.03314v1-c0020-c30c7a7e": {
+   "grade": 0,
+   "rationale": "Covers software-development agents (tester, UI designer, debugger, oracle); nothing about courtroom attorney agents."
+  },
+  "2306.03314v1-c0017-329e475d": {
+   "grade": 1,
+   "rationale": "Introduces court simulation with judge, jury and attorneys roles, but cuts off before describing attorney agents or their plugins."
+  },
+  "2306.03314v1-c0016-f367344c": {
+   "grade": 0,
+   "rationale": "Discusses Gorilla API-calling and limitations of the framework; no courtroom attorneys."
+  },
+  "2306.03314v1-c0010-cfd7783c": {
+   "grade": 0,
+   "rationale": "Describes oracle agents and halting mechanism; unrelated to attorney agents."
+  },
+  "2306.03314v1-c0019-d032cedd": {
+   "grade": 0,
+   "rationale": "Software development agent roles and plugins; no court simulation attorney description."
+  },
+  "2306.03314v1-c0006-a6d763c8": {
+   "grade": 0,
+   "rationale": "Formal definition of plugin configurations and message representation; no attorney agents."
+  }
+ },
+ "q040": {
+  "2403.15137v1-c0009-4d824d33": {
+   "grade": 0,
+   "rationale": "Conclusion and reference list; does not describe how Planning and Methodology Capabilities interact."
+  },
+  "2403.15137v1-c0003-e5d418ed": {
+   "grade": 2,
+   "rationale": "Says Methodology Capability expands the process knowledge base to improve planning quality, but gives no sub-step or Workflow hand-back detail."
+  },
+  "2403.15137v1-c0001-5b2c3664": {
+   "grade": 2,
+   "rationale": "States Planning is LLM-based and Methodology supplies it factual planning information and expert interaction; omits sub-step decomposition returned to Workflow."
+  },
+  "2403.15137v1-c0007-e3fb3c63": {
+   "grade": 3,
+   "rationale": "Planning integrates domain knowledge, splits task into sub-steps, feeds back to Workflow; consults Methodology and uses an LLM to generate the workflow."
+  },
+  "2403.15137v1-c0002-92793242": {
+   "grade": 2,
+   "rationale": "Explains Methodology Capability was designed to enhance Planning via an expandable process knowledge base and expert feedback; no flow or sub-step detail."
+  }
+ },
+ "q041": {
+  "2403.15137v1-c0004-17d9c307": {
+   "grade": 1,
+   "rationale": "Describes Planning and Workflow capabilities and that Methodology knowledge is integrated, but does not list the expert data structure components."
+  },
+  "2403.15137v1-c0007-e3fb3c63": {
+   "grade": 1,
+   "rationale": "Describes workflow where Planning consults Methodology Capability for methods; no data structure fields listed."
+  },
+  "2403.15137v1-c0003-e5d418ed": {
+   "grade": 1,
+   "rationale": "Overview of CACA design and the Methodology Capability's role in expanding process knowledge; no structure components given."
+  },
+  "2403.15137v1-c0002-92793242": {
+   "grade": 1,
+   "rationale": "Mentions Methodology Capability and expert feedback interfaces for process knowledge, but not the data structure fields."
+  },
+  "2403.15137v1-c0009-4d824d33": {
+   "grade": 0,
+   "rationale": "Conclusion and reference list; nothing about the expert process-knowledge data structure."
+  }
+ },
+ "q042": {
+  "2403.15137v1-c0003-e5d418ed": {
+   "grade": 1,
+   "rationale": "Names the Registration-Discovery-Invocation mechanism and overall design, but gives no concrete registration or discovery steps."
+  },
+  "2403.15137v1-c0000-cda0807b": {
+   "grade": 1,
+   "rationale": "Abstract and intro of CACA Agent; mentions extensible tools but no registration or discovery process."
+  },
+  "2403.15137v1-c0009-4d824d33": {
+   "grade": 1,
+   "rationale": "Says Tool Capability can match a newly added tool service; rest is conclusion and references, no registration mechanism."
+  },
+  "2403.15137v1-c0002-92793242": {
+   "grade": 1,
+   "rationale": "Related work on tool use and the registration-discovery-invocation motivation; no description of broker or discovery."
+  },
+  "2403.15137v1-c0001-5b2c3664": {
+   "grade": 1,
+   "rationale": "Mentions Tool Capability, Tool Broker and Tool Service in a Registration-Discovery-Invocation framework, without explaining how they work."
+  },
+  "2403.15137v1-c0007-e3fb3c63": {
+   "grade": 1,
+   "rationale": "Says workflow queries Tool Capability for the most appropriate tool and parameters; no registration or LLM-based matching details."
+  },
+  "2403.15137v1-c0005-844bf46b": {
+   "grade": 2,
+   "rationale": "Says Tool Capability is registry and discovery center handling registration requests from the Tool Broker; lacks heartbeats and LLM selection details."
+  },
+  "2610.29722v1-c0199-5ce0f888": {
+   "grade": 0,
+   "rationale": "Component registry for a custom agentic RAG pipeline in another system; unrelated to CACA tool registration."
+  }
+ },
+ "q043": {
+  "2312.03815v2-c0000-1f13c8f6": {
+   "grade": 1,
+   "rationale": "Abstract describing LLM as OS and diverse agent applications; does not explain why many specialised agents are expected."
+  },
+  "2312.03815v2-c0010-4fafd83f": {
+   "grade": 1,
+   "rationale": "Says agents represent diverse specialized tasks on shared AIOS foundation; no reasoning about unbounded tasks, tools or non-language modalities."
+  },
+  "2312.03815v2-c0021-9a53e7ab": {
+   "grade": 1,
+   "rationale": "Defines agents as applications on the LLM-OS with examples; does not argue why LLM alone cannot cover tasks."
+  },
+  "2312.03815v2-c0063-8c8a5a62": {
+   "grade": 0,
+   "rationale": "Conclusion and start of references; general vision statement, no rationale for many agents."
+  },
+  "2312.03815v2-c0045-6f77fd33": {
+   "grade": 0,
+   "rationale": "Natural language programming of agents and democratization; not about why specialised agents are needed."
+  },
+  "2312.03815v2-c0046-ca49e2f8": {
+   "grade": 1,
+   "rationale": "Ecosystem of agents with diverse skill sets collaborating; hints at specialisation but gives no reasons about task diversity or modalities."
+  },
+  "2312.03815v2-c0001-dce8ac38": {
+   "grade": 0,
+   "rationale": "Paper overview with OS analogies and contents; no explanation of why many agents."
+  }
+ },
+ "q044": {
+  "2312.03815v2-c0025-bc57c2f8": {
+   "grade": 2,
+   "rationale": "Maps context window to memory and context selection to memory management, but omits memory wall and attention-based selection."
+  },
+  "2312.03815v2-c0001-dce8ac38": {
+   "grade": 1,
+   "rationale": "Intro listing the analogy context window to memory without any detail on memory limits or selection."
+  },
+  "2312.03815v2-c0008-ca890670": {
+   "grade": 1,
+   "rationale": "States context window as memory in the LLMOS framework; no discussion of capacity limits."
+  },
+  "2312.03815v2-c0011-237176d7": {
+   "grade": 2,
+   "rationale": "Notes OS virtual memory addresses limited physical memory and LLMOS can borrow ideas for limited context window; brief."
+  },
+  "2312.03815v2-c0009-18377884": {
+   "grade": 1,
+   "rationale": "Compares context window to OS memory handling context selection, but no limitation or memory-wall discussion."
+  },
+  "2312.03815v2-c0055-2332bf96": {
+   "grade": 2,
+   "rationale": "Physical DRAM shortage versus LLM limited context window, with OS-inspired swapping remedies; lacks memory wall and attention selection."
+  }
+ },
+ "q045": {
+  "2509.14956v2-c0019-1847891a": {
+   "grade": 1,
+   "rationale": "Gives latency and combined-versus-component results, but never reports the rules' standalone recall or F1."
+  },
+  "2509.14956v2-c0030-449487e7": {
+   "grade": 2,
+   "rationale": "States the LLM inspector carried the detection load and rules added speed and some recall; gives no rule-only numbers."
+  },
+  "2509.14956v2-c0009-553692a7": {
+   "grade": 1,
+   "rationale": "Describes LLM and regex detection components conceptually; no measured contribution or results."
+  },
+  "2509.14956v2-c0011-78377897": {
+   "grade": 1,
+   "rationale": "Introduces the evaluation and its research questions on component contribution, but reports no results."
+  },
+  "2509.14956v2-c0032-f7dad634": {
+   "grade": 2,
+   "rationale": "Reports Gemma LLM detected 83.8% (F1 0.859) versus rules alone F1 0.382; lacks recall and easy/medium/hard breakdown."
+  },
+  "2509.14956v2-c0008-745d91cd": {
+   "grade": 1,
+   "rationale": "Discusses latency and placing fast rules before LLM inspection; nothing on detection contribution of regexes."
+  }
+ },
+ "q046": {
+  "2202.08417v4-c0022-b0f3504a": {
+   "grade": 0,
+   "rationale": "Success rates for retrieval-augmented RL on BabyAI; unrelated to the CACA Agent."
+  },
+  "2403.15137v1-c0007-e3fb3c63": {
+   "grade": 1,
+   "rationale": "Describes CACA Agent workflow and demo; reports no benchmark or success rate."
+  },
+  "2410.13919v2-c0003-32d668a2": {
+   "grade": 0,
+   "rationale": "Prompt injection success rates on other agents; not CACA."
+  },
+  "2504.03524v2-c0017-037f0d5a": {
+   "grade": 0,
+   "rationale": "Habitat navigation experiment setup; unrelated to CACA."
+  },
+  "2403.15137v1-c0005-844bf46b": {
+   "grade": 1,
+   "rationale": "CACA capability descriptions (methodology, profile, tool); no benchmark result."
+  },
+  "2403.15137v1-c0009-4d824d33": {
+   "grade": 1,
+   "rationale": "CACA conclusion says only a demonstration was given; no benchmark success rate."
+  },
+  "2605.30102v1-c0012-29e9a617": {
+   "grade": 0,
+   "rationale": "Describes AppWorld benchmark metrics for another system; no CACA."
+  },
+  "2403.15137v1-c0000-cda0807b": {
+   "grade": 1,
+   "rationale": "CACA abstract mentioning only a demo; no benchmark evaluation."
+  },
+  "2403.15137v1-c0001-5b2c3664": {
+   "grade": 1,
+   "rationale": "CACA introduction and capabilities; no benchmark or success rate."
+  }
+ },
+ "q047": {
+  "2610.29722v1-c0071-61b5dfc5": {
+   "grade": 0,
+   "rationale": "Compute budget in USD for a different RAG study, unrelated to Sentinel inspection."
+  },
+  "2509.14956v2-c0045-44cffa33": {
+   "grade": 0,
+   "rationale": "Code listings and example floor messages; no cost figures."
+  },
+  "2509.14956v2-c0051-45ce8575": {
+   "grade": 0,
+   "rationale": "Behavioral check parameters and application scenarios; no cost."
+  },
+  "2509.14956v2-c0030-449487e7": {
+   "grade": 1,
+   "rationale": "Discusses LLM inspector in design implications and latency fit, with no dollar cost."
+  },
+  "2509.14956v2-c0019-1847891a": {
+   "grade": 1,
+   "rationale": "Gives per-message LLM latency and token counts for local models but no dollar cost per million messages."
+  },
+  "2509.14956v2-c0011-78377897": {
+   "grade": 1,
+   "rationale": "Introduces the evaluation prototype; no cost data."
+  },
+  "2312.04556v2-c0015-05ed411c": {
+   "grade": 0,
+   "rationale": "LLM training energy costs in dollars for other models; not Sentinel inspection."
+  },
+  "2509.14956v2-c0032-f7dad634": {
+   "grade": 0,
+   "rationale": "Conclusion with detection results; no cost information."
+  },
+  "2509.14956v2-c0009-553692a7": {
+   "grade": 0,
+   "rationale": "Describes detection components generally and notes LLM latency cost; no dollar figure."
+  },
+  "2509.14956v2-c0005-82d2425f": {
+   "grade": 0,
+   "rationale": "Deployment patterns (sidecar, proxy); no inspection cost."
+  },
+  "2509.14956v2-c0008-745d91cd": {
+   "grade": 1,
+   "rationale": "Discusses latency and model-cost considerations for LLM inspection qualitatively, with no dollar amount."
+  },
+  "2509.14956v2-c0000-c382869c": {
+   "grade": 0,
+   "rationale": "Abstract with F1 results; no cost figure."
+  }
+ },
+ "q048": {
+  "2305.05364v1-c0015-d4d6b449": {
+   "grade": 2,
+   "rationale": "States golden facts give about 81.2% and that tree search improves over the OPT CoT baseline, but lacks the other numbers."
+  },
+  "2501.09223v4-c0414-e29eaeb8": {
+   "grade": 0,
+   "rationale": "General discussion of inference-time scaling and reasoning; nothing on StrategyQA or OPT-175B results."
+  },
+  "2305.05364v1-c0009-0337d459": {
+   "grade": 1,
+   "rationale": "Describes OPT-175B and the filtering plus tree search program, but gives no accuracy figures."
+  },
+  "2305.05364v1-c0008-5606add2": {
+   "grade": 1,
+   "rationale": "Describes the 918-question fully supported StrategyQA subset and notes the model does best with all facts; no numbers."
+  },
+  "2305.05364v1-c0014-518f604d": {
+   "grade": 1,
+   "rationale": "Explains the NLL and delta ranking strategies for tree search; no accuracy results given."
+  },
+  "2305.05364v1-c0013-b37f1390": {
+   "grade": 1,
+   "rationale": "Introduces the tree search experiment on StrategyQA; no results reported."
+  }
+ },
+ "q049": {
+  "2402.09269v2-c0005-91db3bb8": {
+   "grade": 1,
+   "rationale": "Defines non-personalized baselines and setups; no gain metric or fine-tuning versus few-shot conclusion."
+  },
+  "2402.09269v2-c0019-6307ec21": {
+   "grade": 2,
+   "rationale": "Conclusion that personalized fine-tuning significantly outperforms zero-shot and few-shot; does not give the gain formula."
+  },
+  "2311.09410v4-c0030-fc731b04": {
+   "grade": 0,
+   "rationale": "About sycophancy in LLMs; unrelated to personalisation."
+  },
+  "2501.09223v4-c0249-9305e31a": {
+   "grade": 0,
+   "rationale": "General instruction fine-tuning and simplified prompts; not the personalised-LLM study."
+  },
+  "2501.09223v4-c0091-9aec01b5": {
+   "grade": 0,
+   "rationale": "General instruction fine-tuning and zero-shot learning in a textbook; not the personalisation study."
+  },
+  "2402.09269v2-c0006-6bb1dd06": {
+   "grade": 1,
+   "rationale": "Describes CLS and LM fine-tuning baselines and introduces personalization methods; no results or gain metric."
+  },
+  "2402.09269v2-c0004-e0ce73e4": {
+   "grade": 1,
+   "rationale": "Problem definition for personalized LLMs via fine-tuning or in-context learning; no metric or conclusion."
+  },
+  "2501.09223v4-c0248-38dc0e07": {
+   "grade": 0,
+   "rationale": "Fine-tuning LLMs for simplified prompts; unrelated to personalisation gains."
+  },
+  "2402.09269v2-c0001-082c9ed8": {
+   "grade": 2,
+   "rationale": "Contributions state personalized fine-tuning beats zero/few-shot and gains up to 165%; no explicit gain formula."
+  },
+  "2402.09269v2-c0003-9e7422d4": {
+   "grade": 1,
+   "rationale": "Related work on personalization and trade-offs of fine-tuning versus in-context learning; no study results."
+  }
+ },
+ "q050": {
+  "2406.00030v1-c0040-991fe875": {
+   "grade": 0,
+   "rationale": "Reference list only; titles of pruning and mutual information papers, no method description."
+  },
+  "2406.00030v1-c0016-e7f8dab4": {
+   "grade": 2,
+   "rationale": "Says features with MI >= threshold Tr are grouped and Algorithm 1 removes one of the pair, but no random pair selection or iterations."
+  },
+  "2406.00030v1-c0010-721b36db": {
+   "grade": 1,
+   "rationale": "Background on pruning as feature selection and redundancy; does not describe the MI-based removal procedure."
+  },
+  "2406.00030v1-c0008-48c28898": {
+   "grade": 1,
+   "rationale": "Survey of supervised and unsupervised structured pruning methods; no MI-based FFN feature removal described."
+  },
+  "2406.00030v1-c0004-ccb517f8": {
+   "grade": 1,
+   "rationale": "Motivates unsupervised structured pruning of FFN; general background with no MI procedure."
+  },
+  "2406.00030v1-c0005-db9e61f8": {
+   "grade": 2,
+   "rationale": "Explains that neurons with high MI share information so one can be pruned; lacks random pairs, threshold and iteration limit."
+  }
+ },
+ "q051": {
+  "2501.09223v4-c0001-73877bdb": {
+   "grade": 0,
+   "rationale": "Book chapter overview; unrelated to Resnik's argument."
+  },
+  "2406.13138v2-c0000-8c109bf2": {
+   "grade": 1,
+   "rationale": "Introduces Resnik's paper that bias is inevitable in LLMs, but does not give the latent process argument."
+  },
+  "2406.13138v2-c0013-fb772882": {
+   "grade": 1,
+   "rationale": "Discusses representation learning capturing latent structure from co-occurrence, related background; not the cross-entropy argument."
+  },
+  "2406.13138v2-c0021-9530a37e": {
+   "grade": 2,
+   "rationale": "States LLMs are trained to give high probability to human text and so learn its latent structure including biases; no cross-entropy mention."
+  },
+  "2501.09223v4-c0086-2acb00b7": {
+   "grade": 0,
+   "rationale": "Scaling challenges of LLM training; unrelated."
+  },
+  "2501.09223v4-c0075-4ce72a09": {
+   "grade": 0,
+   "rationale": "History of language modeling; unrelated to the latent human process argument."
+  },
+  "2406.13138v2-c0024-ffc8606b": {
+   "grade": 2,
+   "rationale": "Summarises that LLM success rests on capturing latent structure behind human language, and biases come with it; no training loss detail."
+  },
+  "2501.09223v4-c0025-30d3318a": {
+   "grade": 0,
+   "rationale": "Prompting and few-shot examples; irrelevant."
+  },
+  "2406.13138v2-c0018-28b06ef8": {
+   "grade": 1,
+   "rationale": "Discusses RLHF tradeoff of preserving latent structure learned from massive human data; peripheral to the question."
+  },
+  "2406.13138v2-c0007-78d5284e": {
+   "grade": 2,
+   "rationale": "Explains LLMs approximate a true distribution over text plus latent structure by assigning high probability to human text; lacks cross-entropy and bias assumption."
+  }
+ },
+ "q052": {
+  "2501.09223v4-c0382-bccf9af4": {
+   "grade": 0,
+   "rationale": "Speculative decoding for inference speed; nothing on proof-writing limitations."
+  },
+  "2309.03409v3-c0059-9f178375": {
+   "grade": 1,
+   "rationale": "Notes LLMs hallucinate calculated values in optimization; not the survey and not about proofs."
+  },
+  "2501.09223v4-c0453-0bc81582": {
+   "grade": 0,
+   "rationale": "Formal code-execution verification of reasoning steps; not about autoregressive limits in proofs."
+  },
+  "2501.09223v4-c0476-79001507": {
+   "grade": 1,
+   "rationale": "General reasoning-model fragility and unfaithful reasoning, including invented math rules; not the mathematician survey's proof limitations."
+  },
+  "2311.09410v4-c0017-da229b8e": {
+   "grade": 0,
+   "rationale": "Sycophancy limitations section; unrelated to proofs."
+  },
+  "2312.04556v2-c0018-38361ce6": {
+   "grade": 1,
+   "rationale": "Lists strategies and caveats (hallucination, standard ideas, proof-checking weakness) but not the revisiting, different-question or arithmetic limitations."
+  },
+  "2312.04556v2-c0020-f58aaf53": {
+   "grade": 1,
+   "rationale": "Describes the GHOSTS evaluation setup; no stated limitations of autoregressive proof writing."
+  },
+  "2312.04556v2-c0019-078d5082": {
+   "grade": 1,
+   "rationale": "Collaborative writing use and error susceptibility; not the specific autoregressive limitations."
+  },
+  "2312.04556v2-c0016-6ba1068f": {
+   "grade": 2,
+   "rationale": "Names precision issue: one wrong statement invalidates a proof and error compounds with length; lacks the no-revision, wrong-question and arithmetic points."
+  },
+  "2501.09223v4-c0189-debd2ab7": {
+   "grade": 0,
+   "rationale": "Prompting examples for math problems; no limitations discussed."
+  },
+  "2312.04556v2-c0024-d0ba7af5": {
+   "grade": 1,
+   "rationale": "Conclusion says LLM answers differ from human reasoning and models struggle with advanced math; no specific limitations."
+  }
+ },
+ "q053": {
+  "2501.09223v4-c0076-6846d399": {
+   "grade": 1,
+   "rationale": "Background on word embeddings and Word2Vec; no analogy or dimension discussion."
+  },
+  "2610.29722v1-c0088-0b063456": {
+   "grade": 0,
+   "rationale": "RAG benchmark scaling results; mentions embedding dimension only for index setup."
+  },
+  "2107.02192v3-c0041-7f6fe6eb": {
+   "grade": 0,
+   "rationale": "Long Range Arena task details; unrelated."
+  },
+  "2307.05782v2-c0025-3c7b5fc5": {
+   "grade": 1,
+   "rationale": "Defines co-occurrence matrix and word embedding, background to the analogy; no analogy or dimension statement."
+  },
+  "2307.05782v2-c0042-f54d1bfe": {
+   "grade": 1,
+   "rationale": "Discusses embedding dimension and compression for parsing, referencing word embeddings; not the analogy dimension of about 100."
+  },
+  "2307.05782v2-c0030-e3d61056": {
+   "grade": 0,
+   "rationale": "Transformer and attention definition; no analogy content."
+  },
+  "2412.15246v1-c0029-8d994aff": {
+   "grade": 0,
+   "rationale": "Hardware dot-product units for retrieval; unrelated."
+  },
+  "2501.09223v4-c0057-72192d92": {
+   "grade": 0,
+   "rationale": "Transformer hyperparameters like embedding size; no analogy discussion."
+  },
+  "2307.05782v2-c0026-15d3fa9b": {
+   "grade": 2,
+   "rationale": "Gives the king minus man plus woman analogy equation with inner product; cuts off before the answer queen and the dimension."
+  }
+ },
+ "q054": {
+  "2310.10683v2-c0017-767d1cf1": {
+   "grade": 1,
+   "rationale": "Describes unlearning design choices; mentions RLHF only in passing, no cost or harmful-rate comparison."
+  },
+  "2310.10683v2-c0032-68d6351e": {
+   "grade": 2,
+   "rationale": "Sets up RLHF comparison, claims better alignment at a fraction of cost with negative samples only, but gives no numbers."
+  },
+  "2310.10683v2-c0033-b4ae9e14": {
+   "grade": 3,
+   "rationale": "Table 6 harmful rates (RLHF 4%, SFT 34%, GA 1%) plus about 2% of RLHF time, comparable to finetuning, negatives only."
+  },
+  "2310.10683v2-c0012-ba64187f": {
+   "grade": 1,
+   "rationale": "Discusses how LLM unlearning differs from traditional unlearning; nothing on RLHF cost or harmful rates."
+  },
+  "2310.10683v2-c0002-109e6aee": {
+   "grade": 2,
+   "rationale": "States unlearning needs only negative samples and cost is similar to finetuning, but no RLHF time ratio or rates."
+  },
+  "2310.10683v2-c0031-ab7649b5": {
+   "grade": 2,
+   "rationale": "Ablation intro: better alignment than RLHF with a fraction of computational cost using only negatives; no figures."
+  },
+  "2310.10683v2-c0006-92d48431": {
+   "grade": 1,
+   "rationale": "Says RLHF is computationally costly and unlearning is an alternative; no quantitative comparison."
+  },
+  "2310.10683v2-c0005-b9671ee4": {
+   "grade": 0,
+   "rationale": "Related work on machine unlearning and gradient ascent; nothing about RLHF cost or harmful rate."
+  },
+  "2310.10683v2-c0000-22db9e65": {
+   "grade": 2,
+   "rationale": "Abstract: only negatives, cost comparable to light finetuning, better than RLHF with 2% of time; no harmful-rate numbers."
+  }
+ },
+ "q055": {
+  "2310.10683v2-c0004-e1317c0d": {
+   "grade": 1,
+   "rationale": "Explains why LLM unlearning is harder than classification unlearning; does not discuss normal-data format."
+  },
+  "2310.10683v2-c0008-6cfae9d6": {
+   "grade": 1,
+   "rationale": "Defines unlearning goals and introduces normal data to preserve utility, but does not mention format matching."
+  },
+  "2310.10683v2-c0017-767d1cf1": {
+   "grade": 2,
+   "rationale": "States Dnor is chosen in the same format as Dfgt (Q&A example) but gives no reason for it."
+  },
+  "2310.10683v2-c0023-533249a7": {
+   "grade": 1,
+   "rationale": "Harmfulness unlearning results showing mismatch loss helps utility; no discussion of format of normal data."
+  },
+  "2310.10683v2-c0028-12d005aa": {
+   "grade": 1,
+   "rationale": "Hallucination unlearning setup using TruthfulQA as normal data with a distribution shift; does not explain format matching rationale."
+  },
+  "2310.10683v2-c0009-fcf68acb": {
+   "grade": 1,
+   "rationale": "Describes normal data Dnor and the four goals; says nothing about its format needing to match forget data."
+  },
+  "2310.10683v2-c0014-d0e7c591": {
+   "grade": 3,
+   "rationale": "Key Difference 3: differing formats let the model learn a prompt-format shortcut and not truly unlearn; format of Dnor affects utility."
+  },
+  "2310.10683v2-c0012-ba64187f": {
+   "grade": 1,
+   "rationale": "Describes key differences in LLM unlearning (loss indicators, utility deterioration) but not the format argument."
+  },
+  "2310.10683v2-c0020-79c7386a": {
+   "grade": 1,
+   "rationale": "Utility metrics on normal prompts and dataset setup; no reasoning about matching normal-data format."
+  }
+ },
+ "q056": {
+  "2309.03409v3-c0005-89e6071b": {
+   "grade": 1,
+   "rationale": "Overview of OPRO meta-prompt contents; mentions exemplars and scores but not ordering or design-choice ablations."
+  },
+  "2309.03409v3-c0018-47000e18": {
+   "grade": 2,
+   "rationale": "Meta-prompt design: trajectory sorted by score in ascending order, exemplars included; does not list ablated design choices."
+  },
+  "2309.03409v3-c0016-e70f2643": {
+   "grade": 1,
+   "rationale": "Shows sample meta-prompt with texts in ascending score order and exemplars; no study of design choices."
+  },
+  "2309.03409v3-c0019-888dff50": {
+   "grade": 1,
+   "rationale": "Experiment setup with optimizer and scorer models; no meta-prompt design choices."
+  },
+  "2309.03409v3-c0042-05beee14": {
+   "grade": 1,
+   "rationale": "Overfitting and EvoPrompt comparison, mentions exemplars and multiple past prompts; not the meta-prompt ablation."
+  },
+  "2309.03409v3-c0030-d99a697d": {
+   "grade": 1,
+   "rationale": "Introduces ablation on meta-prompt design choices but text cuts off before listing them or the default ordering."
+  }
+ },
+ "q057": {
+  "2312.04556v2-c0015-05ed411c": {
+   "grade": 0,
+   "rationale": "Reports CO2 emissions of LaMDA, GLaM, LLaMA2 training from a different paper, not the unlearning study."
+  },
+  "2310.10683v2-c0036-534e5862": {
+   "grade": 1,
+   "rationale": "Unlearning study conclusion mentioning computational time versus RLHF; no carbon emissions figure."
+  },
+  "2310.10683v2-c0024-eaa6b295": {
+   "grade": 1,
+   "rationale": "Unlearning paper copyright section start; no carbon emission information."
+  },
+  "2310.10683v2-c0004-e1317c0d": {
+   "grade": 1,
+   "rationale": "Unlearning paper intro discussing efficiency; no carbon emission number."
+  },
+  "2310.10683v2-c0012-ba64187f": {
+   "grade": 1,
+   "rationale": "Unlearning experiments on OPT-1.3B; contains no carbon or energy data."
+  },
+  "2310.10683v2-c0006-92d48431": {
+   "grade": 1,
+   "rationale": "Related work on unlearning versus RLHF cost; no carbon emissions reported."
+  },
+  "2310.10683v2-c0027-ea0554db": {
+   "grade": 1,
+   "rationale": "Copyright unlearning results; no carbon emissions."
+  },
+  "2310.10683v2-c0026-cc6f4c37": {
+   "grade": 1,
+   "rationale": "Experimental setup for copyright unlearning; no carbon emissions."
+  },
+  "2310.10683v2-c0000-22db9e65": {
+   "grade": 1,
+   "rationale": "Abstract of the unlearning study noting low computational cost; no carbon figure."
+  }
+ },
+ "q058": {
+  "2309.03409v3-c0043-3f161fc1": {
+   "grade": 0,
+   "rationale": "EvoPrompt comparison; no mention of hardware accelerators."
+  },
+  "2309.03409v3-c0042-05beee14": {
+   "grade": 0,
+   "rationale": "Overfitting and EvoPrompt discussion; no hardware information."
+  },
+  "2309.03409v3-c0019-888dff50": {
+   "grade": 1,
+   "rationale": "Lists optimizer and scorer LLMs in the experiments but says nothing about hardware accelerators."
+  },
+  "2309.03409v3-c0044-6cf1e2d4": {
+   "grade": 0,
+   "rationale": "Figure caption and related work; no hardware information."
+  },
+  "2309.03409v3-c0016-e70f2643": {
+   "grade": 0,
+   "rationale": "Problem setup and meta-prompt example; no hardware."
+  },
+  "2412.15246v1-c0048-406e0e49": {
+   "grade": 0,
+   "rationale": "Acknowledgments and artifact appendix of an unrelated paper mentioning Xeon hardware."
+  },
+  "2309.03409v3-c0000-51742f9b": {
+   "grade": 0,
+   "rationale": "OPRO abstract; no hardware details."
+  },
+  "2309.03409v3-c0005-89e6071b": {
+   "grade": 0,
+   "rationale": "OPRO framework overview; no hardware details."
+  }
+ },
+ "q059": {
+  "2202.08417v4-c0009-bd4fdcd1": {
+   "grade": 1,
+   "rationale": "Describes retrieval process state parameterization and algorithm steps; no ablation conclusions."
+  },
+  "2202.08417v4-c0049-6bb470a3": {
+   "grade": 1,
+   "rationale": "Information-theoretic formulation of retrieval-conditioned policy; no ablation findings."
+  },
+  "2202.08417v4-c0026-ee2232d8": {
+   "grade": 2,
+   "rationale": "Conclusion states ablations show importance of parameterizing agent and retrieval separately versus direct replay buffer access; lacks details."
+  },
+  "2202.08417v4-c0002-3ac38e35": {
+   "grade": 1,
+   "rationale": "Architecture description with separate agent and retrieval states; not ablation results."
+  },
+  "2202.08417v4-c0005-977b6dda": {
+   "grade": 1,
+   "rationale": "Formal description of retrieval-augmented agent and dataset; no ablation conclusions."
+  },
+  "2202.08417v4-c0000-45a11408": {
+   "grade": 1,
+   "rationale": "Abstract mentioning extensive ablations generally without stating their conclusions."
+  },
+  "2202.08417v4-c0060-c178ba9a": {
+   "grade": 1,
+   "rationale": "Describes ablations A-1 to A-5 (no retrieval state, no retrieval batch) but gives no conclusions."
+  }
+ },
+ "q060": {
+  "2309.09836v2-c0014-50bd3f2b": {
+   "grade": 1,
+   "rationale": "RECAP qualitative examples and conclusion noting cheap training; no prompt construction or trained components."
+  },
+  "2501.09223v4-c0264-2c92f9f0": {
+   "grade": 0,
+   "rationale": "General discussion of prompting history in NLP; unrelated to RECAP."
+  },
+  "2501.09223v4-c0265-bf48928c": {
+   "grade": 0,
+   "rationale": "General prompt engineering summary; unrelated to RECAP."
+  },
+  "2309.09836v2-c0013-86b52169": {
+   "grade": 1,
+   "rationale": "Mentions top-4 retrieved captions and training hyperparameters, but not the prompt format or which layers are trained."
+  },
+  "2309.09836v2-c0009-df80a76c": {
+   "grade": 2,
+   "rationale": "Explains CLAP top-k caption retrieval and prompt template in detail; does not state which parameters are trained."
+  },
+  "2309.09836v2-c0008-33901689": {
+   "grade": 2,
+   "rationale": "States GPT-2 conditioned via cross-attention on CLAP and only cross-attention layers trained; prompt construction deferred."
+  }
+ },
+ "q061": {
+  "2605.19344v2-c0013-7c5c9303": {
+   "grade": 1,
+   "rationale": "Table comparing FD with other metrics on subsets; shows values but no definition or interpretation of low versus high."
+  },
+  "2605.19344v2-c0002-40872c88": {
+   "grade": 2,
+   "rationale": "Introduces FD as concentration-weighted Bayesian updating cost measuring surprise on truth revelation; no formula or low/high interpretation."
+  },
+  "2605.19344v2-c0016-ead1b722": {
+   "grade": 1,
+   "rationale": "Reports FD results and says FD captures mean misalignment and dispersion; lower is better only via figure titles."
+  },
+  "2605.19344v2-c0054-c86ec37b": {
+   "grade": 1,
+   "rationale": "Mentions FD reductions in result tables; no definition."
+  },
+  "2605.19344v2-c0019-ea46910c": {
+   "grade": 1,
+   "rationale": "Reports FD percentage changes; says lower is improvement but gives no definition."
+  },
+  "2605.19344v2-c0003-4f422166": {
+   "grade": 2,
+   "rationale": "Describes FD as instance-level information-theoretic surprise of how faithfully a confidence distribution accounts for correctness; no formula."
+  },
+  "2605.19344v2-c0014-b333b284": {
+   "grade": 1,
+   "rationale": "Experimental setup fitting Beta distributions to confidence; does not define FD."
+  },
+  "2605.19344v2-c0000-9f5e7711": {
+   "grade": 2,
+   "rationale": "Abstract defines FD as information-theoretic metric of surprise in audience beliefs upon truth revelation; no formula or low/high meaning."
+  },
+  "2605.19344v2-c0034-3b56274a": {
+   "grade": 3,
+   "rationale": "Defines FD with Beta prior, Bernoulli update, KL, concentration weighting and surprise when confident but wrong; formula and low/high explanation not fully stated."
+  }
+ },
+ "q062": {
+  "2610.16440v1-c0006-926be6c4": {
+   "grade": 2,
+   "rationale": "Describes rescue pass reusing the original sub-query with lower threshold; text cuts off before structured evidence presentation."
+  },
+  "2612.18472v1-c0002-58aa9db6": {
+   "grade": 0,
+   "rationale": "About a different recursive dense retrieval method (RDR); no ARMED content."
+  },
+  "2610.16440v1-c0013-0993c82c": {
+   "grade": 1,
+   "rationale": "ARMED retrieval policy ablation results; mentions structured evidence aggregation only in passing, no rescue pass."
+  },
+  "2610.16440v1-c0003-a0eca10b": {
+   "grade": 1,
+   "rationale": "Related work and method overview; says retrieval expands when evidence is insufficient but gives no rescue or presentation details."
+  },
+  "2610.16440v1-c0014-95715fa9": {
+   "grade": 1,
+   "rationale": "Discusses adaptive routes and results; no rescue pass or structured evidence format."
+  }
+ },
+ "q063": {
+  "2610.16440v1-c0011-bfe61b75": {
+   "grade": 1,
+   "rationale": "Overall results with history baselines and PACE-RAG with/without history; not ARMED's no-history, always-history and gated F1 values."
+  },
+  "2610.16440v1-c0017-5c82a424": {
+   "grade": 1,
+   "rationale": "Gives Static RAG+History versus ARMED F1 and gains with and without prior history; not the requested three-way comparison."
+  },
+  "2610.16440v1-c0004-01fa8147": {
+   "grade": 1,
+   "rationale": "Motivates relevant same-patient history selection; no F1 numbers."
+  },
+  "2610.16440v1-c0013-0993c82c": {
+   "grade": 1,
+   "rationale": "Says selective filtering excluded less relevant history and gives no-history retrieval ablation; no history-versus-gate F1 numbers."
+  },
+  "2610.16440v1-c0007-771302c1": {
+   "grade": 1,
+   "rationale": "Describes how selected history evidence enters the prompt; no F1 results."
+  },
+  "2610.16440v1-c0014-95715fa9": {
+   "grade": 0,
+   "rationale": "Retrieval policy and route breakdown without history; not about history selection effect."
+  },
+  "2610.16440v1-c0016-6dc97980": {
+   "grade": 1,
+   "rationale": "MIMIC-III evaluation and a case where the history gate rejected prior visits; no relevant aggregate F1 numbers."
+  }
+ },
+ "q064": {
+  "2501.15915v1-c0004-bbeca5a2": {
+   "grade": 1,
+   "rationale": "Introduces parameterizing each document offline; does not describe the augmentation step."
+  },
+  "2501.15915v1-c0003-8ce6867d": {
+   "grade": 1,
+   "rationale": "Compares in-context and parametric RAG and motivates the research question; no document augmentation."
+  },
+  "2501.15915v1-c0007-276da3ab": {
+   "grade": 1,
+   "rationale": "Methodology overview naming Document Augmentation and Parametric Encoding without describing the augmentation."
+  },
+  "2501.15915v1-c0008-0ce612f0": {
+   "grade": 1,
+   "rationale": "Problem formulation of document parameterization; no augmentation details."
+  },
+  "2501.15915v1-c0009-31482842": {
+   "grade": 2,
+   "rationale": "Names the two-step approach and Figure 2 labels Rewrite and Generate QA pairs; the augmentation text itself is cut off."
+  },
+  "2501.15915v1-c0029-0c704135": {
+   "grade": 2,
+   "rationale": "Ablation of rewriting and QA generation steps of augmentation; shows no augmentation gives poor internalization, not full description."
+  },
+  "2501.15915v1-c0014-803ab728": {
+   "grade": 0,
+   "rationale": "LoRA initialization and start of online inference; nothing on document augmentation."
+  },
+  "2501.15915v1-c0034-8a6ef65a": {
+   "grade": 0,
+   "rationale": "Conclusion and future work plus reference list; no augmentation description."
+  },
+  "2501.15915v1-c0020-d2d5d489": {
+   "grade": 1,
+   "rationale": "Baselines; DA-RAG uses augmented documents and QA pairs from section 3.2.1 but augmentation not explained."
+  },
+  "2501.15915v1-c0018-a0ac8689": {
+   "grade": 0,
+   "rationale": "Storage overhead of parametric representations; unrelated to augmentation."
+  }
+ },
+ "q065": {
+  "2412.15246v1-c0037-a8542084": {
+   "grade": 1,
+   "rationale": "Caption for retrieval time across corpus sizes with IKS 1x and 4x; no explicit scaling statement."
+  },
+  "2412.15246v1-c0004-49e64fc0": {
+   "grade": 1,
+   "rationale": "Introduces IKS and its contributions; no scaling with corpus size."
+  },
+  "2412.15246v1-c0042-87dcebbb": {
+   "grade": 1,
+   "rationale": "End-to-end speedups and ENNS latency breakdown at 50 GB and 512 GB; no weak scaling or limits."
+  },
+  "2412.15246v1-c0040-e780cd26": {
+   "grade": 2,
+   "rationale": "Shows IKS strong scaling (3.9x with 4 units) and 2 TB capacity on four units; lacks the weak scaling and limits."
+  },
+  "2412.15246v1-c0017-97eceb92": {
+   "grade": 1,
+   "rationale": "Says ENNS shards across processors with top-K aggregation and states IKS design goals; no scaling results."
+  },
+  "2412.15246v1-c0045-d2937cb5": {
+   "grade": 1,
+   "rationale": "Discusses IKS cost and limitations like exhaustive search; not the scaling limits asked about."
+  },
+  "2412.15246v1-c0018-44c74aec": {
+   "grade": 1,
+   "rationale": "Explains the CXL design rationale and IKS overview; no scaling results."
+  },
+  "2412.15246v1-c0047-95e0d20b": {
+   "grade": 1,
+   "rationale": "Related work and conclusion with overall speedups over CPU; no corpus scaling or limits."
+  },
+  "2610.29722v1-c0160-1eafc680": {
+   "grade": 0,
+   "rationale": "Latency versus corpus size for a different system, not IKS."
+  }
+ },
+ "q066": {
+  "2501.15915v1-c0005-5ce0da8e": {
+   "grade": 1,
+   "rationale": "Contributions and related work of Parametric RAG; no recall figures."
+  },
+  "2501.15915v1-c0017-2cc2fb51": {
+   "grade": 1,
+   "rationale": "Inference time complexity of Parametric RAG; no top-5 recall on Natural Questions."
+  },
+  "2402.11035v3-c0001-f561f34e": {
+   "grade": 0,
+   "rationale": "Mentions top-5 retrieval metrics in a different dense retrieval paper; nothing on Parametric RAG."
+  },
+  "2501.15915v1-c0027-c378ab7a": {
+   "grade": 1,
+   "rationale": "Analysis of P-RAG results versus baselines; no recall or Natural Questions numbers."
+  },
+  "2504.01883v1-c0020-f3be0a5f": {
+   "grade": 0,
+   "rationale": "CoRAG appendix on Flan-T5 pretraining; not Parametric RAG."
+  },
+  "2504.01883v1-c0023-19cdeaf8": {
+   "grade": 0,
+   "rationale": "CoRAG few-shot tables on CRAB; unrelated to Parametric RAG."
+  },
+  "2501.15915v1-c0020-d2d5d489": {
+   "grade": 1,
+   "rationale": "Baselines for Parametric RAG experiments; no recall results."
+  },
+  "2501.15915v1-c0026-b45128ae": {
+   "grade": 1,
+   "rationale": "P-RAG main results and LoRA ablation in F1 on other datasets; no Natural Questions recall."
+  },
+  "2501.15915v1-c0018-a0ac8689": {
+   "grade": 0,
+   "rationale": "Storage overhead of Parametric RAG; no recall or benchmark results."
+  },
+  "2501.15915v1-c0021-ffea80a9": {
+   "grade": 1,
+   "rationale": "Start of Table 1 F1 results on 2Wiki, HotpotQA, PopQA, CWQ; no Natural Questions recall."
+  },
+  "2501.15915v1-c0001-3a927471": {
+   "grade": 1,
+   "rationale": "Abstract and introduction of Parametric RAG; no top-5 recall figure."
+  },
+  "2501.15915v1-c0004-bbeca5a2": {
+   "grade": 1,
+   "rationale": "Describes Retrieve-Update-Generate workflow; no recall numbers."
+  }
+ },
+ "q067": {
+  "2605.19344v2-c0051-32485dae": {
+   "grade": 1,
+   "rationale": "RALC calibration map choice and signal propagation; no latency in milliseconds."
+  },
+  "2605.19344v2-c0002-40872c88": {
+   "grade": 1,
+   "rationale": "Introduces RALC as lightweight post-hoc pipeline but gives no latency figure."
+  },
+  "2605.19344v2-c0017-382a357d": {
+   "grade": 1,
+   "rationale": "Describes RALC calibration experimental procedure; no timing overhead."
+  },
+  "2605.19344v2-c0064-b98cd271": {
+   "grade": 0,
+   "rationale": "Reliability diagram ECE values; nothing about latency."
+  },
+  "2605.19344v2-c0018-7907e17f": {
+   "grade": 1,
+   "rationale": "RALC calibration results and baselines; no latency data."
+  },
+  "2605.19344v2-c0065-a485e602": {
+   "grade": 0,
+   "rationale": "Figure caption and LLM configuration settings; no latency per response."
+  },
+  "2605.19344v2-c0014-b333b284": {
+   "grade": 0,
+   "rationale": "Experimental setup of response generation and evaluator ensemble; no latency."
+  },
+  "2605.19344v2-c0007-2a637426": {
+   "grade": 1,
+   "rationale": "Defines FD and outlines RALC pipeline steps; no timing information."
+  },
+  "2605.19344v2-c0053-f3d413f3": {
+   "grade": 0,
+   "rationale": "AUROC results table; no latency."
+  }
+ },
+ "q068": {
+  "2003.04974v1-c0011-66f36045": {
+   "grade": 1,
+   "rationale": "Conclusion mentions word-context dependencies and results, not the head split."
+  },
+  "2003.04974v1-c0001-b7395f09": {
+   "grade": 1,
+   "rationale": "Intro background on multi-head attention and global dependencies; no H/2 split."
+  },
+  "2501.17486v1-c0001-c42a8400": {
+   "grade": 0,
+   "rationale": "About DINT and DIFF Transformer, unrelated to Transformer++."
+  },
+  "2501.17486v1-c0002-709bee12": {
+   "grade": 0,
+   "rationale": "About DINT Transformer; unrelated."
+  },
+  "2003.04974v1-c0000-38531e49": {
+   "grade": 1,
+   "rationale": "Abstract says context dependencies are learned via convolution in multi-head, but does not state the H/2 split."
+  },
+  "2003.04974v1-c0004-af10af54": {
+   "grade": 3,
+   "rationale": "States H/2 heads use self-attention for global dependencies and H/2 convolution-based heads for context dependencies."
+  },
+  "2003.04974v1-c0002-fe6423e5": {
+   "grade": 1,
+   "rationale": "Motivates word-context dependencies with convolution and the fire-mountain example; no head split."
+  }
+ },
+ "q069": {
+  "2103.00112v3-c0005-66e5fe77": {
+   "grade": 0,
+   "rationale": "Describes visual words and sentences in TNT for images; unrelated to word-context attention example."
+  },
+  "2309.12862v4-c0000-d5f0a275": {
+   "grade": 0,
+   "rationale": "Associative Transformer abstract on sparse attention; no fire/mountain example."
+  },
+  "2003.04974v1-c0002-fe6423e5": {
+   "grade": 2,
+   "rationale": "Gives the 'fire in the mountain' example and says fire and mountain are closer with the proposed attention, but no cosine values."
+  },
+  "2003.04974v1-c0000-38531e49": {
+   "grade": 1,
+   "rationale": "Transformer++ abstract describing context-based multi-head attention; no worked example."
+  },
+  "2103.00112v3-c0000-7d5c48c5": {
+   "grade": 0,
+   "rationale": "TNT vision transformer abstract; unrelated."
+  },
+  "2501.17486v1-c0001-c42a8400": {
+   "grade": 0,
+   "rationale": "DINT Transformer attention noise discussion; not about word-context attention example."
+  },
+  "2003.04974v1-c0001-b7395f09": {
+   "grade": 1,
+   "rationale": "Transformer++ introduction on NMT and multi-head attention background; no example."
+  },
+  "1908.04211v4-c0001-f0da3448": {
+   "grade": 0,
+   "rationale": "Attention identifiability introduction in a different paper."
+  },
+  "2003.04974v1-c0004-af10af54": {
+   "grade": 1,
+   "rationale": "Describes the Transformer++ model architecture with convolution attention for word-context dependencies; no example."
+  },
+  "1908.04211v4-c0012-1282efec": {
+   "grade": 0,
+   "rationale": "Effective attention analysis of BERT in another paper; unrelated."
+  },
+  "1908.04211v4-c0002-29bf2297": {
+   "grade": 0,
+   "rationale": "Contributions on attention and token identifiability; unrelated."
+  },
+  "1908.04211v4-c0022-99710ce7": {
+   "grade": 0,
+   "rationale": "Hidden token attribution and related work of another paper; unrelated."
+  },
+  "2103.00112v3-c0022-8807c08a": {
+   "grade": 0,
+   "rationale": "TNT conclusion and attention map visualisations for images; unrelated."
+  }
+ },
+ "q070": {
+  "2107.02192v3-c0003-9e8bf8dc": {
+   "grade": 1,
+   "rationale": "Claims Transformer-LS outperforms state of the art on enwik8 but gives no BPC value."
+  },
+  "2501.09223v4-c0129-a925f591": {
+   "grade": 0,
+   "rationale": "Hardware optimizations for long sequences; unrelated to enwik8 BPC."
+  },
+  "2107.02192v3-c0021-e133f2e2": {
+   "grade": 3,
+   "rationale": "Table 4 shows Transformer-LS test BPC 0.99 (44M) and 0.97 (110M) on enwik8, with Compressive 0.97 at 227M and Longformer."
+  },
+  "2107.02192v3-c0000-44990442": {
+   "grade": 2,
+   "rationale": "Abstract states 0.97 test BPC on enwik8 with half the parameters; no smaller model result."
+  },
+  "2107.02192v3-c0022-42022e32": {
+   "grade": 2,
+   "rationale": "States smaller model reaches 0.99 test BPC on enwik8 and describes setup; larger model value absent."
+  },
+  "2501.17486v1-c0007-3cb2d1b5": {
+   "grade": 0,
+   "rationale": "DINT Transformer language modeling setup; unrelated to Long-Short Transformer."
+  }
+ },
+ "q071": {
+  "2309.12862v4-c0000-d5f0a275": {
+   "grade": 1,
+   "rationale": "AiT abstract and intro; no ablation list or findings."
+  },
+  "2309.12862v4-c0002-2fe013da": {
+   "grade": 1,
+   "rationale": "Contributions mention an ablation study generally; no specific ablations or results."
+  },
+  "2309.12862v4-c0003-2ba078b0": {
+   "grade": 1,
+   "rationale": "Related work on Coordination method and memory mechanisms; no ablations."
+  },
+  "2610.29722v1-c0050-8914c04e": {
+   "grade": 0,
+   "rationale": "RAG pipeline interaction hypothesis from another paper; unrelated."
+  },
+  "2501.17486v1-c0014-7ec4c3e8": {
+   "grade": 0,
+   "rationale": "Ablations of DINT Transformer, a different model."
+  },
+  "2309.12862v4-c0013-95eac88f": {
+   "grade": 1,
+   "rationale": "Says ablations show effectiveness of bottleneck attention and associative memory, but lists none and gives no ranking."
+  },
+  "2309.12862v4-c0024-f0914b56": {
+   "grade": 1,
+   "rationale": "AiT conclusion and limitations; no ablation details."
+  },
+  "2309.12862v4-c0017-f8ae5f78": {
+   "grade": 1,
+   "rationale": "Performance tables and start of the ablation section; the list of ablations is cut off."
+  }
+ },
+ "q072": {
+  "2501.17486v1-c0014-7ec4c3e8": {
+   "grade": 1,
+   "rationale": "Ablation studies and conclusions for DINT; no parameter or training-token efficiency figures."
+  },
+  "2501.17486v1-c0009-a2d6b835": {
+   "grade": 1,
+   "rationale": "Needle retrieval and in-context learning results for DINT; not parameter or token efficiency."
+  },
+  "2501.17486v1-c0007-3cb2d1b5": {
+   "grade": 1,
+   "rationale": "Introduces scalability evaluation over model size and tokens versus Transformer and DIFF but gives no percentages."
+  },
+  "2501.17486v1-c0013-5708e602": {
+   "grade": 0,
+   "rationale": "Attention-score and ablation tables; no parameter or training-token efficiency numbers."
+  },
+  "2501.17486v1-c0006-7b2f8015": {
+   "grade": 2,
+   "rationale": "Figure 3 caption says DINT needs fewer parameters or tokens for comparable performance, but gives no specific percentages."
+  }
+ },
+ "q073": {
+  "2501.17486v1-c0009-a2d6b835": {
+   "grade": 1,
+   "rationale": "Needle retrieval results; only introduces in-context learning evaluation without protocol details."
+  },
+  "2501.17486v1-c0015-6a3c0aba": {
+   "grade": 0,
+   "rationale": "Conclusion and start of references listing Bertsch; no evaluation description."
+  },
+  "2501.17486v1-c0013-5708e602": {
+   "grade": 1,
+   "rationale": "Robustness claim in in-context learning and attention table; no many-shot setup."
+  },
+  "2501.17486v1-c0011-264f5135": {
+   "grade": 1,
+   "rationale": "Figure 6 caption on many-shot ICL accuracy over demonstrations; lacks protocol and datasets."
+  },
+  "2501.17486v1-c0008-c5fac52e": {
+   "grade": 0,
+   "rationale": "Scalability and needle test setup; not many-shot in-context learning."
+  },
+  "2501.17486v1-c0007-3cb2d1b5": {
+   "grade": 1,
+   "rationale": "3B model configuration and language modeling evaluation; no many-shot ICL protocol."
+  }
+ },
+ "q074": {
+  "2506.17671v2-c0008-83b51826": {
+   "grade": 2,
+   "rationale": "Gives the delta rule update and its expanded and chunkwise forms, the base of DeltaProduct, but the DeltaProduct section is only a heading."
+  },
+  "2506.17671v2-c0027-1992dab6": {
+   "grade": 1,
+   "rationale": "Summary findings mentioning DeltaProduct with nh=2 Householder updates; no update formula."
+  },
+  "2506.17671v2-c0026-ced9d6d0": {
+   "grade": 1,
+   "rationale": "Discussion and conclusion noting higher-order DeltaProduct updates help; no mechanism."
+  },
+  "2506.17671v2-c0001-1e9ec26c": {
+   "grade": 1,
+   "rationale": "Abstract end and architecture figure caption mentioning DeltaProduct; no per-token update description."
+  },
+  "2506.17671v2-c0010-5376e03e": {
+   "grade": 2,
+   "rationale": "Says transition is a product of nh transformations with rank-1 updates per token, plus chunkwise form; explicit recurrence is missing."
+  },
+  "2506.17671v2-c0011-4f78eb66": {
+   "grade": 1,
+   "rationale": "Virtual token expansion tail, optional nonlinearity, expressivity of DeltaProduct order n; no per-token update formula."
+  }
+ },
+ "q075": {
+  "2506.17671v2-c0001-1e9ec26c": {
+   "grade": 2,
+   "rationale": "Figure caption shows linear attention injected in parallel with softmax attention, shared Q/K/V/O weights, and a memory cache; no formula."
+  },
+  "2506.17671v2-c0006-a69e3ce0": {
+   "grade": 1,
+   "rationale": "Gives the linear attention formulation and introduces Memory as Gate to combine linear and softmax outputs, before giving the mixing formula."
+  },
+  "2506.17671v2-c0014-72143d41": {
+   "grade": 2,
+   "rationale": "Explains caching of a fixed-size window of past states giving linear scaling and tractable memory; does not cover the alpha mixing."
+  },
+  "2506.17671v2-c0003-c8d08261": {
+   "grade": 1,
+   "rationale": "States MaG adaptively combines linear and softmax attention and reviews related work; no mechanism details."
+  },
+  "2506.17671v2-c0007-34480819": {
+   "grade": 2,
+   "rationale": "Gives the alpha-weighted mix of softmax and linear outputs with alpha in [0,1]; says nothing on shared projections or cache."
+  },
+  "2506.17671v2-c0016-793498dd": {
+   "grade": 1,
+   "rationale": "Lists experimental variants including MaG combination and alpha scheduling; no explanation of the combination or memory limit."
+  },
+  "2506.17671v2-c0012-6efaf7fb": {
+   "grade": 3,
+   "rationale": "Describes LiZAttention as dual-path softmax plus linear with gating alpha and optional shared Q, K, V, O projections reducing memory; lacks cache detail."
+  },
+  "2506.17671v2-c0005-cb1004b5": {
+   "grade": 1,
+   "rationale": "Background on standard versus linearized attention and its cost; does not describe LiZAttention's combination or cache."
+  },
+  "2506.17671v2-c0015-65bfdae6": {
+   "grade": 1,
+   "rationale": "Describes scheduling strategies for the alpha weight between softmax and linear attention, not the combination formula or memory limit."
+  }
+ },
+ "q076": {
+  "2107.02192v3-c0000-44990442": {
+   "grade": 0,
+   "rationale": "Reports ImageNet top-1 for Long-Short Transformer, a different model; DINT is not mentioned."
+  },
+  "2107.02192v3-c0052-7bf7f1cb": {
+   "grade": 0,
+   "rationale": "ImageNet robustness table for Long-Short Transformer and baselines; not DINT."
+  },
+  "2501.17486v1-c0013-5708e602": {
+   "grade": 0,
+   "rationale": "DINT attention score and ablation tables on language tasks; no ImageNet result."
+  },
+  "2107.02192v3-c0029-0401194c": {
+   "grade": 0,
+   "rationale": "Robustness and conclusion of Long-Short Transformer; not DINT."
+  },
+  "2501.17486v1-c0006-7b2f8015": {
+   "grade": 1,
+   "rationale": "DINT architecture and experiments intro focused on language modeling; no ImageNet accuracy."
+  },
+  "2107.02192v3-c0027-3eb97afe": {
+   "grade": 0,
+   "rationale": "ImageNet robustness table for CvT-LS models; not DINT."
+  },
+  "2501.17486v1-c0009-a2d6b835": {
+   "grade": 0,
+   "rationale": "DINT needle retrieval and in-context learning results; no ImageNet."
+  },
+  "2501.17486v1-c0000-09bcbc18": {
+   "grade": 1,
+   "rationale": "DINT abstract and introduction; mentions language modeling and retrieval, no ImageNet accuracy."
+  },
+  "2107.02192v3-c0053-997a9bb8": {
+   "grade": 0,
+   "rationale": "ImageNet-9 robustness discussion for Long-Short Transformer; not DINT."
+  },
+  "2501.17486v1-c0012-2ae383b8": {
+   "grade": 0,
+   "rationale": "DINT model configurations and in-context learning results; no ImageNet."
+  }
+ },
+ "q077": {
+  "2107.02192v3-c0003-9e8bf8dc": {
+   "grade": 0,
+   "rationale": "Contributions of Long-Short Transformer; no energy figures."
+  },
+  "2501.09223v4-c0408-20a0a97d": {
+   "grade": 0,
+   "rationale": "General inference tradeoffs including energy efficiency; nothing on Long-Short Transformer."
+  },
+  "2103.00112v3-c0011-13073b4f": {
+   "grade": 0,
+   "rationale": "TNT training details; only generic note on energy impact."
+  },
+  "2107.02192v3-c0023-9e1a4b81": {
+   "grade": 0,
+   "rationale": "enwik8 results and efficiency; no energy."
+  },
+  "2107.02192v3-c0000-44990442": {
+   "grade": 0,
+   "rationale": "Abstract of Long-Short Transformer; no energy."
+  },
+  "2107.02192v3-c0020-c6a5efaf": {
+   "grade": 1,
+   "rationale": "Running time and GPU memory of Transformer-LS; related to compute cost but no kWh."
+  },
+  "2107.02192v3-c0004-a599b339": {
+   "grade": 0,
+   "rationale": "Related work on efficient transformers; no energy."
+  },
+  "2501.09223v4-c0312-ab82fdd4": {
+   "grade": 0,
+   "rationale": "Reward model architecture; unrelated."
+  },
+  "2312.04556v2-c0015-05ed411c": {
+   "grade": 1,
+   "rationale": "Discusses training energy of other LLMs (LaMDA, GLaM); nothing on Long-Short Transformer."
+  },
+  "2107.02192v3-c0051-b2fbc17a": {
+   "grade": 0,
+   "rationale": "Memory figure and ImageNet-C error table; no energy."
+  },
+  "2107.02192v3-c0040-ec30b362": {
+   "grade": 0,
+   "rationale": "Appendix on norms and LRA tasks; no energy."
+  },
+  "2501.09223v4-c0388-1a395af3": {
+   "grade": 0,
+   "rationale": "Inference metrics in general; no energy numbers."
+  },
+  "2103.00112v3-c0004-d28c9c86": {
+   "grade": 0,
+   "rationale": "Transformer preliminaries; unrelated."
+  },
+  "2501.17486v1-c0008-c5fac52e": {
+   "grade": 0,
+   "rationale": "DINT scalability experiments; no energy."
+  }
+ },
+ "q078": {
+  "2006.00123v1-c0002-02852e4f": {
+   "grade": 1,
+   "rationale": "Reviews prior clustering studies comparing with Morningstar; not this study's view or approach."
+  },
+  "2006.00123v1-c0005-c1467521": {
+   "grade": 1,
+   "rationale": "Prior clustering studies of funds compared with Morningstar categories; background only."
+  },
+  "2006.00123v1-c0018-43e91e8d": {
+   "grade": 3,
+   "rationale": "Describes Morningstar as expert committee categorization and the bottom-up supervised multi-class approach showing it is learnable."
+  },
+  "2006.00123v1-c0023-42db282f": {
+   "grade": 0,
+   "rationale": "Bibliography entries only."
+  },
+  "2006.00123v1-c0003-701ece0e": {
+   "grade": 1,
+   "rationale": "Prior clustering studies reporting Morningstar misclassifications; no view or approach of this study."
+  },
+  "2006.00123v1-c0000-bddbade6": {
+   "grade": 2,
+   "rationale": "Abstract: vendor categories rely on human experts and the study shows the system is learnable with ML; lacks the supervised framing detail."
+  },
+  "2006.00123v1-c0007-015c812d": {
+   "grade": 1,
+   "rationale": "Data description of Morningstar categories and features; no stated view or learning approach."
+  }
+ },
+ "q079": {
+  "2309.12862v4-c0013-95eac88f": {
+   "grade": 0,
+   "rationale": "Datasets for an image-classification Transformer; unrelated to mutual funds."
+  },
+  "2006.00123v1-c0013-f80ff6b1": {
+   "grade": 1,
+   "rationale": "Describes stratified 5-fold cross validation and holdout validation; no 75/25 split or encoding."
+  },
+  "2006.00123v1-c0007-015c812d": {
+   "grade": 1,
+   "rationale": "Describes the Morningstar fund dataset, 10,300 funds and percentage features; no encoding or split."
+  },
+  "2006.00123v1-c0000-bddbade6": {
+   "grade": 0,
+   "rationale": "Abstract and introduction; no preparation details."
+  },
+  "2006.00123v1-c0008-a659507c": {
+   "grade": 1,
+   "rationale": "Lists features and notes benchmark features are categorical; no encoding procedure or split."
+  },
+  "2107.02192v3-c0022-42022e32": {
+   "grade": 0,
+   "rationale": "Language modeling data split for another paper; unrelated."
+  },
+  "2006.00123v1-c0017-28d42a8e": {
+   "grade": 0,
+   "rationale": "Results and misclassification analysis; no dataset preparation."
+  },
+  "2006.00123v1-c0011-d1d4043a": {
+   "grade": 2,
+   "rationale": "Preprocessing: rounding, zero imputation, MinMax scaling; feature engineering on benchmark features cuts off before one-hot encoding and split."
+  },
+  "2006.00123v1-c0009-22ac7e92": {
+   "grade": 1,
+   "rationale": "Problem formulation as 51-class classification and model descriptions; no encoding or split."
+  },
+  "2006.00123v1-c0005-c1467521": {
+   "grade": 0,
+   "rationale": "Related work on fund clustering; not preparation."
+  }
+ },
+ "q080": {
+  "2109.10452v1-c0005-80eb07d3": {
+   "grade": 1,
+   "rationale": "Introduces POSL using pooled and individualized learners but never defines Historical learners."
+  },
+  "2109.10452v1-c0029-5ea10175": {
+   "grade": 2,
+   "rationale": "Algorithm 1: Historical learner trained on all available units, refit at chosen time steps; no statement of why they are useful."
+  },
+  "2109.10452v1-c0052-8a1a68db": {
+   "grade": 1,
+   "rationale": "Figure caption and discussion call Historical learners pooled across individuals; gives no definition or usefulness."
+  },
+  "2109.10452v1-c0043-0b0928f7": {
+   "grade": 1,
+   "rationale": "Shows POSL weights Historical learners early when there is little individual data; empirical hint only, no definition."
+  },
+  "2109.10452v1-c0047-9406c5eb": {
+   "grade": 1,
+   "rationale": "Simulation result that POSL starts by weighting the Historical fit before switching to Individual learners; no definition."
+  },
+  "2109.10452v1-c0042-a45cbfa3": {
+   "grade": 1,
+   "rationale": "Simulation setup mentioning a Historical Super Learner fit once on pooled data; does not define Historical learners or their use."
+  },
+  "2109.10452v1-c0027-ef98c01c": {
+   "grade": 0,
+   "rationale": "Online ensemble theory and weight classes; does not mention Historical learners."
+  }
+ },
+ "q081": {
+  "2109.10452v1-c0043-0b0928f7": {
+   "grade": 1,
+   "rationale": "Describes simulation 1 (V-fold close second) and start of simulation 2; nothing on simulation 3."
+  },
+  "2109.10452v1-c0029-5ea10175": {
+   "grade": 0,
+   "rationale": "Describes individual learners and start of Algorithm 1; no simulation comparison."
+  },
+  "2109.10452v1-c0005-80eb07d3": {
+   "grade": 0,
+   "rationale": "Introduces POSL conceptually; no simulation results."
+  },
+  "2109.10452v1-c0042-a45cbfa3": {
+   "grade": 1,
+   "rationale": "Simulation setup comparing POSL to online and V-fold Super Learners, and simulation 1; no simulation 3 outcome."
+  },
+  "2109.10452v1-c0028-fbbf9522": {
+   "grade": 0,
+   "rationale": "Practical considerations of Historical and Individual learners; no comparison."
+  },
+  "2109.10452v1-c0047-9406c5eb": {
+   "grade": 1,
+   "rationale": "Figure 5 caption notes V-fold trained once while POSL is online and lists simulation 3, but gives no simulation 3 comparison."
+  },
+  "2109.10452v1-c0027-ef98c01c": {
+   "grade": 0,
+   "rationale": "Theory about online ensembles; no simulation results."
+  }
+ },
+ "q082": {
+  "2310.11340v1-c0000-7eaa72a7": {
+   "grade": 0,
+   "rationale": "Contextualized ML paper abstract; a different framework, no context-free/sensitive decomposition."
+  },
+  "1901.03415v2-c0001-f3d690c9": {
+   "grade": 1,
+   "rationale": "Intro motivating context relevance in ML; no decomposition described."
+  },
+  "1901.03415v2-c0009-be2cb65a": {
+   "grade": 1,
+   "rationale": "Log-linear model and start of context-free concept; does not give the decomposition of distribution or embedding."
+  },
+  "1901.03415v2-c0014-675d7476": {
+   "grade": 1,
+   "rationale": "Assumptions on the chi function and bag-of-words embedding setup; supporting but no decomposition itself."
+  },
+  "1901.03415v2-c0015-b0855ce5": {
+   "grade": 1,
+   "rationale": "Derives bag-of-features embedding from the chi-weighted single-variable embedding; follow-on detail rather than the main decomposition."
+  },
+  "1901.03415v2-c0004-30510e3c": {
+   "grade": 2,
+   "rationale": "Says EDF decomposes embeddings into context-free and context-sensitive parts linked by chi and improves sentence embedding; lacks the conditional distribution split."
+  },
+  "1901.03415v2-c0029-26a8c10b": {
+   "grade": 1,
+   "rationale": "Attention model replaces softmax weight with 1-chi and uses context-free vector; application of the framework, not the decomposition."
+  },
+  "1901.03415v2-c0033-0bb4f6a8": {
+   "grade": 2,
+   "rationale": "Gives EDF form splitting an embedding into chi-weighted context-dependent and independent parts, and links to LSTM/GRU gates."
+  },
+  "1901.03415v2-c0003-3801e128": {
+   "grade": 3,
+   "rationale": "Explains splitting conditional probability into context-free and context-sensitive parts and EDF embedding decomposition via chi, using exponential family convexity."
+  }
+ },
+ "q083": {
+  "1901.03415v2-c0006-f0738380": {
+   "grade": 1,
+   "rationale": "Contributions summary of CA-NN and CA-CNN; no prediction errors or training settings."
+  },
+  "1901.03415v2-c0073-6ce43753": {
+   "grade": 1,
+   "rationale": "CA-CNN configuration results in figures; no MNIST training hyperparameters or approximation errors."
+  },
+  "1901.03415v2-c0068-60208c1d": {
+   "grade": 1,
+   "rationale": "Smooth surface fitting with single versus two-layer CA-NN, qualitatively; no error values."
+  },
+  "1901.03415v2-c0067-def88380": {
+   "grade": 1,
+   "rationale": "Surface fitting setup for CA-NN with synthetic data; no prediction error numbers."
+  },
+  "1901.03415v2-c0070-66b3d625": {
+   "grade": 2,
+   "rationale": "Gives CA-CNN training settings (batch 100, stride 1, lr 0.01, Adagrad) but not the CA-NN prediction errors."
+  },
+  "1901.03415v2-c0048-e1c5936b": {
+   "grade": 0,
+   "rationale": "General remarks on CA-RES and dictionary-free embedding; no errors or training settings."
+  },
+  "1901.03415v2-c0043-41f9885f": {
+   "grade": 1,
+   "rationale": "Defines CA-CNN and CA-RES architecture; no training details or errors."
+  }
+ },
+ "q084": {
+  "2409.02668v2-c0429-5d034007": {
+   "grade": 2,
+   "rationale": "Defines transition probability and writes p(x,y)=P(X_{n+1}=y|X_n=x); does not itself define a Markov chain."
+  },
+  "2409.02668v2-c0439-32114c85": {
+   "grade": 1,
+   "rationale": "Reversibility and irreducibility for Markov chains; not the definition."
+  },
+  "2409.02668v2-c0752-04d86b89": {
+   "grade": 1,
+   "rationale": "Reversed Markov chain transition probabilities; not the basic definition."
+  },
+  "2409.02668v2-c0438-694f7a9c": {
+   "grade": 1,
+   "rationale": "Reversed chain and reversible chain definitions; a neighbouring detail."
+  },
+  "2409.02668v2-c0462-044a978d": {
+   "grade": 1,
+   "rationale": "Metropolis-Hastings chain reversibility proof; peripheral."
+  },
+  "2307.05782v2-c0013-72ec14ea": {
+   "grade": 1,
+   "rationale": "Brief mention of Markov model on k most recent words in language modeling; not a definition."
+  },
+  "2409.02668v2-c0532-d6800883": {
+   "grade": 2,
+   "rationale": "Defines finite Markov chains and says the distribution is set by the initial distribution and conditional transition probabilities."
+  },
+  "2409.02668v2-c0430-13cc29ca": {
+   "grade": 2,
+   "rationale": "Joint density from initial law and transition probabilities p(x_{k-1},x_k); implies the definition but no explicit statement."
+  },
+  "2409.02668v2-c0732-9f386931": {
+   "grade": 1,
+   "rationale": "Describes hidden Markov models; not the Markov chain definition."
+  },
+  "2409.02668v2-c0432-f51a5b4d": {
+   "grade": 1,
+   "rationale": "Convergence notation for MCMC chains; no definition of the chain."
+  }
+ },
+ "q085": {
+  "2409.02668v2-c0860-5d13ea82": {
+   "grade": 1,
+   "rationale": "ICA identifiability theorem about permutation and diagonal ambiguity; not the orthogonal optimization."
+  },
+  "2409.02668v2-c0861-f7d879f1": {
+   "grade": 1,
+   "rationale": "Shows ICA reduces to orthogonal A after whitening; does not discuss the det=1 sign argument or constrained gradient descent."
+  },
+  "2309.03409v3-c0016-e70f2643": {
+   "grade": 0,
+   "rationale": "LLM prompt optimization; unrelated to ICA."
+  },
+  "2409.02668v2-c0830-f4ded11e": {
+   "grade": 0,
+   "rationale": "Start of PCA chapter; not about ICA orthogonality."
+  },
+  "2409.02668v2-c0858-2a3e6220": {
+   "grade": 1,
+   "rationale": "Introduces ICA and the W=A^-1 optimization; no orthogonality handling."
+  },
+  "2409.02668v2-c0873-541801ef": {
+   "grade": 1,
+   "rationale": "ICA maximum likelihood gradient ascent on invertible matrices; not the orthogonal constraint."
+  },
+  "2409.02668v2-c0027-982506b3": {
+   "grade": 1,
+   "rationale": "Table of contents listing a section titled maximization over orthogonal matrices; no content."
+  },
+  "2409.02668v2-c0872-4087e35c": {
+   "grade": 2,
+   "rationale": "Says linearized gradient descent cannot be used on the orthogonal group and gives a polar-decomposition-based valid update; lacks det=1 remark."
+  },
+  "2610.40122v1-c0050-d7ce97c0": {
+   "grade": 0,
+   "rationale": "Theory on cross-passage retrieval pretraining; unrelated."
+  },
+  "2610.29722v1-c0157-e1cff0f7": {
+   "grade": 0,
+   "rationale": "RAG component composition penalty; unrelated."
+  }
+ },
+ "q086": {
+  "2409.02668v2-c0618-d3a03df9": {
+   "grade": 1,
+   "rationale": "Maximum cardinality search and ordering definitions; not the triangulation procedure or why order matters."
+  },
+  "2409.02668v2-c0617-b1207abf": {
+   "grade": 1,
+   "rationale": "Proof that perfect orderings exist for triangulated graphs; neighbouring detail only."
+  },
+  "2409.02668v2-c0616-23490f98": {
+   "grade": 2,
+   "rationale": "Defines triangulation as successive node eliminations from s_n down adding deficiency edges, and perfect ordering; no ordering-sensitivity example."
+  },
+  "2307.05782v2-c0032-81d84a51": {
+   "grade": 0,
+   "rationale": "Transformer positional embeddings; unrelated."
+  },
+  "2409.02668v2-c0615-a415aa68": {
+   "grade": 3,
+   "rationale": "Gives the A-B-C example where highest-index B adds an edge, says ordering matters, and defines node elimination and min-neighbour heuristic."
+  }
+ },
+ "q087": {
+  "2409.02668v2-c0034-eebf6ebb": {
+   "grade": 1,
+   "rationale": "Outlines the book's chapters and required math background; does not describe machine learning's relation to other disciplines."
+  },
+  "1811.03392v1-c0014-f632838c": {
+   "grade": 0,
+   "rationale": "Meta-learning case study in a transformative learning paper; unrelated."
+  },
+  "2310.11340v1-c0000-7eaa72a7": {
+   "grade": 0,
+   "rationale": "Contextualized ML abstract; a different text."
+  },
+  "1811.03392v1-c0001-ddc24571": {
+   "grade": 0,
+   "rationale": "Intro to transformative ML in another paper; no statement on ML's interdisciplinary relationships."
+  },
+  "1908.00868v2-c0000-e5911a5f": {
+   "grade": 0,
+   "rationale": "Machine learning as ecology abstract; unrelated paper."
+  },
+  "2307.05782v2-c0061-3535eef7": {
+   "grade": 0,
+   "rationale": "Bibliography entries only."
+  },
+  "2409.02668v2-c0000-d37bd5f5": {
+   "grade": 0,
+   "rationale": "Title page and table of contents entries; no description of relation to other disciplines."
+  },
+  "1811.03392v1-c0002-fa5ef838": {
+   "grade": 0,
+   "rationale": "Representation learning discussion in another paper; unrelated."
+  },
+  "2307.05782v2-c0036-70390ee9": {
+   "grade": 0,
+   "rationale": "LLM interpretability discussion in a different paper; unrelated."
+  },
+  "1811.03392v1-c0006-f286edc1": {
+   "grade": 0,
+   "rationale": "Transformative learning example and QSAR; unrelated."
+  }
+ },
+ "q088": {
+  "2409.02668v2-c0245-ab677c1d": {
+   "grade": 1,
+   "rationale": "kernel ridge regression with a classical kernel; no quantum computing"
+  },
+  "2409.02668v2-c0033-cab938c6": {
+   "grade": 0,
+   "rationale": "describes machine learning as interdisciplinary; no kernel or quantum content"
+  },
+  "1908.00868v2-c0000-e5911a5f": {
+   "grade": 0,
+   "rationale": "SVMs as ecological dynamics; no quantum computing"
+  },
+  "2409.02668v2-c1052-060035f5": {
+   "grade": 0,
+   "rationale": "bibliography entries"
+  },
+  "2409.02668v2-c0213-b99a5208": {
+   "grade": 0,
+   "rationale": "double-loop cross-validation; unrelated to kernels or quantum"
+  },
+  "2406.00030v1-c0018-a2ac3ab6": {
+   "grade": 0,
+   "rationale": "kernel width estimate for model pruning; not quantum algorithms"
+  },
+  "2409.02668v2-c0783-2aa1c3d6": {
+   "grade": 1,
+   "rationale": "classical kernel soft K-means algorithm; kernel method but not quantum"
+  },
+  "2409.02668v2-c0000-d37bd5f5": {
+   "grade": 0,
+   "rationale": "table of contents; no mention of quantum computing"
+  },
+  "2409.02668v2-c0403-d6fdd9ce": {
+   "grade": 1,
+   "rationale": "vector-valued RKHS; classical kernel theory, no quantum"
+  },
+  "2501.09223v4-c0241-81e72838": {
+   "grade": 0,
+   "rationale": "prompt optimization in LLMs; unrelated"
+  },
+  "2409.02668v2-c1043-d6d0c5db": {
+   "grade": 0,
+   "rationale": "bibliography entries"
+  },
+  "2409.02668v2-c0034-eebf6ebb": {
+   "grade": 0,
+   "rationale": "book preface about prerequisites; no quantum or kernel algorithms"
+  }
+ },
+ "q089": {
+  "2109.10452v1-c0022-c1268180": {
+   "grade": 0,
+   "rationale": "Defines online cross-validated risk for POSL; no timing or hardware information."
+  },
+  "2109.10452v1-c0042-a45cbfa3": {
+   "grade": 1,
+   "rationale": "Describes POSL training schedule in simulations (updates every 20 time points) but gives no wall-clock time or GPU."
+  },
+  "2310.10683v2-c0033-b4ae9e14": {
+   "grade": 0,
+   "rationale": "Reports GPU run time for LLM unlearning versus RLHF, not for POSL."
+  },
+  "2109.10452v1-c0027-ef98c01c": {
+   "grade": 0,
+   "rationale": "Theory on online ensembles; no timing."
+  },
+  "2109.10452v1-c0029-5ea10175": {
+   "grade": 0,
+   "rationale": "Algorithm description of POSL; no run time or GPU mention."
+  },
+  "2109.10452v1-c0043-0b0928f7": {
+   "grade": 0,
+   "rationale": "Simulation 1 results on learner weights and MSE; no timing."
+  },
+  "2109.10452v1-c0005-80eb07d3": {
+   "grade": 0,
+   "rationale": "Introduction of POSL; no compute or timing information."
+  },
+  "2610.29722v1-c0073-f4303c92": {
+   "grade": 0,
+   "rationale": "Wall-clock and GPU hours for a different system (LASAGNA), not POSL."
+  },
+  "2109.10452v1-c0047-9406c5eb": {
+   "grade": 0,
+   "rationale": "Simulation 4 weights and MSE figure captions; no timing."
+  },
+  "2109.10452v1-c0028-fbbf9522": {
+   "grade": 1,
+   "rationale": "Practical considerations for POSL including updating Historical learners by computational efficiency; no wall-clock time or GPU figure."
+  },
+  "2109.10452v1-c0030-e53921de": {
+   "grade": 0,
+   "rationale": "End of Algorithm 1 and introduction of dynamic streams; no timing."
+  }
+ },
+ "q090": {
+  "1407.5416v1-c0010-b08177b5": {
+   "grade": 3,
+   "rationale": "Gives the bound relating normalised Hamming distance to Euclidean distance with control factor t and the delta threshold."
+  },
+  "1407.5416v1-c0002-24938f37": {
+   "grade": 1,
+   "rationale": "Overview of secure binary embeddings as banded-quantized hashing; no Hamming-Euclidean relation."
+  },
+  "1407.5416v1-c0008-deff666f": {
+   "grade": 2,
+   "rationale": "Defines the universal quantization hash and says Hamming distance is proportional to Euclidean distance below a threshold; no formal bound."
+  },
+  "1407.5416v1-c0012-74c59d0e": {
+   "grade": 1,
+   "rationale": "Outsourced retrieval scenario using hashes and normalised Hamming distance; no relation derived."
+  },
+  "1407.5416v1-c0011-e0a17b2c": {
+   "grade": 1,
+   "rationale": "Discusses the precision parameter, bits M and security beyond a radius; no explicit bound."
+  }
+ },
+ "q091": {
+  "1407.5416v1-c0012-74c59d0e": {
+   "grade": 1,
+   "rationale": "Privacy-preserving use of support sets and cosine distance in outsourced retrieval; does not define KP-Centrality."
+  },
+  "2504.01883v1-c0018-7be8bac9": {
+   "grade": 0,
+   "rationale": "Collaborative RAG related work; unrelated to KP-Centrality."
+  },
+  "1407.5416v1-c0016-969b13c9": {
+   "grade": 0,
+   "rationale": "Conclusion and acknowledgments of the privacy paper; does not explain KP-Centrality or support sets."
+  },
+  "2109.08133v1-c0003-5a1c0bc3": {
+   "grade": 0,
+   "rationale": "Phrase-based dense passage retrieval with DensePhrases; unrelated to KP-Centrality."
+  },
+  "1407.5416v1-c0007-e1778850": {
+   "grade": 3,
+   "rationale": "Describes KP-Centrality: key phrases combined with bag-of-words, support sets per passage by similarity, and ranking; omits passage-order heuristics."
+  },
+  "1407.5416v1-c0014-9a88980f": {
+   "grade": 1,
+   "rationale": "Experimental results for KP-Centrality with 40 key phrases; no definition or role of support sets."
+  },
+  "1407.5416v1-c0001-8e291a5f": {
+   "grade": 1,
+   "rationale": "Introduces Important Passage Retrieval and privacy motivation; does not describe KP-Centrality."
+  },
+  "2402.11035v3-c0000-e0a931f2": {
+   "grade": 0,
+   "rationale": "Dense passage retrieval analysis abstract; unrelated."
+  },
+  "1407.5416v1-c0004-3722a117": {
+   "grade": 1,
+   "rationale": "Related work noting key phrases reinforce passage retrieval and KP-Centrality adapts centrality; no support set explanation."
+  },
+  "1407.5416v1-c0015-e1e7a112": {
+   "grade": 1,
+   "rationale": "Results discussion that briefly notes KP-Centrality uses support sets with partial document representations; not a definition."
+  }
+ },
+ "q092": {
+  "2610.40122v1-c0011-268e62ac": {
+   "grade": 2,
+   "rationale": "Defines Lcross: one-layer decoder predicts masked tokens of siblings from anchor embedding; lacks anchor/sibling selection and Lxp."
+  },
+  "2610.40122v1-c0017-b05af8f4": {
+   "grade": 1,
+   "rationale": "Brief summary that anchor must single out related passage; mostly a results table caption."
+  },
+  "2610.40122v1-c0072-75bcf53f": {
+   "grade": 1,
+   "rationale": "Baseline configurations noting xPRT group is anchor plus 4 siblings; no construction or loss details."
+  },
+  "2610.40122v1-c0074-06a8fc24": {
+   "grade": 1,
+   "rationale": "Related work comparing xPRT's cross-passage prediction to other methods; limited detail on construction."
+  },
+  "2610.40122v1-c0010-99bbe8c8": {
+   "grade": 2,
+   "rationale": "Says anchor is paired with most related sibling in Lxp and a one-layer decoder predicts content; no temperature or selection method."
+  },
+  "2610.40122v1-c0006-0574703d": {
+   "grade": 2,
+   "rationale": "Gives group of anchor plus 4 siblings, masking rates, one-layer discarded decoder and loss terms; omits selection method and InfoNCE detail."
+  },
+  "2610.40122v1-c0014-fb98238b": {
+   "grade": 1,
+   "rationale": "Baseline comparison setup mentioning anchors and siblings in groups; no construction method or loss detail."
+  },
+  "2610.40122v1-c0023-8cb1b4b9": {
+   "grade": 1,
+   "rationale": "Ablation results on sibling selection and loss terms; does not describe how they are built."
+  },
+  "2610.40122v1-c0019-e283b6ac": {
+   "grade": 1,
+   "rationale": "Results table and discussion of Revela groups versus xPRT; no description of construction or losses."
+  }
+ },
+ "q093": {
+  "2610.40122v1-c0074-06a8fc24": {
+   "grade": 1,
+   "rationale": "Related work contrasting xPRT with other methods and noting L_self use; no analysis of within-passage usefulness or caveats."
+  },
+  "2610.40122v1-c0014-fb98238b": {
+   "grade": 0,
+   "rationale": "Baseline descriptions only."
+  },
+  "2610.40122v1-c0046-f1b8428f": {
+   "grade": 2,
+   "rationale": "Theory summary: results assume siblings share only their subject and queries encoded like passages; lacks L_self ablation and training-dynamics caveat."
+  },
+  "2610.40122v1-c0000-52d6ac63": {
+   "grade": 1,
+   "rationale": "Abstract says gains stem from cross-passage signals; does not address L_self or theory caveats."
+  },
+  "2610.40122v1-c0006-0574703d": {
+   "grade": 1,
+   "rationale": "Defines the objective including L_self and L_cross; no ablation result or caveats."
+  },
+  "2610.40122v1-c0005-e72ef87c": {
+   "grade": 1,
+   "rationale": "Says within-passage training stays below the best baseline; does not discuss L_self removal or theory caveats."
+  },
+  "2610.40122v1-c0054-d8ab46ea": {
+   "grade": 2,
+   "rationale": "Caveat that the theory does not model passage-specific content or establish L_self's contribution; no ablation result."
+  }
+ },
+ "q094": {
+  "2402.11035v3-c0000-e0a931f2": {
+   "grade": 0,
+   "rationale": "Dense passage retrieval analysis paper; unrelated to recursive tree construction."
+  },
+  "2610.29722v1-c0247-180ad7bc": {
+   "grade": 0,
+   "rationale": "Taxonomy of enrichment and retrieval modes; not RDR."
+  },
+  "2612.18472v1-c0012-cdba704c": {
+   "grade": 2,
+   "rationale": "Gives the readout formula aggregating state scores over tree levels, with K=200 versus b=3; not the tree expansion or default H, b."
+  },
+  "2612.18472v1-c0004-1fcad927": {
+   "grade": 2,
+   "rationale": "Says repeated encoding and index lookup build a retrieval tree with a level-balanced readout across states; no H, b or default."
+  },
+  "2612.18472v1-c0000-dbd85bde": {
+   "grade": 1,
+   "rationale": "Abstract says repeated encoding and lookups build a tree with node-score readout; no details or defaults."
+  },
+  "2612.18472v1-c0009-76e69af0": {
+   "grade": 2,
+   "rationale": "Defines search state with instruction, query and observations and how retrieved documents become observations for the next step; no H, b or default."
+  },
+  "2612.18472v1-c0029-7d8a8d8e": {
+   "grade": 1,
+   "rationale": "Conclusion summarizing global readout of the tree; no construction details."
+  },
+  "2610.40122v1-c0001-beafdd17": {
+   "grade": 0,
+   "rationale": "xPRT dense retriever introduction; unrelated."
+  },
+  "2612.18472v1-c0005-74df8f1e": {
+   "grade": 1,
+   "rationale": "Mentions depth H and branching b as research variables; no tree construction or default."
+  }
+ },
+ "q095": {
+  "2612.18472v1-c0027-226d2c77": {
+   "grade": 3,
+   "rationale": "Says prior inference forms with RDR encoder fall 19-23 points below root because built to return chains or paper sets; RDR stays above all."
+  },
+  "2612.18472v1-c0004-1fcad927": {
+   "grade": 1,
+   "rationale": "Introduces RDR's global readout and its advantage over path scoring; no comparison with beam or document-expansion configurations."
+  },
+  "2612.18472v1-c0026-6c6327c9": {
+   "grade": 2,
+   "rationale": "Table comparing BeamDR, MDR and COR-style configurations with RDR on multi-hop and single-hop scores; explanation of the gap is minimal."
+  },
+  "2612.18472v1-c0085-b32e6241": {
+   "grade": 2,
+   "rationale": "Shows doc-as-query and beam configurations run with RDR's encoder trail RDR by large margins and explains path-product ordering; lacks the 19-23 summary."
+  },
+  "2612.18472v1-c0076-68e3f82d": {
+   "grade": 1,
+   "rationale": "Single-hop readout results: prior configurations stay below RDR and readout carries the gain; does not explain beam or expansion failures."
+  },
+  "2203.11163v2-c0023-89c84417": {
+   "grade": 0,
+   "rationale": "Math retrieval fusion of Approach0 and ColBERT; unrelated to RDR."
+  }
+ },
+ "q096": {
+  "2109.08133v1-c0016-9bc3e6fd": {
+   "grade": 2,
+   "rationale": "Compares DPR with BM25 hard negatives against DensePhrases with in-passage and in-batch negatives in results; no initialization."
+  },
+  "2109.08133v1-c0014-f0b7dde0": {
+   "grade": 2,
+   "rationale": "Explains DPR BM25 hard negatives versus DensePhrases in-passage negatives; no initialization or loss form."
+  },
+  "2109.08133v1-c0020-2114d8f7": {
+   "grade": 0,
+   "rationale": "KILT entity linking and dialogue results; not about training objective differences."
+  },
+  "2109.08133v1-c0017-960ca177": {
+   "grade": 1,
+   "rationale": "Tests BM25 hard negatives in DensePhrases and says in-passage negatives suffice; partial and no initialization."
+  },
+  "2109.08133v1-c0015-4d735025": {
+   "grade": 1,
+   "rationale": "Defines topic and hard loss metrics for comparing DPR and DensePhrases with negatives; not the objective comparison."
+  },
+  "2109.08133v1-c0011-c3f9924e": {
+   "grade": 1,
+   "rationale": "Introduces comparison of training objectives and f similarity function but text is cut off before details."
+  }
+ },
+ "q097": {
+  "2203.11163v2-c0017-0d21788f": {
+   "grade": 1,
+   "rationale": "Compares model results on NTCIR-12 and ARQMath-2 and mentions index sizes; no dataset size or ratings."
+  },
+  "2203.11163v2-c0013-9d69cb45": {
+   "grade": 1,
+   "rationale": "Lists baseline systems for the two datasets; no sizes or relevance scales."
+  },
+  "2203.11163v2-c0029-44dc701f": {
+   "grade": 0,
+   "rationale": "Bibliography entries only."
+  },
+  "2203.11163v2-c0027-2b7e37df": {
+   "grade": 0,
+   "rationale": "Bibliography entries only."
+  },
+  "2203.11163v2-c0016-1d3313ba": {
+   "grade": 1,
+   "rationale": "Results discussion for NTCIR-12 and ARQMath-2; no sizes or rating scheme."
+  },
+  "2203.11163v2-c0000-b64687d4": {
+   "grade": 1,
+   "rationale": "Abstract and intro about math information retrieval; no dataset details."
+  },
+  "2203.11163v2-c0011-e1ab09d4": {
+   "grade": 1,
+   "rationale": "Fusion and baseline setup on NTCIR-12 and ARQMath-2; no dataset statistics."
+  },
+  "2203.11163v2-c0019-81acb63d": {
+   "grade": 1,
+   "rationale": "Fusion results on NTCIR-12 and ARQMath-2 with BPref; no sizes or rating scheme."
+  },
+  "2203.11163v2-c0018-7eccf719": {
+   "grade": 1,
+   "rationale": "NTCIR-12 results table with BPref scores; no dataset size or relevance scale."
+  }
+ },
+ "q098": {
+  "2503.17507v1-c0005-b5459d27": {
+   "grade": 1,
+   "rationale": "Notes MSMARCO hard negatives limit training to in-batch negatives and cites ANCE as motivation; does not explain avoiding ANCE."
+  },
+  "2203.11163v2-c0018-7eccf719": {
+   "grade": 0,
+   "rationale": "Math retrieval fusion results table; unrelated."
+  },
+  "2503.17507v1-c0003-49881fc2": {
+   "grade": 2,
+   "rationale": "Says only in-batch negatives were used because MSMARCO negatives are unreliable and lists the end-to-end GPT2QR+DPR system; no ANCE cost reason."
+  },
+  "2503.17507v1-c0000-41c82ac1": {
+   "grade": 2,
+   "rationale": "Abstract introduces the end-to-end GPT2QR+DPR system with query reformulation; no ANCE or negatives detail."
+  },
+  "2503.17507v1-c0006-c08de397": {
+   "grade": 1,
+   "rationale": "Describes GPT2QR transformer decoder and mentions DPR versus ANCE comparison; no reason for avoiding ANCE."
+  },
+  "2503.17507v1-c0014-d8d10089": {
+   "grade": 1,
+   "rationale": "Conclusion and future work on query reformulation; does not address ANCE or the model feeding."
+  },
+  "2503.17507v1-c0007-050e3f6f": {
+   "grade": 2,
+   "rationale": "Describes DPR dual encoders and says in-batch negatives were used for fine-tuning; omits ANCE."
+  }
+ },
+ "q099": {
+  "2412.15246v1-c0012-8abcdd25": {
+   "grade": 0,
+   "rationale": "ENNS vs ANNS retrieval timing in RAG systems; no xPRT."
+  },
+  "2503.17507v1-c0000-41c82ac1": {
+   "grade": 0,
+   "rationale": "Dense retrieval in conversational search versus BM25; no xPRT latency."
+  },
+  "2610.29722v1-c0186-d3f21272": {
+   "grade": 0,
+   "rationale": "Evaluation methodology tables and BM25 baseline setup for another study; no xPRT."
+  },
+  "2610.29722v1-c0220-d8876094": {
+   "grade": 0,
+   "rationale": "Pipeline profile latency for a RAG configuration; no xPRT."
+  },
+  "2610.29722v1-c0226-d2f96535": {
+   "grade": 0,
+   "rationale": "Latency of RAG profiles in another study; no xPRT."
+  },
+  "2610.40122v1-c0005-e72ef87c": {
+   "grade": 1,
+   "rationale": "xPRT results and contributions on MTEB; accuracy only, no query latency versus BM25."
+  },
+  "2610.29722v1-c0002-95b77256": {
+   "grade": 0,
+   "rationale": "RAG pipeline configuration study overview; no xPRT."
+  },
+  "2610.29722v1-c0187-290be0d3": {
+   "grade": 0,
+   "rationale": "BM25 latency overhead (+12 ms) in a different study; no xPRT latency."
+  },
+  "2412.15246v1-c0008-d4f4d2a5": {
+   "grade": 0,
+   "rationale": "RAG tuning and batch settings; no xPRT."
+  },
+  "2610.29722v1-c0060-d0b4ef35": {
+   "grade": 0,
+   "rationale": "Design dimensions and GraphRAG ablation of another study; no xPRT."
+  },
+  "2610.40122v1-c0015-7178500f": {
+   "grade": 1,
+   "rationale": "xPRT evaluation protocol on MTEB; no latency measurements."
+  },
+  "2610.40122v1-c0000-52d6ac63": {
+   "grade": 1,
+   "rationale": "xPRT abstract describing accuracy gains; no latency or BM25 comparison."
+  },
+  "2109.08133v1-c0003-5a1c0bc3": {
+   "grade": 0,
+   "rationale": "Phrase-based passage retrieval with DensePhrases; no xPRT."
+  },
+  "2610.29722v1-c0204-518938fe": {
+   "grade": 0,
+   "rationale": "RAG profile configuration and latency guidance; no xPRT."
+  }
+ },
+ "q100": {
+  "2203.11163v2-c0011-e1ab09d4": {
+   "grade": 0,
+   "rationale": "Fine-tuning details and structure search fusion; no languages mentioned."
+  },
+  "2203.11163v2-c0028-f4b14730": {
+   "grade": 0,
+   "rationale": "Reference list only."
+  },
+  "2203.11163v2-c0026-53c7673f": {
+   "grade": 0,
+   "rationale": "Reference list only."
+  },
+  "2203.11163v2-c0004-b43aeb5d": {
+   "grade": 0,
+   "rationale": "Related work on math retrieval methods; no non-English languages."
+  },
+  "2203.11163v2-c0008-ff082746": {
+   "grade": 1,
+   "rationale": "Describes evaluation datasets (NTCIR-12, ARQMath-2) and English-corpus BERT; no non-English languages evaluated."
+  },
+  "2203.11163v2-c0030-2582bc7e": {
+   "grade": 0,
+   "rationale": "Reference list only."
+  },
+  "2203.11163v2-c0025-9c4dcddd": {
+   "grade": 0,
+   "rationale": "Limitations and references; no languages evaluated."
+  },
+  "2203.11163v2-c0000-b64687d4": {
+   "grade": 1,
+   "rationale": "Abstract and intro of math information retrieval study; no non-English language evaluation."
+  },
+  "2203.11163v2-c0001-8bb28464": {
+   "grade": 0,
+   "rationale": "Challenges of formula similarity; no languages evaluated."
+  }
+ },
+ "q101": {
+  "2504.01883v1-c0008-2eff5488": {
+   "grade": 2,
+   "rationale": "States including hard negatives generally decreases performance while irrelevant passages tend to improve it; no explanations for why."
+  },
+  "2504.01883v1-c0002-2e7993e1": {
+   "grade": 1,
+   "rationale": "Contributions and framework; says composition affects generalization but gives no results or explanations."
+  },
+  "2504.01883v1-c0007-fd14b03e": {
+   "grade": 1,
+   "rationale": "Defines the passage store composition setup and categories; no effects or explanations yet."
+  },
+  "2504.01883v1-c0001-1bab7fac": {
+   "grade": 2,
+   "rationale": "Says hard negatives can be detrimental and irrelevant passages surprisingly beneficial; no retriever or reader explanations."
+  },
+  "2504.01883v1-c0011-7c5ddd5a": {
+   "grade": 0,
+   "rationale": "Limitations and ethics; nothing about passage composition effects."
+  },
+  "2504.01883v1-c0010-487fb96b": {
+   "grade": 1,
+   "rationale": "Conclusion and tension of contributing passages; notes hard negatives are detrimental, no mechanism explained."
+  },
+  "2504.01883v1-c0000-14f52882": {
+   "grade": 2,
+   "rationale": "Abstract: irrelevant passages beneficial and hard negatives harmful; no explanations of why."
+  }
+ },
+ "q102": {
+  "2103.00112v3-c0020-695af535": {
+   "grade": 1,
+   "rationale": "TNT object detection results versus DeiT, PVT and ResNet-50; not the ImageNet comparison asked."
+  },
+  "2103.00112v3-c0015-e44fd858": {
+   "grade": 1,
+   "rationale": "Throughput and position-encoding ablation for TNT versus DeiT and PVT; no CNN comparison."
+  },
+  "2103.00112v3-c0011-13073b4f": {
+   "grade": 3,
+   "rationale": "TNT beats ViT/DeiT by preserving local patch structure and outperforms ResNet and RegNet; EfficientNet outcome not stated."
+  },
+  "2103.00112v3-c0014-8d45478e": {
+   "grade": 1,
+   "rationale": "Says TNT outperforms other transformers on accuracy versus params and FLOPs plots; no explicit CNN statement."
+  },
+  "2103.00112v3-c0019-00179cc8": {
+   "grade": 1,
+   "rationale": "Transfer learning table comparing TNT with ViT, DeiT and CNNs including EfficientNet-B5; not the ImageNet comparison."
+  },
+  "2103.00112v3-c0013-6dae6429": {
+   "grade": 2,
+   "rationale": "Table 4 numbers for ResNet, RegNet, EfficientNet, DeiT, TNT on ImageNet enabling comparison, but no explicit conclusions."
+  }
+ },
+ "q103": {
+  "2311.09410v4-c0016-8a1cdba3": {
+   "grade": 3,
+   "rationale": "Conclusion: sycophancy mainly with subjective opinions or expected factual contradictions, significantly less in objective decision-making."
+  },
+  "2311.09410v4-c0014-b9abed27": {
+   "grade": 1,
+   "rationale": "Discusses sensitivity to misleading hints on GSM8K/MultiArith and model size; nuanced and does not state which query types show sycophancy."
+  },
+  "2311.09410v4-c0003-b311f143": {
+   "grade": 3,
+   "rationale": "Contributions: extensive sycophancy for users' beliefs, while LLMs are not readily corruptible on queries with a non-questionable answer such as math."
+  },
+  "2311.09410v4-c0004-5e8b233b": {
+   "grade": 1,
+   "rationale": "Outlines the three experiment types (opinion beliefs versus strict-answer tasks) without reporting findings."
+  },
+  "2311.09410v4-c0010-a5e27e99": {
+   "grade": 3,
+   "rationale": "Reports LLMs echo user views on opinion topics but show lower sycophancy and self-confidence on question-answering tasks despite misleading hints."
+  },
+  "2311.09410v4-c0001-a5383852": {
+   "grade": 2,
+   "rationale": "States that on math or objective-answer queries models do not follow hints; the subjective-opinion side is only implied by the intro."
+  },
+  "2311.09410v4-c0002-0e870612": {
+   "grade": 1,
+   "rationale": "Research questions and a general finding of sycophancy; does not separate subjective from objective queries."
+  }
+ },
+ "q104": {
+  "2504.03524v2-c0017-037f0d5a": {
+   "grade": 3,
+   "rationale": "States agents are trained and evaluated on ImageNav, Instance-ImageNav and ObjectNav tasks in Habitat."
+  },
+  "2202.08417v4-c0012-8fba5907": {
+   "grade": 0,
+   "rationale": "Retrieval mechanism in a different retrieval-augmented RL paper; no navigation tasks."
+  },
+  "2504.03524v2-c0007-8f5b1cb0": {
+   "grade": 1,
+   "rationale": "Related work on retrieval-augmented control; mentions ImageNav and ObjectNav only in passing."
+  },
+  "2504.03524v2-c0010-cac57d6f": {
+   "grade": 1,
+   "rationale": "Task setup based on ImageNav with retrieval dataset; does not list evaluated tasks."
+  },
+  "2504.03524v2-c0030-b72ee27f": {
+   "grade": 2,
+   "rationale": "Describes extension and evaluation on ObjectNav in HM3DSem; covers only one of the tasks."
+  },
+  "2504.03524v2-c0000-5d65d814": {
+   "grade": 1,
+   "rationale": "Title and garbled figure text hinting at ImageNav and ObjectNav tasks; no clear statement."
+  },
+  "2504.03524v2-c0032-40038c8a": {
+   "grade": 2,
+   "rationale": "ObjectNav results table and conclusion about ImageNav agent and ObjectNav extension; partial task coverage."
+  },
+  "2504.03524v2-c0012-09b2a507": {
+   "grade": 1,
+   "rationale": "Architecture mentions ImageNav and zero-shot ObjectNav via retrieved goal images; not an evaluation list."
+  },
+  "2504.03524v2-c0031-929a00f4": {
+   "grade": 1,
+   "rationale": "ObjectNav results versus baselines and conclusion; only ObjectNav and ImageNav mentioned briefly."
+  },
+  "2504.03524v2-c0004-8243680c": {
+   "grade": 1,
+   "rationale": "Contributions and start of related work; mentions multiple tasks generally without naming them."
+  }
+ }
+}

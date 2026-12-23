@@ -1,0 +1,3186 @@
+{
+  "dataset_version": "v2",
+  "dataset_semver": "2.0.0",
+  "dataset_file": "evaluation_dataset_v2.jsonl",
+  "dataset_sha256": "3de4e27c18e866531063f932e8035959126fb618dc52a450f7cb6baf2ac0340b",
+  "queries": 104,
+  "label_sets": {
+    "human": "human grades only, queries with every required review row graded by a person",
+    "ai": "AI grades from the dataset; NOT human-validated; every query not in the human set"
+  },
+  "groups": {
+    "human_reviewed": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "unreviewed_ai_labels": {
+      "queries": 104,
+      "label_source": "ai",
+      "judgments": 987,
+      "results": {
+        "bm25": {
+          "queries_included": 88,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.738636,
+            "hit_rate@10": 0.988636,
+            "hit_rate@3": 0.931818,
+            "hit_rate@5": 0.965909,
+            "judged@1": 1.0,
+            "judged@10": 0.695455,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.835335,
+            "ndcg@1": 0.667208,
+            "ndcg@10": 0.78538,
+            "ndcg@3": 0.697081,
+            "ndcg@5": 0.742072,
+            "precision@1": 0.738636,
+            "precision@10": 0.309091,
+            "precision@3": 0.575758,
+            "precision@5": 0.484091,
+            "recall@1": 0.270473,
+            "recall@10": 0.883836,
+            "recall@3": 0.564742,
+            "recall@5": 0.740442,
+            "rr@1": 0.738636,
+            "rr@10": 0.835335,
+            "rr@3": 0.823864,
+            "rr@5": 0.831818
+          }
+        },
+        "dense": {
+          "queries_included": 88,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.647727,
+            "hit_rate@10": 0.965909,
+            "hit_rate@3": 0.863636,
+            "hit_rate@5": 0.909091,
+            "judged@1": 1.0,
+            "judged@10": 0.678409,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.764421,
+            "ndcg@1": 0.595779,
+            "ndcg@10": 0.720279,
+            "ndcg@3": 0.631266,
+            "ndcg@5": 0.670821,
+            "precision@1": 0.647727,
+            "precision@10": 0.285227,
+            "precision@3": 0.515152,
+            "precision@5": 0.443182,
+            "recall@1": 0.246041,
+            "recall@10": 0.831153,
+            "recall@3": 0.492023,
+            "recall@5": 0.666298,
+            "rr@1": 0.647727,
+            "rr@10": 0.764421,
+            "rr@3": 0.746212,
+            "rr@5": 0.756439
+          }
+        },
+        "hybrid": {
+          "queries_included": 88,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.738636,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.920455,
+            "hit_rate@5": 0.977273,
+            "judged@1": 1.0,
+            "judged@10": 0.722727,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.833726,
+            "ndcg@1": 0.668831,
+            "ndcg@10": 0.789715,
+            "ndcg@3": 0.696407,
+            "ndcg@5": 0.757445,
+            "precision@1": 0.738636,
+            "precision@10": 0.309091,
+            "precision@3": 0.590909,
+            "precision@5": 0.504545,
+            "recall@1": 0.277205,
+            "recall@10": 0.891011,
+            "recall@3": 0.559628,
+            "recall@5": 0.763913,
+            "rr@1": 0.738636,
+            "rr@10": 0.833726,
+            "rr@3": 0.818182,
+            "rr@5": 0.830682
+          }
+        },
+        "hybrid_rerank": {
+          "queries_included": 88,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.863636,
+            "hit_rate@10": 0.988636,
+            "hit_rate@3": 0.965909,
+            "hit_rate@5": 0.988636,
+            "judged@1": 1.0,
+            "judged@10": 0.696591,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.917992,
+            "ndcg@1": 0.793831,
+            "ndcg@10": 0.831854,
+            "ndcg@3": 0.777912,
+            "ndcg@5": 0.799576,
+            "precision@1": 0.863636,
+            "precision@10": 0.3125,
+            "precision@3": 0.636364,
+            "precision@5": 0.506818,
+            "recall@1": 0.326344,
+            "recall@10": 0.900097,
+            "recall@3": 0.61209,
+            "recall@5": 0.767133,
+            "rr@1": 0.863636,
+            "rr@10": 0.917992,
+            "rr@3": 0.912879,
+            "rr@5": 0.917992
+          }
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 88,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.863636,
+            "hit_rate@10": 0.988636,
+            "hit_rate@3": 0.965909,
+            "hit_rate@5": 0.988636,
+            "judged@1": 1.0,
+            "judged@10": 0.690909,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.917992,
+            "ndcg@1": 0.793831,
+            "ndcg@10": 0.832837,
+            "ndcg@3": 0.778611,
+            "ndcg@5": 0.800267,
+            "precision@1": 0.863636,
+            "precision@10": 0.313636,
+            "precision@3": 0.636364,
+            "precision@5": 0.506818,
+            "recall@1": 0.326344,
+            "recall@10": 0.903885,
+            "recall@3": 0.61209,
+            "recall@5": 0.767133,
+            "rr@1": 0.863636,
+            "rr@10": 0.917992,
+            "rr@3": 0.912879,
+            "rr@5": 0.917992
+          }
+        }
+      }
+    },
+    "human_answerable": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "ai_answerable": {
+      "queries": 88,
+      "label_source": "ai",
+      "judgments": 811,
+      "results": {
+        "bm25": {
+          "queries_included": 88,
+          "queries_excluded": 0,
+          "excluded": [],
+          "aggregate": {
+            "hit_rate@1": 0.738636,
+            "hit_rate@10": 0.988636,
+            "hit_rate@3": 0.931818,
+            "hit_rate@5": 0.965909,
+            "judged@1": 1.0,
+            "judged@10": 0.695455,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.835335,
+            "ndcg@1": 0.667208,
+            "ndcg@10": 0.78538,
+            "ndcg@3": 0.697081,
+            "ndcg@5": 0.742072,
+            "precision@1": 0.738636,
+            "precision@10": 0.309091,
+            "precision@3": 0.575758,
+            "precision@5": 0.484091,
+            "recall@1": 0.270473,
+            "recall@10": 0.883836,
+            "recall@3": 0.564742,
+            "recall@5": 0.740442,
+            "rr@1": 0.738636,
+            "rr@10": 0.835335,
+            "rr@3": 0.823864,
+            "rr@5": 0.831818
+          }
+        },
+        "dense": {
+          "queries_included": 88,
+          "queries_excluded": 0,
+          "excluded": [],
+          "aggregate": {
+            "hit_rate@1": 0.647727,
+            "hit_rate@10": 0.965909,
+            "hit_rate@3": 0.863636,
+            "hit_rate@5": 0.909091,
+            "judged@1": 1.0,
+            "judged@10": 0.678409,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.764421,
+            "ndcg@1": 0.595779,
+            "ndcg@10": 0.720279,
+            "ndcg@3": 0.631266,
+            "ndcg@5": 0.670821,
+            "precision@1": 0.647727,
+            "precision@10": 0.285227,
+            "precision@3": 0.515152,
+            "precision@5": 0.443182,
+            "recall@1": 0.246041,
+            "recall@10": 0.831153,
+            "recall@3": 0.492023,
+            "recall@5": 0.666298,
+            "rr@1": 0.647727,
+            "rr@10": 0.764421,
+            "rr@3": 0.746212,
+            "rr@5": 0.756439
+          }
+        },
+        "hybrid": {
+          "queries_included": 88,
+          "queries_excluded": 0,
+          "excluded": [],
+          "aggregate": {
+            "hit_rate@1": 0.738636,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.920455,
+            "hit_rate@5": 0.977273,
+            "judged@1": 1.0,
+            "judged@10": 0.722727,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.833726,
+            "ndcg@1": 0.668831,
+            "ndcg@10": 0.789715,
+            "ndcg@3": 0.696407,
+            "ndcg@5": 0.757445,
+            "precision@1": 0.738636,
+            "precision@10": 0.309091,
+            "precision@3": 0.590909,
+            "precision@5": 0.504545,
+            "recall@1": 0.277205,
+            "recall@10": 0.891011,
+            "recall@3": 0.559628,
+            "recall@5": 0.763913,
+            "rr@1": 0.738636,
+            "rr@10": 0.833726,
+            "rr@3": 0.818182,
+            "rr@5": 0.830682
+          }
+        },
+        "hybrid_rerank": {
+          "queries_included": 88,
+          "queries_excluded": 0,
+          "excluded": [],
+          "aggregate": {
+            "hit_rate@1": 0.863636,
+            "hit_rate@10": 0.988636,
+            "hit_rate@3": 0.965909,
+            "hit_rate@5": 0.988636,
+            "judged@1": 1.0,
+            "judged@10": 0.696591,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.917992,
+            "ndcg@1": 0.793831,
+            "ndcg@10": 0.831854,
+            "ndcg@3": 0.777912,
+            "ndcg@5": 0.799576,
+            "precision@1": 0.863636,
+            "precision@10": 0.3125,
+            "precision@3": 0.636364,
+            "precision@5": 0.506818,
+            "recall@1": 0.326344,
+            "recall@10": 0.900097,
+            "recall@3": 0.61209,
+            "recall@5": 0.767133,
+            "rr@1": 0.863636,
+            "rr@10": 0.917992,
+            "rr@3": 0.912879,
+            "rr@5": 0.917992
+          }
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 88,
+          "queries_excluded": 0,
+          "excluded": [],
+          "aggregate": {
+            "hit_rate@1": 0.863636,
+            "hit_rate@10": 0.988636,
+            "hit_rate@3": 0.965909,
+            "hit_rate@5": 0.988636,
+            "judged@1": 1.0,
+            "judged@10": 0.690909,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.917992,
+            "ndcg@1": 0.793831,
+            "ndcg@10": 0.832837,
+            "ndcg@3": 0.778611,
+            "ndcg@5": 0.800267,
+            "precision@1": 0.863636,
+            "precision@10": 0.313636,
+            "precision@3": 0.636364,
+            "precision@5": 0.506818,
+            "recall@1": 0.326344,
+            "recall@10": 0.903885,
+            "recall@3": 0.61209,
+            "recall@5": 0.767133,
+            "rr@1": 0.863636,
+            "rr@10": 0.917992,
+            "rr@3": 0.912879,
+            "rr@5": 0.917992
+          }
+        }
+      }
+    },
+    "human_unanswerable": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "ai_unanswerable": {
+      "queries": 16,
+      "label_source": "ai",
+      "judgments": 176,
+      "results": {
+        "bm25": {
+          "queries_included": 0,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {}
+        },
+        "dense": {
+          "queries_included": 0,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {}
+        },
+        "hybrid": {
+          "queries_included": 0,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {}
+        },
+        "hybrid_rerank": {
+          "queries_included": 0,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {}
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 0,
+          "queries_excluded": 16,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {}
+        }
+      }
+    },
+    "human_category:Large Language Models": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "ai_category:Large Language Models": {
+      "queries": 18,
+      "label_source": "ai",
+      "judgments": 175,
+      "results": {
+        "bm25": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.733333,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.713333,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.855556,
+            "ndcg@1": 0.685714,
+            "ndcg@10": 0.822159,
+            "ndcg@3": 0.750843,
+            "ndcg@5": 0.788028,
+            "precision@1": 0.733333,
+            "precision@10": 0.306667,
+            "precision@3": 0.6,
+            "precision@5": 0.506667,
+            "recall@1": 0.305556,
+            "recall@10": 0.977778,
+            "recall@3": 0.687778,
+            "recall@5": 0.864444,
+            "rr@1": 0.733333,
+            "rr@10": 0.855556,
+            "rr@3": 0.855556,
+            "rr@5": 0.855556
+          }
+        },
+        "dense": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.6,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.866667,
+            "hit_rate@5": 0.866667,
+            "judged@1": 1.0,
+            "judged@10": 0.673333,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.75119,
+            "ndcg@1": 0.571428,
+            "ndcg@10": 0.703824,
+            "ndcg@3": 0.588917,
+            "ndcg@5": 0.638982,
+            "precision@1": 0.6,
+            "precision@10": 0.246667,
+            "precision@3": 0.422222,
+            "precision@5": 0.36,
+            "recall@1": 0.246667,
+            "recall@10": 0.853333,
+            "recall@3": 0.467778,
+            "recall@5": 0.63,
+            "rr@1": 0.6,
+            "rr@10": 0.75119,
+            "rr@3": 0.733333,
+            "rr@5": 0.733333
+          }
+        },
+        "hybrid": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.666667,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.933333,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.733333,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.791111,
+            "ndcg@1": 0.628571,
+            "ndcg@10": 0.785324,
+            "ndcg@3": 0.709872,
+            "ndcg@5": 0.764281,
+            "precision@1": 0.666667,
+            "precision@10": 0.273333,
+            "precision@3": 0.6,
+            "precision@5": 0.48,
+            "recall@1": 0.283333,
+            "recall@10": 0.905556,
+            "recall@3": 0.625556,
+            "recall@5": 0.835556,
+            "rr@1": 0.666667,
+            "rr@10": 0.791111,
+            "rr@3": 0.777778,
+            "rr@5": 0.791111
+          }
+        },
+        "hybrid_rerank": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.933333,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.706667,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.966667,
+            "ndcg@1": 0.828571,
+            "ndcg@10": 0.840382,
+            "ndcg@3": 0.791907,
+            "ndcg@5": 0.78011,
+            "precision@1": 0.933333,
+            "precision@10": 0.286667,
+            "precision@3": 0.622222,
+            "precision@5": 0.44,
+            "recall@1": 0.398889,
+            "recall@10": 0.947778,
+            "recall@3": 0.664444,
+            "recall@5": 0.763333,
+            "rr@1": 0.933333,
+            "rr@10": 0.966667,
+            "rr@3": 0.966667,
+            "rr@5": 0.966667
+          }
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q030",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q057",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q058",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.933333,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.686667,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.966667,
+            "ndcg@1": 0.828571,
+            "ndcg@10": 0.842021,
+            "ndcg@3": 0.796006,
+            "ndcg@5": 0.784162,
+            "precision@1": 0.933333,
+            "precision@10": 0.286667,
+            "precision@3": 0.622222,
+            "precision@5": 0.44,
+            "recall@1": 0.398889,
+            "recall@10": 0.947778,
+            "recall@3": 0.664444,
+            "recall@5": 0.763333,
+            "rr@1": 0.933333,
+            "rr@10": 0.966667,
+            "rr@3": 0.966667,
+            "rr@5": 0.966667
+          }
+        }
+      }
+    },
+    "human_category:Retrieval-Augmented Generation": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "ai_category:Retrieval-Augmented Generation": {
+      "queries": 19,
+      "label_source": "ai",
+      "judgments": 192,
+      "results": {
+        "bm25": {
+          "queries_included": 16,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.625,
+            "hit_rate@10": 0.9375,
+            "hit_rate@3": 0.8125,
+            "hit_rate@5": 0.8125,
+            "judged@1": 1.0,
+            "judged@10": 0.70625,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.738095,
+            "ndcg@1": 0.455357,
+            "ndcg@10": 0.645624,
+            "ndcg@3": 0.519938,
+            "ndcg@5": 0.595488,
+            "precision@1": 0.625,
+            "precision@10": 0.30625,
+            "precision@3": 0.479167,
+            "precision@5": 0.4375,
+            "recall@1": 0.215057,
+            "recall@10": 0.745549,
+            "recall@3": 0.394697,
+            "recall@5": 0.560227,
+            "rr@1": 0.625,
+            "rr@10": 0.738095,
+            "rr@3": 0.71875,
+            "rr@5": 0.71875
+          }
+        },
+        "dense": {
+          "queries_included": 16,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.5625,
+            "hit_rate@10": 0.9375,
+            "hit_rate@3": 0.8125,
+            "hit_rate@5": 0.875,
+            "judged@1": 1.0,
+            "judged@10": 0.70625,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.686979,
+            "ndcg@1": 0.473214,
+            "ndcg@10": 0.616631,
+            "ndcg@3": 0.526528,
+            "ndcg@5": 0.536613,
+            "precision@1": 0.5625,
+            "precision@10": 0.28125,
+            "precision@3": 0.479167,
+            "precision@5": 0.375,
+            "recall@1": 0.197349,
+            "recall@10": 0.710701,
+            "recall@3": 0.433807,
+            "recall@5": 0.526989,
+            "rr@1": 0.5625,
+            "rr@10": 0.686979,
+            "rr@3": 0.666667,
+            "rr@5": 0.679167
+          }
+        },
+        "hybrid": {
+          "queries_included": 16,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.5,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.875,
+            "hit_rate@5": 0.875,
+            "judged@1": 1.0,
+            "judged@10": 0.75,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.693824,
+            "ndcg@1": 0.446428,
+            "ndcg@10": 0.679657,
+            "ndcg@3": 0.554047,
+            "ndcg@5": 0.622617,
+            "precision@1": 0.5,
+            "precision@10": 0.325,
+            "precision@3": 0.5,
+            "precision@5": 0.4625,
+            "recall@1": 0.183333,
+            "recall@10": 0.806439,
+            "recall@3": 0.423864,
+            "recall@5": 0.596686,
+            "rr@1": 0.5,
+            "rr@10": 0.693824,
+            "rr@3": 0.677083,
+            "rr@5": 0.677083
+          }
+        },
+        "hybrid_rerank": {
+          "queries_included": 16,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.8125,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.9375,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.7125,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.8875,
+            "ndcg@1": 0.616071,
+            "ndcg@10": 0.738363,
+            "ndcg@3": 0.605328,
+            "ndcg@5": 0.69451,
+            "precision@1": 0.8125,
+            "precision@10": 0.35,
+            "precision@3": 0.583333,
+            "precision@5": 0.525,
+            "recall@1": 0.261932,
+            "recall@10": 0.886174,
+            "recall@3": 0.469697,
+            "recall@5": 0.692519,
+            "rr@1": 0.8125,
+            "rr@10": 0.8875,
+            "rr@3": 0.875,
+            "rr@5": 0.8875
+          }
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 16,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q032",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q066",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q067",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.8125,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.9375,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.71875,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.8875,
+            "ndcg@1": 0.616071,
+            "ndcg@10": 0.739478,
+            "ndcg@3": 0.605328,
+            "ndcg@5": 0.69451,
+            "precision@1": 0.8125,
+            "precision@10": 0.35,
+            "precision@3": 0.583333,
+            "precision@5": 0.525,
+            "recall@1": 0.261932,
+            "recall@10": 0.886174,
+            "recall@3": 0.469697,
+            "recall@5": 0.692519,
+            "rr@1": 0.8125,
+            "rr@10": 0.8875,
+            "rr@3": 0.875,
+            "rr@5": 0.8875
+          }
+        }
+      }
+    },
+    "human_category:Machine Learning": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "ai_category:Machine Learning": {
+      "queries": 17,
+      "label_source": "ai",
+      "judgments": 160,
+      "results": {
+        "bm25": {
+          "queries_included": 15,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.8,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.933333,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.693333,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.883333,
+            "ndcg@1": 0.742857,
+            "ndcg@10": 0.80057,
+            "ndcg@3": 0.73765,
+            "ndcg@5": 0.779951,
+            "precision@1": 0.8,
+            "precision@10": 0.28,
+            "precision@3": 0.6,
+            "precision@5": 0.466667,
+            "recall@1": 0.241746,
+            "recall@10": 0.828889,
+            "recall@3": 0.574127,
+            "recall@5": 0.727619,
+            "rr@1": 0.8,
+            "rr@10": 0.883333,
+            "rr@3": 0.866667,
+            "rr@5": 0.883333
+          }
+        },
+        "dense": {
+          "queries_included": 15,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.733333,
+            "hit_rate@10": 0.933333,
+            "hit_rate@3": 0.866667,
+            "hit_rate@5": 0.866667,
+            "judged@1": 1.0,
+            "judged@10": 0.673333,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.809524,
+            "ndcg@1": 0.752381,
+            "ndcg@10": 0.768457,
+            "ndcg@3": 0.702386,
+            "ndcg@5": 0.739692,
+            "precision@1": 0.733333,
+            "precision@10": 0.3,
+            "precision@3": 0.577778,
+            "precision@5": 0.506667,
+            "recall@1": 0.228413,
+            "recall@10": 0.866032,
+            "recall@3": 0.520794,
+            "recall@5": 0.722064,
+            "rr@1": 0.733333,
+            "rr@10": 0.809524,
+            "rr@3": 0.8,
+            "rr@5": 0.8
+          }
+        },
+        "hybrid": {
+          "queries_included": 15,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.8,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.866667,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.726667,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.863333,
+            "ndcg@1": 0.819048,
+            "ndcg@10": 0.829966,
+            "ndcg@3": 0.750848,
+            "ndcg@5": 0.805934,
+            "precision@1": 0.8,
+            "precision@10": 0.306667,
+            "precision@3": 0.644445,
+            "precision@5": 0.506667,
+            "recall@1": 0.261746,
+            "recall@10": 0.911111,
+            "recall@3": 0.576349,
+            "recall@5": 0.799841,
+            "rr@1": 0.8,
+            "rr@10": 0.863333,
+            "rr@3": 0.833333,
+            "rr@5": 0.863333
+          }
+        },
+        "hybrid_rerank": {
+          "queries_included": 15,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.8,
+            "hit_rate@10": 0.933333,
+            "hit_rate@3": 0.933333,
+            "hit_rate@5": 0.933333,
+            "judged@1": 1.0,
+            "judged@10": 0.7,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.866667,
+            "ndcg@1": 0.819048,
+            "ndcg@10": 0.827331,
+            "ndcg@3": 0.811828,
+            "ndcg@5": 0.816341,
+            "precision@1": 0.8,
+            "precision@10": 0.28,
+            "precision@3": 0.644445,
+            "precision@5": 0.466667,
+            "recall@1": 0.261746,
+            "recall@10": 0.799365,
+            "recall@3": 0.631905,
+            "recall@5": 0.71254,
+            "rr@1": 0.8,
+            "rr@10": 0.866667,
+            "rr@3": 0.866667,
+            "rr@5": 0.866667
+          }
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 15,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q088",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q089",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.8,
+            "hit_rate@10": 0.933333,
+            "hit_rate@3": 0.933333,
+            "hit_rate@5": 0.933333,
+            "judged@1": 1.0,
+            "judged@10": 0.693333,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.866667,
+            "ndcg@1": 0.819048,
+            "ndcg@10": 0.830275,
+            "ndcg@3": 0.811828,
+            "ndcg@5": 0.816341,
+            "precision@1": 0.8,
+            "precision@10": 0.286667,
+            "precision@3": 0.644445,
+            "precision@5": 0.466667,
+            "recall@1": 0.261746,
+            "recall@10": 0.821587,
+            "recall@3": 0.631905,
+            "recall@5": 0.71254,
+            "rr@1": 0.8,
+            "rr@10": 0.866667,
+            "rr@3": 0.866667,
+            "rr@5": 0.866667
+          }
+        }
+      }
+    },
+    "human_category:Deep Learning and Transformers": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "ai_category:Deep Learning and Transformers": {
+      "queries": 18,
+      "label_source": "ai",
+      "judgments": 175,
+      "results": {
+        "bm25": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.733333,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.933333,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.693333,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.824444,
+            "ndcg@1": 0.733333,
+            "ndcg@10": 0.811504,
+            "ndcg@3": 0.711983,
+            "ndcg@5": 0.752578,
+            "precision@1": 0.733333,
+            "precision@10": 0.353333,
+            "precision@3": 0.644445,
+            "precision@5": 0.533333,
+            "recall@1": 0.215,
+            "recall@10": 0.919444,
+            "recall@3": 0.553889,
+            "recall@5": 0.765556,
+            "rr@1": 0.733333,
+            "rr@10": 0.824444,
+            "rr@3": 0.811111,
+            "rr@5": 0.824444
+          }
+        },
+        "dense": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.6,
+            "hit_rate@10": 0.933333,
+            "hit_rate@3": 0.733333,
+            "hit_rate@5": 0.866667,
+            "judged@1": 1.0,
+            "judged@10": 0.686667,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.696667,
+            "ndcg@1": 0.47619,
+            "ndcg@10": 0.648339,
+            "ndcg@3": 0.539821,
+            "ndcg@5": 0.578911,
+            "precision@1": 0.6,
+            "precision@10": 0.293333,
+            "precision@3": 0.466667,
+            "precision@5": 0.426667,
+            "recall@1": 0.177222,
+            "recall@10": 0.751667,
+            "recall@3": 0.367778,
+            "recall@5": 0.55,
+            "rr@1": 0.6,
+            "rr@10": 0.696667,
+            "rr@3": 0.655556,
+            "rr@5": 0.685556
+          }
+        },
+        "hybrid": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.733333,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.866667,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.693333,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.818889,
+            "ndcg@1": 0.638095,
+            "ndcg@10": 0.751011,
+            "ndcg@3": 0.6178,
+            "ndcg@5": 0.712621,
+            "precision@1": 0.733333,
+            "precision@10": 0.326667,
+            "precision@3": 0.555556,
+            "precision@5": 0.546667,
+            "recall@1": 0.227222,
+            "recall@10": 0.849444,
+            "recall@3": 0.450556,
+            "recall@5": 0.739444,
+            "rr@1": 0.733333,
+            "rr@10": 0.818889,
+            "rr@3": 0.788889,
+            "rr@5": 0.818889
+          }
+        },
+        "hybrid_rerank": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.866667,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.933333,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.686667,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.905556,
+            "ndcg@1": 0.761905,
+            "ndcg@10": 0.843496,
+            "ndcg@3": 0.775308,
+            "ndcg@5": 0.814747,
+            "precision@1": 0.866667,
+            "precision@10": 0.36,
+            "precision@3": 0.688889,
+            "precision@5": 0.586667,
+            "recall@1": 0.277222,
+            "recall@10": 0.948333,
+            "recall@3": 0.596111,
+            "recall@5": 0.831667,
+            "rr@1": 0.866667,
+            "rr@10": 0.905556,
+            "rr@3": 0.888889,
+            "rr@5": 0.905556
+          }
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 15,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q031",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q076",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q077",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.866667,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.933333,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.68,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.905556,
+            "ndcg@1": 0.761905,
+            "ndcg@10": 0.843496,
+            "ndcg@3": 0.775308,
+            "ndcg@5": 0.814747,
+            "precision@1": 0.866667,
+            "precision@10": 0.36,
+            "precision@3": 0.688889,
+            "precision@5": 0.586667,
+            "recall@1": 0.277222,
+            "recall@10": 0.948333,
+            "recall@3": 0.596111,
+            "recall@5": 0.831667,
+            "rr@1": 0.866667,
+            "rr@10": 0.905556,
+            "rr@3": 0.888889,
+            "rr@5": 0.905556
+          }
+        }
+      }
+    },
+    "human_category:NLP and Information Retrieval": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "ai_category:NLP and Information Retrieval": {
+      "queries": 16,
+      "label_source": "ai",
+      "judgments": 146,
+      "results": {
+        "bm25": {
+          "queries_included": 14,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.785714,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.685714,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.869048,
+            "ndcg@1": 0.734694,
+            "ndcg@10": 0.833273,
+            "ndcg@3": 0.752167,
+            "ndcg@5": 0.794986,
+            "precision@1": 0.785714,
+            "precision@10": 0.342857,
+            "precision@3": 0.642857,
+            "precision@5": 0.542857,
+            "recall@1": 0.254252,
+            "recall@10": 0.918367,
+            "recall@3": 0.578231,
+            "recall@5": 0.759354,
+            "rr@1": 0.785714,
+            "rr@10": 0.869048,
+            "rr@3": 0.869048,
+            "rr@5": 0.869048
+          }
+        },
+        "dense": {
+          "queries_included": 14,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.714286,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.657143,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.833333,
+            "ndcg@1": 0.714286,
+            "ndcg@10": 0.793029,
+            "ndcg@3": 0.740149,
+            "ndcg@5": 0.7665,
+            "precision@1": 0.714286,
+            "precision@10": 0.328571,
+            "precision@3": 0.666667,
+            "precision@5": 0.542857,
+            "recall@1": 0.242347,
+            "recall@10": 0.903912,
+            "recall@3": 0.584184,
+            "recall@5": 0.755102,
+            "rr@1": 0.714286,
+            "rr@10": 0.833333,
+            "rr@3": 0.833333,
+            "rr@5": 0.833333
+          }
+        },
+        "hybrid": {
+          "queries_included": 14,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.928571,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.721429,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.952381,
+            "ndcg@1": 0.816326,
+            "ndcg@10": 0.865925,
+            "ndcg@3": 0.804492,
+            "ndcg@5": 0.844349,
+            "precision@1": 0.928571,
+            "precision@10": 0.35,
+            "precision@3": 0.714286,
+            "precision@5": 0.585714,
+            "recall@1": 0.307823,
+            "recall@10": 0.943878,
+            "recall@3": 0.631803,
+            "recall@5": 0.814626,
+            "rr@1": 0.928571,
+            "rr@10": 0.952381,
+            "rr@3": 0.952381,
+            "rr@5": 0.952381
+          }
+        },
+        "hybrid_rerank": {
+          "queries_included": 14,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.857143,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.678571,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.928571,
+            "ndcg@1": 0.877551,
+            "ndcg@10": 0.860883,
+            "ndcg@3": 0.85813,
+            "ndcg@5": 0.859919,
+            "precision@1": 0.857143,
+            "precision@10": 0.321429,
+            "precision@3": 0.690476,
+            "precision@5": 0.571429,
+            "recall@1": 0.289966,
+            "recall@10": 0.878401,
+            "recall@3": 0.613946,
+            "recall@5": 0.789116,
+            "rr@1": 0.857143,
+            "rr@10": 0.928571,
+            "rr@3": 0.928571,
+            "rr@5": 0.928571
+          }
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 14,
+          "queries_excluded": 2,
+          "excluded": [
+            {
+              "query_id": "q099",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q100",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.857143,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.671429,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.928571,
+            "ndcg@1": 0.877551,
+            "ndcg@10": 0.860883,
+            "ndcg@3": 0.85813,
+            "ndcg@5": 0.859919,
+            "precision@1": 0.857143,
+            "precision@10": 0.321429,
+            "precision@3": 0.690476,
+            "precision@5": 0.571429,
+            "recall@1": 0.289966,
+            "recall@10": 0.878401,
+            "recall@3": 0.613946,
+            "recall@5": 0.789116,
+            "rr@1": 0.857143,
+            "rr@10": 0.928571,
+            "rr@3": 0.928571,
+            "rr@5": 0.928571
+          }
+        }
+      }
+    },
+    "human_category:AI Agents and Evaluation": {
+      "queries": 0,
+      "label_source": "human",
+      "status": "pending_human_validation"
+    },
+    "ai_category:AI Agents and Evaluation": {
+      "queries": 16,
+      "label_source": "ai",
+      "judgments": 139,
+      "results": {
+        "bm25": {
+          "queries_included": 13,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.769231,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.923077,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.676923,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.852564,
+            "ndcg@1": 0.67033,
+            "ndcg@10": 0.815705,
+            "ndcg@3": 0.729743,
+            "ndcg@5": 0.756648,
+            "precision@1": 0.769231,
+            "precision@10": 0.261538,
+            "precision@3": 0.487179,
+            "precision@5": 0.415385,
+            "recall@1": 0.412821,
+            "recall@10": 0.930769,
+            "recall@3": 0.619231,
+            "recall@5": 0.784615,
+            "rr@1": 0.769231,
+            "rr@10": 0.852564,
+            "rr@3": 0.833333,
+            "rr@5": 0.852564
+          }
+        },
+        "dense": {
+          "queries_included": 13,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.692308,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 0.923077,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.669231,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.826923,
+            "ndcg@1": 0.604395,
+            "ndcg@10": 0.815901,
+            "ndcg@3": 0.715233,
+            "ndcg@5": 0.79628,
+            "precision@1": 0.692308,
+            "precision@10": 0.261538,
+            "precision@3": 0.487179,
+            "precision@5": 0.461538,
+            "recall@1": 0.408974,
+            "recall@10": 0.926923,
+            "recall@3": 0.602564,
+            "recall@5": 0.853846,
+            "rr@1": 0.692308,
+            "rr@10": 0.826923,
+            "rr@3": 0.807692,
+            "rr@5": 0.826923
+          }
+        },
+        "hybrid": {
+          "queries_included": 13,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.846154,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.707692,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.910256,
+            "ndcg@1": 0.692308,
+            "ndcg@10": 0.846379,
+            "ndcg@3": 0.767568,
+            "ndcg@5": 0.817683,
+            "precision@1": 0.846154,
+            "precision@10": 0.269231,
+            "precision@3": 0.538461,
+            "precision@5": 0.446154,
+            "recall@1": 0.428205,
+            "recall@10": 0.946154,
+            "recall@3": 0.679487,
+            "recall@5": 0.819231,
+            "rr@1": 0.846154,
+            "rr@10": 0.910256,
+            "rr@3": 0.910256,
+            "rr@5": 0.910256
+          }
+        },
+        "hybrid_rerank": {
+          "queries_included": 13,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.923077,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.692308,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.961538,
+            "ndcg@1": 0.89011,
+            "ndcg@10": 0.8976,
+            "ndcg@3": 0.851659,
+            "ndcg@5": 0.849516,
+            "precision@1": 0.923077,
+            "precision@10": 0.269231,
+            "precision@3": 0.589743,
+            "precision@5": 0.446154,
+            "recall@1": 0.492308,
+            "recall@10": 0.946154,
+            "recall@3": 0.720513,
+            "recall@5": 0.828205,
+            "rr@1": 0.923077,
+            "rr@10": 0.961538,
+            "rr@3": 0.961538,
+            "rr@5": 0.961538
+          }
+        },
+        "hybrid_rerank_filter": {
+          "queries_included": 13,
+          "queries_excluded": 3,
+          "excluded": [
+            {
+              "query_id": "q033",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q046",
+              "reason": "no_relevant_chunks"
+            },
+            {
+              "query_id": "q047",
+              "reason": "no_relevant_chunks"
+            }
+          ],
+          "aggregate": {
+            "hit_rate@1": 0.923077,
+            "hit_rate@10": 1.0,
+            "hit_rate@3": 1.0,
+            "hit_rate@5": 1.0,
+            "judged@1": 1.0,
+            "judged@10": 0.692308,
+            "judged@3": 1.0,
+            "judged@5": 1.0,
+            "mrr": 0.961538,
+            "ndcg@1": 0.89011,
+            "ndcg@10": 0.8976,
+            "ndcg@3": 0.851659,
+            "ndcg@5": 0.849516,
+            "precision@1": 0.923077,
+            "precision@10": 0.269231,
+            "precision@3": 0.589743,
+            "precision@5": 0.446154,
+            "recall@1": 0.492308,
+            "recall@10": 0.946154,
+            "recall@3": 0.720513,
+            "recall@5": 0.828205,
+            "rr@1": 0.923077,
+            "rr@10": 0.961538,
+            "rr@3": 0.961538,
+            "rr@5": 0.961538
+          }
+        }
+      }
+    }
+  },
+  "headline": {
+    "status": "pending_human_validation",
+    "queries": 0,
+    "label_source": "human",
+    "message": "No query is fully human-reviewed yet, so there are no human-label metrics. Complete the review queue (data/evaluation/review/) and re-run the evaluation."
+  },
+  "counts": {
+    "queries_total": 104,
+    "human_reviewed_queries": 0,
+    "unreviewed_queries": 104,
+    "human_graded_judgments": 0,
+    "ai_judgments_in_unreviewed_queries": 987
+  },
+  "ai_label_all_queries": {
+    "label_source": "ai (not human-validated)",
+    "results": {
+      "bm25": {
+        "queries_included": 88,
+        "queries_excluded": 16,
+        "excluded": [
+          {
+            "query_id": "q030",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q031",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q032",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q033",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q046",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q047",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q057",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q058",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q066",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q067",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q076",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q077",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q088",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q089",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q099",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q100",
+            "reason": "no_relevant_chunks"
+          }
+        ],
+        "aggregate": {
+          "hit_rate@1": 0.738636,
+          "hit_rate@10": 0.988636,
+          "hit_rate@3": 0.931818,
+          "hit_rate@5": 0.965909,
+          "judged@1": 1.0,
+          "judged@10": 0.695455,
+          "judged@3": 1.0,
+          "judged@5": 1.0,
+          "mrr": 0.835335,
+          "ndcg@1": 0.667208,
+          "ndcg@10": 0.78538,
+          "ndcg@3": 0.697081,
+          "ndcg@5": 0.742072,
+          "precision@1": 0.738636,
+          "precision@10": 0.309091,
+          "precision@3": 0.575758,
+          "precision@5": 0.484091,
+          "recall@1": 0.270473,
+          "recall@10": 0.883836,
+          "recall@3": 0.564742,
+          "recall@5": 0.740442,
+          "rr@1": 0.738636,
+          "rr@10": 0.835335,
+          "rr@3": 0.823864,
+          "rr@5": 0.831818
+        }
+      },
+      "dense": {
+        "queries_included": 88,
+        "queries_excluded": 16,
+        "excluded": [
+          {
+            "query_id": "q030",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q031",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q032",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q033",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q046",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q047",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q057",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q058",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q066",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q067",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q076",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q077",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q088",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q089",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q099",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q100",
+            "reason": "no_relevant_chunks"
+          }
+        ],
+        "aggregate": {
+          "hit_rate@1": 0.647727,
+          "hit_rate@10": 0.965909,
+          "hit_rate@3": 0.863636,
+          "hit_rate@5": 0.909091,
+          "judged@1": 1.0,
+          "judged@10": 0.678409,
+          "judged@3": 1.0,
+          "judged@5": 1.0,
+          "mrr": 0.764421,
+          "ndcg@1": 0.595779,
+          "ndcg@10": 0.720279,
+          "ndcg@3": 0.631266,
+          "ndcg@5": 0.670821,
+          "precision@1": 0.647727,
+          "precision@10": 0.285227,
+          "precision@3": 0.515152,
+          "precision@5": 0.443182,
+          "recall@1": 0.246041,
+          "recall@10": 0.831153,
+          "recall@3": 0.492023,
+          "recall@5": 0.666298,
+          "rr@1": 0.647727,
+          "rr@10": 0.764421,
+          "rr@3": 0.746212,
+          "rr@5": 0.756439
+        }
+      },
+      "hybrid": {
+        "queries_included": 88,
+        "queries_excluded": 16,
+        "excluded": [
+          {
+            "query_id": "q030",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q031",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q032",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q033",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q046",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q047",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q057",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q058",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q066",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q067",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q076",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q077",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q088",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q089",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q099",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q100",
+            "reason": "no_relevant_chunks"
+          }
+        ],
+        "aggregate": {
+          "hit_rate@1": 0.738636,
+          "hit_rate@10": 1.0,
+          "hit_rate@3": 0.920455,
+          "hit_rate@5": 0.977273,
+          "judged@1": 1.0,
+          "judged@10": 0.722727,
+          "judged@3": 1.0,
+          "judged@5": 1.0,
+          "mrr": 0.833726,
+          "ndcg@1": 0.668831,
+          "ndcg@10": 0.789715,
+          "ndcg@3": 0.696407,
+          "ndcg@5": 0.757445,
+          "precision@1": 0.738636,
+          "precision@10": 0.309091,
+          "precision@3": 0.590909,
+          "precision@5": 0.504545,
+          "recall@1": 0.277205,
+          "recall@10": 0.891011,
+          "recall@3": 0.559628,
+          "recall@5": 0.763913,
+          "rr@1": 0.738636,
+          "rr@10": 0.833726,
+          "rr@3": 0.818182,
+          "rr@5": 0.830682
+        }
+      },
+      "hybrid_rerank": {
+        "queries_included": 88,
+        "queries_excluded": 16,
+        "excluded": [
+          {
+            "query_id": "q030",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q031",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q032",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q033",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q046",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q047",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q057",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q058",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q066",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q067",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q076",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q077",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q088",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q089",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q099",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q100",
+            "reason": "no_relevant_chunks"
+          }
+        ],
+        "aggregate": {
+          "hit_rate@1": 0.863636,
+          "hit_rate@10": 0.988636,
+          "hit_rate@3": 0.965909,
+          "hit_rate@5": 0.988636,
+          "judged@1": 1.0,
+          "judged@10": 0.696591,
+          "judged@3": 1.0,
+          "judged@5": 1.0,
+          "mrr": 0.917992,
+          "ndcg@1": 0.793831,
+          "ndcg@10": 0.831854,
+          "ndcg@3": 0.777912,
+          "ndcg@5": 0.799576,
+          "precision@1": 0.863636,
+          "precision@10": 0.3125,
+          "precision@3": 0.636364,
+          "precision@5": 0.506818,
+          "recall@1": 0.326344,
+          "recall@10": 0.900097,
+          "recall@3": 0.61209,
+          "recall@5": 0.767133,
+          "rr@1": 0.863636,
+          "rr@10": 0.917992,
+          "rr@3": 0.912879,
+          "rr@5": 0.917992
+        }
+      },
+      "hybrid_rerank_filter": {
+        "queries_included": 88,
+        "queries_excluded": 16,
+        "excluded": [
+          {
+            "query_id": "q030",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q031",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q032",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q033",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q046",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q047",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q057",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q058",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q066",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q067",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q076",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q077",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q088",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q089",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q099",
+            "reason": "no_relevant_chunks"
+          },
+          {
+            "query_id": "q100",
+            "reason": "no_relevant_chunks"
+          }
+        ],
+        "aggregate": {
+          "hit_rate@1": 0.863636,
+          "hit_rate@10": 0.988636,
+          "hit_rate@3": 0.965909,
+          "hit_rate@5": 0.988636,
+          "judged@1": 1.0,
+          "judged@10": 0.690909,
+          "judged@3": 1.0,
+          "judged@5": 1.0,
+          "mrr": 0.917992,
+          "ndcg@1": 0.793831,
+          "ndcg@10": 0.832837,
+          "ndcg@3": 0.778611,
+          "ndcg@5": 0.800267,
+          "precision@1": 0.863636,
+          "precision@10": 0.313636,
+          "precision@3": 0.636364,
+          "precision@5": 0.506818,
+          "recall@1": 0.326344,
+          "recall@10": 0.903885,
+          "recall@3": 0.61209,
+          "recall@5": 0.767133,
+          "rr@1": 0.863636,
+          "rr@10": 0.917992,
+          "rr@3": 0.912879,
+          "rr@5": 0.917992
+        }
+      }
+    },
+    "paired": [
+      {
+        "comparison": "Hybrid vs BM25",
+        "a": "bm25",
+        "b": "hybrid",
+        "metric": "ndcg@5",
+        "n_queries": 88,
+        "improved": 45,
+        "worsened": 34,
+        "unchanged": 9,
+        "mean_diff": 0.015373,
+        "ci_low": -0.025244,
+        "ci_high": 0.053053,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Hybrid vs BM25",
+        "a": "bm25",
+        "b": "hybrid",
+        "metric": "mrr",
+        "n_queries": 88,
+        "improved": 16,
+        "worsened": 12,
+        "unchanged": 60,
+        "mean_diff": -0.00161,
+        "ci_low": -0.063812,
+        "ci_high": 0.057468,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Hybrid vs BM25",
+        "a": "bm25",
+        "b": "hybrid",
+        "metric": "precision@5",
+        "n_queries": 88,
+        "improved": 21,
+        "worsened": 16,
+        "unchanged": 51,
+        "mean_diff": 0.020455,
+        "ci_low": -0.018182,
+        "ci_high": 0.056818,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Hybrid vs BM25",
+        "a": "bm25",
+        "b": "hybrid",
+        "metric": "recall@5",
+        "n_queries": 88,
+        "improved": 21,
+        "worsened": 16,
+        "unchanged": 51,
+        "mean_diff": 0.023471,
+        "ci_low": -0.027557,
+        "ci_high": 0.073187,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Hybrid vs Dense",
+        "a": "dense",
+        "b": "hybrid",
+        "metric": "ndcg@5",
+        "n_queries": 88,
+        "improved": 58,
+        "worsened": 22,
+        "unchanged": 8,
+        "mean_diff": 0.086625,
+        "ci_low": 0.054762,
+        "ci_high": 0.120262,
+        "excludes_zero": true,
+        "verdict": "95% interval excludes 0 (difference unlikely to be sampling noise on this query set)"
+      },
+      {
+        "comparison": "Hybrid vs Dense",
+        "a": "dense",
+        "b": "hybrid",
+        "metric": "mrr",
+        "n_queries": 88,
+        "improved": 25,
+        "worsened": 8,
+        "unchanged": 55,
+        "mean_diff": 0.069305,
+        "ci_low": 0.016626,
+        "ci_high": 0.123782,
+        "excludes_zero": true,
+        "verdict": "95% interval excludes 0 (difference unlikely to be sampling noise on this query set)"
+      },
+      {
+        "comparison": "Hybrid vs Dense",
+        "a": "dense",
+        "b": "hybrid",
+        "metric": "precision@5",
+        "n_queries": 88,
+        "improved": 28,
+        "worsened": 8,
+        "unchanged": 52,
+        "mean_diff": 0.061364,
+        "ci_low": 0.029545,
+        "ci_high": 0.095455,
+        "excludes_zero": true,
+        "verdict": "95% interval excludes 0 (difference unlikely to be sampling noise on this query set)"
+      },
+      {
+        "comparison": "Hybrid vs Dense",
+        "a": "dense",
+        "b": "hybrid",
+        "metric": "recall@5",
+        "n_queries": 88,
+        "improved": 28,
+        "worsened": 8,
+        "unchanged": 52,
+        "mean_diff": 0.097615,
+        "ci_low": 0.039093,
+        "ci_high": 0.160038,
+        "excludes_zero": true,
+        "verdict": "95% interval excludes 0 (difference unlikely to be sampling noise on this query set)"
+      },
+      {
+        "comparison": "Reranker vs Hybrid",
+        "a": "hybrid",
+        "b": "hybrid_rerank",
+        "metric": "ndcg@5",
+        "n_queries": 88,
+        "improved": 47,
+        "worsened": 36,
+        "unchanged": 5,
+        "mean_diff": 0.042131,
+        "ci_low": 0.007676,
+        "ci_high": 0.080049,
+        "excludes_zero": true,
+        "verdict": "95% interval excludes 0 (difference unlikely to be sampling noise on this query set)"
+      },
+      {
+        "comparison": "Reranker vs Hybrid",
+        "a": "hybrid",
+        "b": "hybrid_rerank",
+        "metric": "mrr",
+        "n_queries": 88,
+        "improved": 19,
+        "worsened": 5,
+        "unchanged": 64,
+        "mean_diff": 0.084267,
+        "ci_low": 0.034077,
+        "ci_high": 0.138433,
+        "excludes_zero": true,
+        "verdict": "95% interval excludes 0 (difference unlikely to be sampling noise on this query set)"
+      },
+      {
+        "comparison": "Reranker vs Hybrid",
+        "a": "hybrid",
+        "b": "hybrid_rerank",
+        "metric": "precision@5",
+        "n_queries": 88,
+        "improved": 20,
+        "worsened": 20,
+        "unchanged": 48,
+        "mean_diff": 0.002273,
+        "ci_low": -0.034091,
+        "ci_high": 0.036364,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Reranker vs Hybrid",
+        "a": "hybrid",
+        "b": "hybrid_rerank",
+        "metric": "recall@5",
+        "n_queries": 88,
+        "improved": 20,
+        "worsened": 20,
+        "unchanged": 48,
+        "mean_diff": 0.00322,
+        "ci_low": -0.048106,
+        "ci_high": 0.055411,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Filter vs Reranker",
+        "a": "hybrid_rerank",
+        "b": "hybrid_rerank_filter",
+        "metric": "ndcg@5",
+        "n_queries": 88,
+        "improved": 1,
+        "worsened": 0,
+        "unchanged": 87,
+        "mean_diff": 0.000691,
+        "ci_low": 0.0,
+        "ci_high": 0.002072,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Filter vs Reranker",
+        "a": "hybrid_rerank",
+        "b": "hybrid_rerank_filter",
+        "metric": "mrr",
+        "n_queries": 88,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 88,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Filter vs Reranker",
+        "a": "hybrid_rerank",
+        "b": "hybrid_rerank_filter",
+        "metric": "precision@5",
+        "n_queries": 88,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 88,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      },
+      {
+        "comparison": "Filter vs Reranker",
+        "a": "hybrid_rerank",
+        "b": "hybrid_rerank_filter",
+        "metric": "recall@5",
+        "n_queries": 88,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 88,
+        "mean_diff": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0,
+        "excludes_zero": false,
+        "verdict": "95% interval includes 0: no significance claim"
+      }
+    ],
+    "unjudged_note": "ranks 6-10 of new queries may contain unjudged chunks; judged@K is in the pooling coverage"
+  },
+  "review_progress": {
+    "status": "not_started",
+    "queue_items": 1793,
+    "required_items": 1790,
+    "human_reviewed_items": 0,
+    "pending_items": 1793,
+    "fully_human_reviewed_queries": [],
+    "partially_reviewed_queries": []
+  }
+}

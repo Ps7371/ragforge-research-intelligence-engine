@@ -1,0 +1,555 @@
+{
+  "generated_at": "2026-12-19T13:49:30+00:00",
+  "schema_version": 1,
+  "tokenizer": {
+    "name": "BAAI/bge-small-en-v1.5",
+    "counts": "tokens without special tokens, truncation or padding"
+  },
+  "parameters": {
+    "target_tokens": 450,
+    "overlap_tokens": 50,
+    "min_fill_ratio": 0.6
+  },
+  "embedding_model_limit": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "max_seq_length": 512,
+    "special_tokens_per_sequence": 2,
+    "max_content_tokens": 510,
+    "chunks_exceeding_limit_including_special_tokens": 0,
+    "max_chunk_tokens_including_special_tokens": 452
+  },
+  "summary": {
+    "source_documents": 50,
+    "documents_unreadable_or_failed": 0,
+    "total_chunks": 4161,
+    "min_chunk_tokens": 29,
+    "max_chunk_tokens": 450,
+    "avg_chunk_tokens": 388.7,
+    "median_chunk_tokens": 406,
+    "total_source_characters": 5583429,
+    "total_source_tokens": 1505407,
+    "total_chunk_tokens": 1617396,
+    "empty_chunks": 0,
+    "chunks_over_target": 0,
+    "chunks_under_50_tokens": 2,
+    "chunks_above_embedding_limit": {
+      "256": 4061,
+      "384": 2634,
+      "512": 0
+    },
+    "duplicate_chunk_ids": 0,
+    "documents_with_zero_chunks": [],
+    "documents_with_uncovered_text": []
+  },
+  "per_category_chunks": {
+    "AI Agents and Evaluation": 371,
+    "Deep Learning and Transformers": 262,
+    "Large Language Models": 1104,
+    "Machine Learning": 1357,
+    "NLP and Information Retrieval": 342,
+    "Retrieval-Augmented Generation": 725
+  },
+  "unreadable_inputs": [],
+  "documents": [
+    {
+      "arxiv_id": "1407.5416",
+      "category": "NLP and Information Retrieval",
+      "extraction_status": "ok",
+      "pages": 6,
+      "source_chars": 32327,
+      "source_tokens": 7720,
+      "chunks": 23,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "1811.03392",
+      "category": "Machine Learning",
+      "extraction_status": "ok",
+      "pages": 16,
+      "source_chars": 41838,
+      "source_tokens": 9666,
+      "chunks": 26,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "1901.03415",
+      "category": "Machine Learning",
+      "extraction_status": "ok",
+      "pages": 40,
+      "source_chars": 120125,
+      "source_tokens": 33190,
+      "chunks": 94,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "1908.00868",
+      "category": "Machine Learning",
+      "extraction_status": "ok",
+      "pages": 10,
+      "source_chars": 35951,
+      "source_tokens": 9458,
+      "chunks": 26,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "1908.04211",
+      "category": "Deep Learning and Transformers",
+      "extraction_status": "ok",
+      "pages": 35,
+      "source_chars": 86058,
+      "source_tokens": 21118,
+      "chunks": 59,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2003.04974",
+      "category": "Deep Learning and Transformers",
+      "extraction_status": "ok",
+      "pages": 7,
+      "source_chars": 25256,
+      "source_tokens": 6232,
+      "chunks": 17,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2006.00123",
+      "category": "Machine Learning",
+      "extraction_status": "ok",
+      "pages": 8,
+      "source_chars": 41938,
+      "source_tokens": 9307,
+      "chunks": 25,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2007.14870",
+      "category": "Machine Learning",
+      "extraction_status": "ok",
+      "pages": 15,
+      "source_chars": 35195,
+      "source_tokens": 8259,
+      "chunks": 24,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2103.00112",
+      "category": "Deep Learning and Transformers",
+      "extraction_status": "ok",
+      "pages": 14,
+      "source_chars": 42478,
+      "source_tokens": 11530,
+      "chunks": 32,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2107.02192",
+      "category": "Deep Learning and Transformers",
+      "extraction_status": "ok",
+      "pages": 21,
+      "source_chars": 72631,
+      "source_tokens": 19764,
+      "chunks": 55,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2109.08133",
+      "category": "NLP and Information Retrieval",
+      "extraction_status": "ok",
+      "pages": 12,
+      "source_chars": 49996,
+      "source_tokens": 12480,
+      "chunks": 33,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2109.10452",
+      "category": "Machine Learning",
+      "extraction_status": "ok",
+      "pages": 49,
+      "source_chars": 97015,
+      "source_tokens": 26492,
+      "chunks": 72,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2202.08417",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 26,
+      "source_chars": 96837,
+      "source_tokens": 25346,
+      "chunks": 71,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2203.11163",
+      "category": "NLP and Information Retrieval",
+      "extraction_status": "ok",
+      "pages": 11,
+      "source_chars": 44271,
+      "source_tokens": 11382,
+      "chunks": 31,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2205.03273",
+      "category": "NLP and Information Retrieval",
+      "extraction_status": "ok",
+      "pages": 7,
+      "source_chars": 28089,
+      "source_tokens": 7249,
+      "chunks": 20,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2305.05364",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 15,
+      "source_chars": 65798,
+      "source_tokens": 17340,
+      "chunks": 47,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2305.06983",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 24,
+      "source_chars": 91312,
+      "source_tokens": 22132,
+      "chunks": 60,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2306.03314",
+      "category": "AI Agents and Evaluation",
+      "extraction_status": "ok",
+      "pages": 11,
+      "source_chars": 48172,
+      "source_tokens": 9440,
+      "chunks": 26,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2307.05782",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 47,
+      "source_chars": 129706,
+      "source_tokens": 31925,
+      "chunks": 89,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2309.03409",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 42,
+      "source_chars": 150685,
+      "source_tokens": 37733,
+      "chunks": 105,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2309.09836",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 5,
+      "source_chars": 24612,
+      "source_tokens": 6973,
+      "chunks": 19,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2309.12862",
+      "category": "Deep Learning and Transformers",
+      "extraction_status": "ok",
+      "pages": 17,
+      "source_chars": 63451,
+      "source_tokens": 15201,
+      "chunks": 44,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2310.10683",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 50,
+      "source_chars": 127559,
+      "source_tokens": 36447,
+      "chunks": 100,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2310.11340",
+      "category": "Machine Learning",
+      "extraction_status": "ok",
+      "pages": 14,
+      "source_chars": 37286,
+      "source_tokens": 8906,
+      "chunks": 24,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2311.09410",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 18,
+      "source_chars": 57317,
+      "source_tokens": 13807,
+      "chunks": 38,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2312.03815",
+      "category": "AI Agents and Evaluation",
+      "extraction_status": "ok",
+      "pages": 35,
+      "source_chars": 138124,
+      "source_tokens": 32170,
+      "chunks": 91,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2312.04556",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 13,
+      "source_chars": 43826,
+      "source_tokens": 11648,
+      "chunks": 33,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2402.09269",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 10,
+      "source_chars": 50988,
+      "source_tokens": 12752,
+      "chunks": 36,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2402.11035",
+      "category": "NLP and Information Retrieval",
+      "extraction_status": "ok",
+      "pages": 15,
+      "source_chars": 45923,
+      "source_tokens": 10577,
+      "chunks": 30,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2403.15137",
+      "category": "AI Agents and Evaluation",
+      "extraction_status": "ok",
+      "pages": 4,
+      "source_chars": 21407,
+      "source_tokens": 4376,
+      "chunks": 12,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2406.00030",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 17,
+      "source_chars": 59686,
+      "source_tokens": 15294,
+      "chunks": 43,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2406.13138",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 22,
+      "source_chars": 84959,
+      "source_tokens": 18722,
+      "chunks": 51,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2409.02668",
+      "category": "Machine Learning",
+      "extraction_status": "ok",
+      "pages": 674,
+      "source_chars": 1156446,
+      "source_tokens": 389964,
+      "chunks": 1066,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2410.13919",
+      "category": "AI Agents and Evaluation",
+      "extraction_status": "ok",
+      "pages": 6,
+      "source_chars": 18038,
+      "source_tokens": 4286,
+      "chunks": 12,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2412.15246",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 18,
+      "source_chars": 109593,
+      "source_tokens": 29637,
+      "chunks": 81,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2501.09223",
+      "category": "Large Language Models",
+      "extraction_status": "ok",
+      "pages": 315,
+      "source_chars": 849416,
+      "source_tokens": 203365,
+      "chunks": 562,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2501.15915",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 11,
+      "source_chars": 70106,
+      "source_tokens": 17156,
+      "chunks": 46,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2501.17486",
+      "category": "Deep Learning and Transformers",
+      "extraction_status": "ok",
+      "pages": 9,
+      "source_chars": 28083,
+      "source_tokens": 7073,
+      "chunks": 20,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2502.11705",
+      "category": "AI Agents and Evaluation",
+      "extraction_status": "ok",
+      "pages": 31,
+      "source_chars": 133075,
+      "source_tokens": 36977,
+      "chunks": 103,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2503.17507",
+      "category": "NLP and Information Retrieval",
+      "extraction_status": "ok",
+      "pages": 6,
+      "source_chars": 26727,
+      "source_tokens": 6609,
+      "chunks": 18,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2504.01883",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 12,
+      "source_chars": 46993,
+      "source_tokens": 10780,
+      "chunks": 29,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2504.03524",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 28,
+      "source_chars": 96221,
+      "source_tokens": 24329,
+      "chunks": 70,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2506.17671",
+      "category": "Deep Learning and Transformers",
+      "extraction_status": "ok",
+      "pages": 14,
+      "source_chars": 50518,
+      "source_tokens": 12604,
+      "chunks": 35,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2509.14956",
+      "category": "AI Agents and Evaluation",
+      "extraction_status": "ok",
+      "pages": 23,
+      "source_chars": 81269,
+      "source_tokens": 19921,
+      "chunks": 53,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2605.19344",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 31,
+      "source_chars": 90691,
+      "source_tokens": 23574,
+      "chunks": 66,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2605.30102",
+      "category": "AI Agents and Evaluation",
+      "extraction_status": "ok",
+      "pages": 30,
+      "source_chars": 105906,
+      "source_tokens": 26800,
+      "chunks": 74,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2610.16440",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 8,
+      "source_chars": 39779,
+      "source_tokens": 9650,
+      "chunks": 27,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2610.29722",
+      "category": "Retrieval-Augmented Generation",
+      "extraction_status": "ok",
+      "pages": 102,
+      "source_chars": 355550,
+      "source_tokens": 90972,
+      "chunks": 256,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2610.40122",
+      "category": "NLP and Information Retrieval",
+      "extraction_status": "ok",
+      "pages": 32,
+      "source_chars": 108182,
+      "source_tokens": 31677,
+      "chunks": 88,
+      "uncovered_chars": 0
+    },
+    {
+      "arxiv_id": "2612.18472",
+      "category": "NLP and Information Retrieval",
+      "extraction_status": "ok",
+      "pages": 34,
+      "source_chars": 126020,
+      "source_tokens": 35397,
+      "chunks": 99,
+      "uncovered_chars": 0
+    }
+  ]
+}

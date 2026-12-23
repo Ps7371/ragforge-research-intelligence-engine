@@ -1,0 +1,141 @@
+{
+ "locked": true,
+ "label": "AI-annotated, seed-anchored evaluation; no human validation.",
+ "configuration": {
+  "name": "hybrid_rerank_filter_pool20",
+  "description": "production pipeline of Phases 9-12 with the cross-encoder pool reduced from 50 to 20 candidates; nothing else changed",
+  "bm25": {
+   "library": "rank-bm25 BM25Okapi",
+   "k1": 1.5,
+   "b": 0.75,
+   "stemming": false,
+   "candidates": 100
+  },
+  "dense": {
+   "model": "BAAI/bge-small-en-v1.5",
+   "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "dimensions": 384,
+   "query_instruction": "Represent this sentence for searching relevant passages: ",
+   "candidates": 100
+  },
+  "fusion": {
+   "method": "reciprocal rank fusion",
+   "rrf_k": 60
+  },
+  "reranker": {
+   "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+   "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+   "rerank_candidates": 20,
+   "score": "raw logit rounded to 4 decimals",
+   "tie_rule": "ascending canonical position",
+   "overlength": "error"
+  },
+  "rank_blending": null,
+  "front_matter_adjustment": null,
+  "bibliography_filter": {
+   "enabled": true,
+   "threshold": 0.55,
+   "strong_margin": 0.15,
+   "min_chars": 200,
+   "filter_pool_factor": 3,
+   "filter_pool_at_top_k_10": 20
+  },
+  "top_k_evaluated": 10
+ },
+ "configuration_sha256": "e1f4664c9b2fcff1bbd8b56221da3ffffead50c9207495b03dddbe3c6816c0f7",
+ "dataset": {
+  "version": "v3",
+  "path": "D:\\AI-Engineering\\PROJECTS\\rag-pipeline-from-scratch\\data\\evaluation\\evaluation_dataset_v3.jsonl",
+  "sha256": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6",
+  "population": "99 answerable development questions (v3)"
+ },
+ "inputs": {
+  "chunks_sha256": "0447bf5ad312d41ca4c9dc3c175f5d3e1013ff3636994809947f1a379792aac1",
+  "embeddings_dir": "D:\\AI-Engineering\\PROJECTS\\rag-pipeline-from-scratch\\storage\\embeddings",
+  "preregistration_sha256": "557a321f628956166883664bdbe8a76ae3470fc69cfb3c1735e0f2966f7ce879",
+  "stage4_grade_layer_sha256": "50c85f86c5489f2aeb01c1a937f4f81fbaf399658aafed7d91401359442ab94f",
+  "frozen_rankings_sha256": "61cbaadb6460267535070b07b61d6823e643d4b133a58cb83b986ac7c6850a71",
+  "candidate_cache_sha256": "1719ac0fb11abfbf1071bf89862705ca48cf53054cb47e2c43e51e1cf55410bc"
+ },
+ "development_metrics_primary_view": {
+  "selected": {
+   "hit_rate@1": 0.828283,
+   "hit_rate@3": 0.939394,
+   "hit_rate@5": 0.979798,
+   "precision@5": 0.486869,
+   "recall@5": 0.623628,
+   "mrr": 0.891751,
+   "ndcg@5": 0.759841,
+   "ndcg@10": 0.802122,
+   "map@10": 0.641913,
+   "judged@10": 1.0
+  },
+  "baseline_pool50": {
+   "hit_rate@1": 0.828283,
+   "hit_rate@3": 0.939394,
+   "hit_rate@5": 0.979798,
+   "precision@5": 0.486869,
+   "recall@5": 0.620261,
+   "mrr": 0.891751,
+   "ndcg@5": 0.755477,
+   "ndcg@10": 0.795675,
+   "map@10": 0.640415,
+   "judged@10": 1.0
+  },
+  "paired_delta_vs_baseline": {
+   "hit_rate@1": {
+    "n": 99,
+    "mean_diff": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "excludes_zero": false,
+    "resamples": 2000,
+    "seed": 0,
+    "confidence": 0.95
+   },
+   "mrr": {
+    "n": 99,
+    "mean_diff": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "excludes_zero": false,
+    "resamples": 2000,
+    "seed": 0,
+    "confidence": 0.95
+   },
+   "ndcg@5": {
+    "n": 99,
+    "mean_diff": 0.004364,
+    "ci_low": -0.000284,
+    "ci_high": 0.009703,
+    "excludes_zero": false,
+    "resamples": 2000,
+    "seed": 0,
+    "confidence": 0.95
+   },
+   "ndcg@10": {
+    "n": 99,
+    "mean_diff": 0.006447,
+    "ci_low": 5.8e-05,
+    "ci_high": 0.013074,
+    "excludes_zero": true,
+    "resamples": 2000,
+    "seed": 0,
+    "confidence": 0.95
+   }
+  }
+ },
+ "latency_ms_per_query": {
+  "selected": 1461.3,
+  "baseline": 3626.0
+ },
+ "evidence_of_quality_gain": "none claimed: pool 20 preserves quality within the pre-registered tolerance; the gain is latency",
+ "not_adopted": {
+  "B1_rrf_1to1": "see docs/phase13_stage4_optimization.md",
+  "B2_rrf_1to2": "see docs/phase13_stage4_optimization.md",
+  "B3_minmax_0.5": "see docs/phase13_stage4_optimization.md",
+  "F1_metadata_only": "see docs/phase13_stage4_optimization.md",
+  "bge-reranker-base": "see docs/phase13_stage4_optimization.md"
+ },
+ "downstream_note": "src/reranker.py is unchanged (default pool 50); Stage 5 must run with rerank_candidates=20 (RetrievalSettings.rerank_candidates)"
+}

@@ -1,0 +1,40 @@
+{
+  "splits_manifest_version": 1,
+  "status": "DRAFT - sealed_test is NOT sealed",
+  "written_at": "2026-12-20T05:05:15+00:00",
+  "development": {
+    "dataset_version": "v3",
+    "dataset_semver": "3.0.0",
+    "dataset_file": "evaluation_dataset_v3.jsonl",
+    "sha256": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6",
+    "queries": 120,
+    "query_ids_sha256": "011b94a19a8482b1cb7ebea8412fbac557a36640ce7b9cd259b5d8a3914657da",
+    "role": "all tuning, error analysis and experiment selection",
+    "seen_by_phase12_analysis": 104,
+    "new_in_phase13_not_yet_seen_by_error_analysis": 16
+  },
+  "sealed_test": {
+    "status": "unsealed_candidate",
+    "dataset_file": "final_test_v1.jsonl",
+    "sha256": "f245b6af0d62206be39cd4406319bbe3693dfea70dffd2dc22ffe368324cfe02",
+    "query_ids_sha256": "9d887981968f0306cba074d804a52805867605bfcea414b88b3b943660e48425",
+    "queries": 72,
+    "answerable": 56,
+    "unanswerable": 16,
+    "sealed_at": null,
+    "role": "one-time final evaluation in Stage 6; never used for tuning",
+    "label_status": {
+      "judgments": 65,
+      "judgment_source": "seed_chunk_review (65 of 65)",
+      "kind": "provisional_ai_author_labels",
+      "used_for_final_metrics": false,
+      "rule": "excluded from final benchmark metrics until superseded by independent pooled AI grades; human-reviewed grades are reported separately; human_reviewed=0"
+    }
+  },
+  "rules": [
+    "development and sealed sets share no query id and no near-duplicate question (checked 2026-12-20, 0 overlaps)",
+    "no sealed metric is computed before Stage 6",
+    "sealed access is logged in sealed_access_log.jsonl"
+  ],
+  "seal_command_run": false
+}

@@ -1,0 +1,459 @@
+{
+  "provenance": {
+    "generated_at": "2026-12-19T19:00:41Z",
+    "dataset": {
+      "path": "evaluation_dataset.jsonl",
+      "sha256": "02de8c3b776b6f94f9ca753b59aef3cfc2993617ccd8ae586556cd7ba6347dae",
+      "version": "1.0.0",
+      "summary": {
+        "queries": 36,
+        "answerable": 32,
+        "unanswerable": 4,
+        "judgments": 367,
+        "judged_relevant_chunks": 159,
+        "human_reviewed_queries": 0,
+        "by_category": {
+          "AI Agents and Evaluation": 5,
+          "Deep Learning and Transformers": 7,
+          "Large Language Models": 6,
+          "Machine Learning": 5,
+          "NLP and Information Retrieval": 5,
+          "Retrieval-Augmented Generation": 8
+        },
+        "by_type": {
+          "comparison": 4,
+          "conceptual": 12,
+          "factual": 6,
+          "multi_passage": 3,
+          "technical": 7,
+          "unanswerable": 4
+        },
+        "by_difficulty": {
+          "easy": 4,
+          "hard": 7,
+          "medium": 25
+        }
+      }
+    },
+    "chunks": {
+      "path": "data/processed/chunks.jsonl",
+      "sha256": "0447bf5ad312d41ca4c9dc3c175f5d3e1013ff3636994809947f1a379792aac1",
+      "count": 4161,
+      "matches_embedding_manifest": true
+    },
+    "embeddings": {
+      "manifest": "storage/embeddings/embedding_manifest.json",
+      "manifest_sha256": "154e3f39e5343b7c2f7f5605c03a274a1c3e0dfe1bf2d5e6b9c58954d06d303a",
+      "model": "BAAI/bge-small-en-v1.5",
+      "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "dimension": 384,
+      "embeddings_sha256": "0962cdf8f7a34ed804e384a6ab05943d23d298cf90b7d97693f2888d2562c65d"
+    },
+    "reranker": {
+      "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+    },
+    "bm25": {
+      "library": "rank-bm25 (Lucene-IDF variant), k1=1.5, b=0.75 as configured in src/bm25_retrieval.py"
+    },
+    "hybrid": {
+      "method": "Reciprocal Rank Fusion, k=60, 100 candidates from each retriever"
+    },
+    "settings": {
+      "top_k": 10,
+      "ks": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "rerank_candidates": 50,
+      "filter_pool_factor": 3,
+      "filter_pool": 30,
+      "repeats": 2
+    },
+    "arguments": {
+      "mode": "performance",
+      "queries": null,
+      "limit": null,
+      "configs": [
+        "bm25",
+        "dense",
+        "hybrid",
+        "hybrid_rerank",
+        "hybrid_rerank_filter"
+      ],
+      "generate": false,
+      "llm_judge": false
+    },
+    "python": "3.13.3",
+    "packages": {
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "rank-bm25": "0.2.2",
+      "torch": "2.16.0"
+    }
+  },
+  "cold_start_s": {
+    "bm25": 2.382373,
+    "dense": 11.303564,
+    "hybrid": 0.04683,
+    "rerank": 3.492109,
+    "filter": 0.021825
+  },
+  "cold_start_note": "first call of each component in the order bm25, dense, hybrid, rerank, filter; later components reuse earlier loads (hybrid reuses the BM25/dense indexes), so each figure is the INCREMENTAL cold cost",
+  "iterations": 3,
+  "queries": 36,
+  "warm_latency_s": {
+    "bm25": {
+      "n": 108,
+      "mean": 0.014918,
+      "median": 0.013981,
+      "p95": 0.021373,
+      "min": 0.009424,
+      "max": 0.028271
+    },
+    "dense": {
+      "n": 108,
+      "mean": 0.027901,
+      "median": 0.026266,
+      "p95": 0.040516,
+      "min": 0.020551,
+      "max": 0.06578
+    },
+    "hybrid_candidates": {
+      "n": 108,
+      "mean": 0.045437,
+      "median": 0.044176,
+      "p95": 0.05748,
+      "min": 0.031129,
+      "max": 0.131002
+    },
+    "rerank": {
+      "n": 108,
+      "mean": 3.41357,
+      "median": 3.436156,
+      "p95": 3.579589,
+      "min": 2.553464,
+      "max": 3.623488
+    },
+    "bibliography_filter": {
+      "n": 108,
+      "mean": 0.024152,
+      "median": 0.022765,
+      "p95": 0.034617,
+      "min": 0.012935,
+      "max": 0.056288
+    },
+    "total_retrieval_pipeline": {
+      "n": 108,
+      "mean": 3.483201,
+      "median": 3.507102,
+      "p95": 3.64683,
+      "min": 2.607209,
+      "max": 3.755528
+    }
+  },
+  "per_query_median_latency_s": {
+    "q001": {
+      "bm25": 0.010193,
+      "dense": 0.025183,
+      "hybrid_candidates": 0.038119,
+      "rerank": 3.475777,
+      "bibliography_filter": 0.017841,
+      "total_retrieval_pipeline": 3.534612
+    },
+    "q002": {
+      "bm25": 0.012042,
+      "dense": 0.024799,
+      "hybrid_candidates": 0.041204,
+      "rerank": 3.473388,
+      "bibliography_filter": 0.022056,
+      "total_retrieval_pipeline": 3.537386
+    },
+    "q003": {
+      "bm25": 0.013829,
+      "dense": 0.025423,
+      "hybrid_candidates": 0.045889,
+      "rerank": 3.400196,
+      "bibliography_filter": 0.035116,
+      "total_retrieval_pipeline": 3.487669
+    },
+    "q004": {
+      "bm25": 0.013133,
+      "dense": 0.02786,
+      "hybrid_candidates": 0.045194,
+      "rerank": 3.417992,
+      "bibliography_filter": 0.024088,
+      "total_retrieval_pipeline": 3.491016
+    },
+    "q005": {
+      "bm25": 0.014859,
+      "dense": 0.028473,
+      "hybrid_candidates": 0.044121,
+      "rerank": 3.494076,
+      "bibliography_filter": 0.022461,
+      "total_retrieval_pipeline": 3.55995
+    },
+    "q006": {
+      "bm25": 0.013107,
+      "dense": 0.025256,
+      "hybrid_candidates": 0.044163,
+      "rerank": 3.407369,
+      "bibliography_filter": 0.024429,
+      "total_retrieval_pipeline": 3.472756
+    },
+    "q007": {
+      "bm25": 0.018715,
+      "dense": 0.026213,
+      "hybrid_candidates": 0.052612,
+      "rerank": 3.378206,
+      "bibliography_filter": 0.023306,
+      "total_retrieval_pipeline": 3.462
+    },
+    "q008": {
+      "bm25": 0.018016,
+      "dense": 0.029467,
+      "hybrid_candidates": 0.044232,
+      "rerank": 3.314241,
+      "bibliography_filter": 0.023584,
+      "total_retrieval_pipeline": 3.378198
+    },
+    "q009": {
+      "bm25": 0.015862,
+      "dense": 0.026608,
+      "hybrid_candidates": 0.046261,
+      "rerank": 3.315293,
+      "bibliography_filter": 0.020353,
+      "total_retrieval_pipeline": 3.397077
+    },
+    "q010": {
+      "bm25": 0.023023,
+      "dense": 0.026868,
+      "hybrid_candidates": 0.051177,
+      "rerank": 3.353891,
+      "bibliography_filter": 0.020629,
+      "total_retrieval_pipeline": 3.427494
+    },
+    "q011": {
+      "bm25": 0.0129,
+      "dense": 0.025971,
+      "hybrid_candidates": 0.040885,
+      "rerank": 3.410411,
+      "bibliography_filter": 0.020327,
+      "total_retrieval_pipeline": 3.47184
+    },
+    "q012": {
+      "bm25": 0.017892,
+      "dense": 0.024662,
+      "hybrid_candidates": 0.044877,
+      "rerank": 3.205332,
+      "bibliography_filter": 0.017814,
+      "total_retrieval_pipeline": 3.268051
+    },
+    "q013": {
+      "bm25": 0.016225,
+      "dense": 0.024943,
+      "hybrid_candidates": 0.048374,
+      "rerank": 3.432533,
+      "bibliography_filter": 0.026149,
+      "total_retrieval_pipeline": 3.504819
+    },
+    "q014": {
+      "bm25": 0.014392,
+      "dense": 0.024977,
+      "hybrid_candidates": 0.043859,
+      "rerank": 3.481286,
+      "bibliography_filter": 0.024168,
+      "total_retrieval_pipeline": 3.549353
+    },
+    "q015": {
+      "bm25": 0.017228,
+      "dense": 0.032216,
+      "hybrid_candidates": 0.048922,
+      "rerank": 3.528366,
+      "bibliography_filter": 0.0223,
+      "total_retrieval_pipeline": 3.59815
+    },
+    "q016": {
+      "bm25": 0.02072,
+      "dense": 0.026286,
+      "hybrid_candidates": 0.048662,
+      "rerank": 3.540048,
+      "bibliography_filter": 0.021524,
+      "total_retrieval_pipeline": 3.609651
+    },
+    "q017": {
+      "bm25": 0.013903,
+      "dense": 0.025426,
+      "hybrid_candidates": 0.045277,
+      "rerank": 3.546427,
+      "bibliography_filter": 0.022467,
+      "total_retrieval_pipeline": 3.613415
+    },
+    "q018": {
+      "bm25": 0.012558,
+      "dense": 0.027541,
+      "hybrid_candidates": 0.040019,
+      "rerank": 3.434789,
+      "bibliography_filter": 0.033378,
+      "total_retrieval_pipeline": 3.520454
+    },
+    "q019": {
+      "bm25": 0.013921,
+      "dense": 0.029419,
+      "hybrid_candidates": 0.043659,
+      "rerank": 3.47446,
+      "bibliography_filter": 0.022254,
+      "total_retrieval_pipeline": 3.537413
+    },
+    "q020": {
+      "bm25": 0.011257,
+      "dense": 0.024696,
+      "hybrid_candidates": 0.038821,
+      "rerank": 3.484055,
+      "bibliography_filter": 0.022559,
+      "total_retrieval_pipeline": 3.546236
+    },
+    "q021": {
+      "bm25": 0.010816,
+      "dense": 0.024619,
+      "hybrid_candidates": 0.040102,
+      "rerank": 3.461903,
+      "bibliography_filter": 0.024048,
+      "total_retrieval_pipeline": 3.528472
+    },
+    "q022": {
+      "bm25": 0.011095,
+      "dense": 0.025637,
+      "hybrid_candidates": 0.040006,
+      "rerank": 3.44724,
+      "bibliography_filter": 0.023754,
+      "total_retrieval_pipeline": 3.509386
+    },
+    "q023": {
+      "bm25": 0.017175,
+      "dense": 0.027282,
+      "hybrid_candidates": 0.047311,
+      "rerank": 3.465247,
+      "bibliography_filter": 0.024459,
+      "total_retrieval_pipeline": 3.538789
+    },
+    "q024": {
+      "bm25": 0.017651,
+      "dense": 0.028663,
+      "hybrid_candidates": 0.047473,
+      "rerank": 3.496512,
+      "bibliography_filter": 0.022111,
+      "total_retrieval_pipeline": 3.563201
+    },
+    "q025": {
+      "bm25": 0.010672,
+      "dense": 0.025985,
+      "hybrid_candidates": 0.039145,
+      "rerank": 3.51248,
+      "bibliography_filter": 0.025619,
+      "total_retrieval_pipeline": 3.577276
+    },
+    "q026": {
+      "bm25": 0.014934,
+      "dense": 0.026554,
+      "hybrid_candidates": 0.055507,
+      "rerank": 3.386078,
+      "bibliography_filter": 0.021407,
+      "total_retrieval_pipeline": 3.441515
+    },
+    "q027": {
+      "bm25": 0.019959,
+      "dense": 0.029927,
+      "hybrid_candidates": 0.048894,
+      "rerank": 3.511309,
+      "bibliography_filter": 0.021484,
+      "total_retrieval_pipeline": 3.582559
+    },
+    "q028": {
+      "bm25": 0.016348,
+      "dense": 0.028827,
+      "hybrid_candidates": 0.047075,
+      "rerank": 3.404033,
+      "bibliography_filter": 0.02126,
+      "total_retrieval_pipeline": 3.490449
+    },
+    "q029": {
+      "bm25": 0.014031,
+      "dense": 0.025312,
+      "hybrid_candidates": 0.043626,
+      "rerank": 3.496421,
+      "bibliography_filter": 0.024205,
+      "total_retrieval_pipeline": 3.56343
+    },
+    "q030": {
+      "bm25": 0.012924,
+      "dense": 0.026963,
+      "hybrid_candidates": 0.044189,
+      "rerank": 3.447766,
+      "bibliography_filter": 0.020829,
+      "total_retrieval_pipeline": 3.517646
+    },
+    "q031": {
+      "bm25": 0.009452,
+      "dense": 0.023032,
+      "hybrid_candidates": 0.03311,
+      "rerank": 3.248315,
+      "bibliography_filter": 0.022251,
+      "total_retrieval_pipeline": 3.307941
+    },
+    "q032": {
+      "bm25": 0.012252,
+      "dense": 0.027321,
+      "hybrid_candidates": 0.041559,
+      "rerank": 3.328181,
+      "bibliography_filter": 0.023353,
+      "total_retrieval_pipeline": 3.39782
+    },
+    "q033": {
+      "bm25": 0.011517,
+      "dense": 0.027185,
+      "hybrid_candidates": 0.034517,
+      "rerank": 3.269884,
+      "bibliography_filter": 0.020076,
+      "total_retrieval_pipeline": 3.322851
+    },
+    "q034": {
+      "bm25": 0.012698,
+      "dense": 0.026804,
+      "hybrid_candidates": 0.040984,
+      "rerank": 3.326323,
+      "bibliography_filter": 0.029335,
+      "total_retrieval_pipeline": 3.401987
+    },
+    "q035": {
+      "bm25": 0.015653,
+      "dense": 0.02772,
+      "hybrid_candidates": 0.045421,
+      "rerank": 3.315525,
+      "bibliography_filter": 0.027917,
+      "total_retrieval_pipeline": 3.383244
+    },
+    "q036": {
+      "bm25": 0.017553,
+      "dense": 0.027727,
+      "hybrid_candidates": 0.048022,
+      "rerank": 3.339064,
+      "bibliography_filter": 0.018125,
+      "total_retrieval_pipeline": 3.402917
+    }
+  },
+  "stage_definitions": {
+    "bm25": "BM25 search, top 10",
+    "dense": "dense search incl. query embedding, top 10",
+    "hybrid_candidates": "hybrid RRF search, top 50 (runs BM25 + dense internally)",
+    "rerank": "cross-encoder over the hybrid candidates, keeping 30 (retrieval not included)",
+    "bibliography_filter": "select_context_chunks over those 30, keeping 10",
+    "total_retrieval_pipeline": "hybrid_candidates + rerank + bibliography_filter executed back to back, timed end to end"
+  },
+  "llm": {
+    "measured": false,
+    "reason": "no generation was run (no API calls were made)"
+  }
+}

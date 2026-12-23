@@ -1,0 +1,297 @@
+{
+  "generated_at": "2026-12-19T13:46:46+00:00",
+  "purpose": "chunk configuration comparison for one embedding model (experiment, not canonical)",
+  "model": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "max_seq_length": 512,
+    "max_position_embeddings": 512,
+    "tokenizer_model_max_length": 512,
+    "tokenizer_class": "BertTokenizer",
+    "lowercases_input": true,
+    "special_tokens_per_sequence": 2,
+    "max_content_tokens": 510,
+    "embedding_dim": 384,
+    "source": "sentence_bert_config.json / config.json / tokenizer_config.json"
+  },
+  "chunker": {
+    "module": "src.chunk_documents",
+    "min_fill_ratio": 0.6,
+    "tokens_counted_with": "BAAI/bge-small-en-v1.5"
+  },
+  "unreadable_inputs": [],
+  "baseline_for_relative_costs": "500/100",
+  "configurations": [
+    {
+      "target_tokens": 500,
+      "overlap_tokens": 100,
+      "total_chunks": 4154,
+      "tokens": {
+        "min": 10,
+        "max": 500,
+        "avg": 434.1,
+        "median": 453.0,
+        "p10": 345,
+        "p90": 495
+      },
+      "model_limit": {
+        "max_seq_length": 512,
+        "counted_with_special_tokens": true,
+        "chunks_exceeding_limit": 0,
+        "max_tokens_with_special_tokens": 502,
+        "chunks_within_16_tokens_of_limit": 501
+      },
+      "overlap": {
+        "nominal_pct_of_target": 20.0,
+        "measured_overlap_tokens": 297658,
+        "measured_pct_of_chunk_tokens": 16.51,
+        "extra_embedding_cost_pct": 19.77,
+        "mean_overlap_tokens_per_later_chunk": 72.5,
+        "later_chunks_with_zero_overlap": 258
+      },
+      "small_chunks": {
+        "under_100_tokens": 5,
+        "under_50_tokens": 1,
+        "pct_under_100": 0.12
+      },
+      "structure": {
+        "pct_chunks_ending_at_paragraph_boundary": 80.14,
+        "chunk_boundaries": 4104,
+        "boundaries_inside_a_paragraph": 825,
+        "hard_cuts_mid_paragraph_without_overlap": 112,
+        "pct_boundaries_that_are_hard_cuts": 2.73,
+        "chunks_spanning_multiple_pages": 2420,
+        "top2_documents_share_of_chunks_pct": 39.46
+      },
+      "compute": {
+        "total_content_tokens_embedded": 1803065,
+        "total_tokens_with_special_tokens": 1811373,
+        "unique_source_tokens": 1505407,
+        "attention_cost_proxy_sum_len_squared": 806400939,
+        "relative_tokens_vs_baseline": 1.0,
+        "relative_attention_vs_baseline": 1.0
+      },
+      "per_category_chunks": {
+        "AI Agents and Evaluation": 367,
+        "Deep Learning and Transformers": 261,
+        "Large Language Models": 1102,
+        "Machine Learning": 1366,
+        "NLP and Information Retrieval": 344,
+        "Retrieval-Augmented Generation": 714
+      },
+      "integrity": {
+        "source_documents": 50,
+        "total_source_characters": 5583429,
+        "empty_chunks": 0,
+        "duplicate_chunk_ids": 0,
+        "documents_with_zero_chunks": [],
+        "coverage_failures": [],
+        "exact_source_coverage": true,
+        "chunk_ids_deterministic_across_two_runs": true,
+        "chunks_fingerprint_sha256": "b5569956e653a8a204fa651b86ce8b50358689352b857fdd6b09206dcd14e279"
+      },
+      "seconds": 32.6,
+      "chunks_file": "data\\processed\\experiments\\bge_small_en_v1_5_chunking\\t500_o100\\chunks.jsonl"
+    },
+    {
+      "target_tokens": 450,
+      "overlap_tokens": 50,
+      "total_chunks": 4161,
+      "tokens": {
+        "min": 29,
+        "max": 450,
+        "avg": 388.7,
+        "median": 406,
+        "p10": 306,
+        "p90": 445
+      },
+      "model_limit": {
+        "max_seq_length": 512,
+        "counted_with_special_tokens": true,
+        "chunks_exceeding_limit": 0,
+        "max_tokens_with_special_tokens": 452,
+        "chunks_within_16_tokens_of_limit": 0
+      },
+      "overlap": {
+        "nominal_pct_of_target": 11.11,
+        "measured_overlap_tokens": 111989,
+        "measured_pct_of_chunk_tokens": 6.92,
+        "extra_embedding_cost_pct": 7.44,
+        "mean_overlap_tokens_per_later_chunk": 27.2,
+        "later_chunks_with_zero_overlap": 753
+      },
+      "small_chunks": {
+        "under_100_tokens": 10,
+        "under_50_tokens": 2,
+        "pct_under_100": 0.24
+      },
+      "structure": {
+        "pct_chunks_ending_at_paragraph_boundary": 77.39,
+        "chunk_boundaries": 4111,
+        "boundaries_inside_a_paragraph": 941,
+        "hard_cuts_mid_paragraph_without_overlap": 277,
+        "pct_boundaries_that_are_hard_cuts": 6.74,
+        "chunks_spanning_multiple_pages": 2153,
+        "top2_documents_share_of_chunks_pct": 39.13
+      },
+      "compute": {
+        "total_content_tokens_embedded": 1617396,
+        "total_tokens_with_special_tokens": 1625718,
+        "unique_source_tokens": 1505407,
+        "attention_cost_proxy_sum_len_squared": 649394052,
+        "relative_tokens_vs_baseline": 0.898,
+        "relative_attention_vs_baseline": 0.805
+      },
+      "per_category_chunks": {
+        "AI Agents and Evaluation": 371,
+        "Deep Learning and Transformers": 262,
+        "Large Language Models": 1104,
+        "Machine Learning": 1357,
+        "NLP and Information Retrieval": 342,
+        "Retrieval-Augmented Generation": 725
+      },
+      "integrity": {
+        "source_documents": 50,
+        "total_source_characters": 5583429,
+        "empty_chunks": 0,
+        "duplicate_chunk_ids": 0,
+        "documents_with_zero_chunks": [],
+        "coverage_failures": [],
+        "exact_source_coverage": true,
+        "chunk_ids_deterministic_across_two_runs": true,
+        "chunks_fingerprint_sha256": "0447bf5ad312d41ca4c9dc3c175f5d3e1013ff3636994809947f1a379792aac1"
+      },
+      "seconds": 33.0,
+      "chunks_file": "data\\processed\\experiments\\bge_small_en_v1_5_chunking\\t450_o50\\chunks.jsonl"
+    },
+    {
+      "target_tokens": 350,
+      "overlap_tokens": 50,
+      "total_chunks": 5542,
+      "tokens": {
+        "min": 10,
+        "max": 350,
+        "avg": 298.4,
+        "median": 312.5,
+        "p10": 234,
+        "p90": 345
+      },
+      "model_limit": {
+        "max_seq_length": 512,
+        "counted_with_special_tokens": true,
+        "chunks_exceeding_limit": 0,
+        "max_tokens_with_special_tokens": 352,
+        "chunks_within_16_tokens_of_limit": 0
+      },
+      "overlap": {
+        "nominal_pct_of_target": 14.29,
+        "measured_overlap_tokens": 148049,
+        "measured_pct_of_chunk_tokens": 8.95,
+        "extra_embedding_cost_pct": 9.83,
+        "mean_overlap_tokens_per_later_chunk": 27.0,
+        "later_chunks_with_zero_overlap": 1078
+      },
+      "small_chunks": {
+        "under_100_tokens": 35,
+        "under_50_tokens": 8,
+        "pct_under_100": 0.63
+      },
+      "structure": {
+        "pct_chunks_ending_at_paragraph_boundary": 70.59,
+        "chunk_boundaries": 5492,
+        "boundaries_inside_a_paragraph": 1630,
+        "hard_cuts_mid_paragraph_without_overlap": 473,
+        "pct_boundaries_that_are_hard_cuts": 8.61,
+        "chunks_spanning_multiple_pages": 2244,
+        "top2_documents_share_of_chunks_pct": 39.12
+      },
+      "compute": {
+        "total_content_tokens_embedded": 1653456,
+        "total_tokens_with_special_tokens": 1664540,
+        "unique_source_tokens": 1505407,
+        "attention_cost_proxy_sum_len_squared": 512390352,
+        "relative_tokens_vs_baseline": 0.919,
+        "relative_attention_vs_baseline": 0.635
+      },
+      "per_category_chunks": {
+        "AI Agents and Evaluation": 493,
+        "Deep Learning and Transformers": 341,
+        "Large Language Models": 1467,
+        "Machine Learning": 1810,
+        "NLP and Information Retrieval": 462,
+        "Retrieval-Augmented Generation": 969
+      },
+      "integrity": {
+        "source_documents": 50,
+        "total_source_characters": 5583429,
+        "empty_chunks": 0,
+        "duplicate_chunk_ids": 0,
+        "documents_with_zero_chunks": [],
+        "coverage_failures": [],
+        "exact_source_coverage": true,
+        "chunk_ids_deterministic_across_two_runs": true,
+        "chunks_fingerprint_sha256": "7b995302a666f093dbc1972a6cb865aa99d5305b5e8759f4165bd8ab4682e336"
+      },
+      "seconds": 33.3,
+      "chunks_file": "data\\processed\\experiments\\bge_small_en_v1_5_chunking\\t350_o50\\chunks.jsonl"
+    }
+  ],
+  "canonical_chunks_remeasured_with_model_tokenizer": {
+    "target_tokens": null,
+    "overlap_tokens": null,
+    "total_chunks": 4154,
+    "tokens": {
+      "min": 10,
+      "max": 500,
+      "avg": 434.1,
+      "median": 453.0,
+      "p10": 345,
+      "p90": 495
+    },
+    "model_limit": {
+      "max_seq_length": 512,
+      "counted_with_special_tokens": true,
+      "chunks_exceeding_limit": 0,
+      "max_tokens_with_special_tokens": 502,
+      "chunks_within_16_tokens_of_limit": 498
+    },
+    "overlap": {
+      "nominal_pct_of_target": null,
+      "measured_overlap_tokens": 297639,
+      "measured_pct_of_chunk_tokens": 16.51,
+      "extra_embedding_cost_pct": 19.77,
+      "mean_overlap_tokens_per_later_chunk": 72.5,
+      "later_chunks_with_zero_overlap": 258
+    },
+    "small_chunks": {
+      "under_100_tokens": 5,
+      "under_50_tokens": 1,
+      "pct_under_100": 0.12
+    },
+    "structure": {
+      "pct_chunks_ending_at_paragraph_boundary": null,
+      "chunk_boundaries": 0,
+      "boundaries_inside_a_paragraph": 0,
+      "hard_cuts_mid_paragraph_without_overlap": 0,
+      "pct_boundaries_that_are_hard_cuts": null,
+      "chunks_spanning_multiple_pages": 2421,
+      "top2_documents_share_of_chunks_pct": 39.46
+    },
+    "compute": {
+      "total_content_tokens_embedded": 1803046,
+      "total_tokens_with_special_tokens": 1811354,
+      "unique_source_tokens": 1505407,
+      "attention_cost_proxy_sum_len_squared": 806249458,
+      "relative_tokens_vs_baseline": 1.0,
+      "relative_attention_vs_baseline": 1.0
+    },
+    "per_category_chunks": {
+      "AI Agents and Evaluation": 367,
+      "Deep Learning and Transformers": 261,
+      "Large Language Models": 1102,
+      "Machine Learning": 1366,
+      "NLP and Information Retrieval": 344,
+      "Retrieval-Augmented Generation": 714
+    },
+    "note": "existing canonical chunks.jsonl (chunked with the MPNet tokenizer at 500/100), re-counted with the model tokenizer; read-only"
+  }
+}

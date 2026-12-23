@@ -1,0 +1,22 @@
+{
+  "package": "dev",
+  "dataset_sha256": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6",
+  "built_at": "2026-12-19T21:17:07+00:00",
+  "items": 2069,
+  "queries": 120,
+  "required_items": 2066,
+  "first_pass_items_priority_ge_7": 894,
+  "items_by_reason": {
+    "formula_heavy_chunk": 224,
+    "multi_passage_question": 210,
+    "pooled_top5": 1076,
+    "reranker_top5_change": 434,
+    "system_disagreement": 600,
+    "unanswerable_question": 404
+  },
+  "estimated_minutes_first_pass": 372,
+  "estimated_minutes_required": 861,
+  "estimated_minutes_all": 862,
+  "seconds_per_item_assumed": 25,
+  "orphaned_human_rows_preserved": 0
+}

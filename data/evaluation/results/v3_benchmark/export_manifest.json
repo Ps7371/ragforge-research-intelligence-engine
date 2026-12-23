@@ -1,0 +1,74 @@
+{
+ "banner": "AI-annotated, seed-anchored evaluation; no human validation.",
+ "label": "development set v3 (120 questions)",
+ "metrics_included": true,
+ "queries": 120,
+ "answerable": 99,
+ "unanswerable": 21,
+ "configs": [
+  "bm25",
+  "dense",
+  "hybrid",
+  "hybrid_rerank",
+  "hybrid_rerank_filter"
+ ],
+ "retrieval_settings": {
+  "top_k": 10,
+  "ks": [
+   1,
+   3,
+   5,
+   10
+  ],
+  "rerank_candidates": 50,
+  "filter_pool_factor": 3,
+  "filter_pool": 30,
+  "repeats": 1
+ },
+ "ks": [
+  1,
+  3,
+  5,
+  10
+ ],
+ "label_summary": {
+  "labels_by_layer": {
+   "seed": 72,
+   "pooled": 1937,
+   "keyword": 132
+  },
+  "labelled_pairs": 2069,
+  "seed_labels_with_blind_second_opinion": 72,
+  "seed_labels_without_second_opinion": 0,
+  "conflicts": {
+   "agree": 69,
+   "grade_differs": 2,
+   "relevance_flip": 1
+  },
+  "possibly_answerable_unanswerable": [
+   "q113"
+  ]
+ },
+ "input_sha256": {
+  "dataset": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6",
+  "extra_grades": "be3fee56668bcd60771353dad6ac5fa9c2daa9f5e9b7f2ccb69158d45b8a6290",
+  "runs_phase12": "611c0c92dcb042b7f71a93eee3320fa532d3e0a001e84f1744eb885709104a1c",
+  "runs_phase13_dev": "4294d8cfd0c05365fa12c4a710345ee09f281e50bfffb5258c4cfb91f5380d13"
+ },
+ "human_reviewed_labels": 0,
+ "queries_included": {
+  "bm25|primary": 99,
+  "bm25|no_seed": 99,
+  "dense|primary": 99,
+  "dense|no_seed": 99,
+  "hybrid|primary": 99,
+  "hybrid|no_seed": 99,
+  "hybrid_rerank|primary": 99,
+  "hybrid_rerank|no_seed": 99,
+  "hybrid_rerank_filter|primary": 99,
+  "hybrid_rerank_filter|no_seed": 99
+ },
+ "abstention_report": "abstention.json",
+ "independent_verifier": "verify_export_standalone.py (standard library only; python verify_export_standalone.py)",
+ "dataset_sha256": "6bb05636f85281959c0115eb0bec5122ef8346bfd72246f402bb394cabd769d6"
+}

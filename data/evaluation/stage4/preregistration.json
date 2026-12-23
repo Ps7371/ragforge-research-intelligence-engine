@@ -1,0 +1,74 @@
+{
+  "title": "Phase 13 Stage 4 pre-registration: fixed before any Stage 4 result was computed",
+  "label": "AI-annotated, seed-anchored evaluation; no human validation.",
+  "data_policy": "development dataset v3 only; sealed questions, labels, rankings and metrics are never read; no paid API; no generation calls",
+  "baseline": {
+    "name": "hybrid_rerank_filter",
+    "definition": "hybrid RRF (k=60, 100+100 candidates) -> top 50 -> cross-encoder/ms-marco-MiniLM-L-6-v2 -> top 30 of the reranked list -> bibliography filter -> top 10",
+    "rerank_candidates": 50,
+    "filter_pool": 30,
+    "top_k": 10
+  },
+  "population": "the 99 answerable questions of development set v3; metrics from the primary label view (seed + AI pooled + stage-4 AI layer); the no_seed view is a robustness check",
+  "tie_breaking": "scores are rounded to 4 decimals; ties go to the better hybrid rank, then the lower canonical position",
+  "experiments": {
+    "E1_rank_blend": {
+      "change": "final order within the 50-candidate pool = blend of hybrid rank and MiniLM cross-encoder rank/score; filter and top-k unchanged",
+      "variants": {
+        "B1_rrf_1to1": "score = 1/(60+hybrid_rank) + 1/(60+ce_rank)",
+        "B2_rrf_1to2": "score = 1/(60+hybrid_rank) + 2/(60+ce_rank)",
+        "B3_minmax_0.5": "score = 0.5*minmax(hybrid RRF rank score proxy 1/(60+hybrid_rank)) + 0.5*minmax(ce_logit), min-max over the 50 candidates of the query"
+      },
+      "preference_if_several_pass": ["B1_rrf_1to1", "B3_minmax_0.5", "B2_rrf_1to2"],
+      "note": "preference order is by simplicity (fewest choices), not by result. Three variants are three comparisons; this is reported."
+    },
+    "E2_alternative_cross_encoder": {
+      "model": "BAAI/bge-reranker-base",
+      "change": "swap the cross-encoder; candidate generation (hybrid top 50), filter and top-k unchanged",
+      "pilot": "12 answerable questions chosen by sorted id at positions round(i*98/11), i=0..11; MiniLM and the new model are timed on identical pools",
+      "pilot_stop_rule": "stop and document if the median warm latency of the new model for a 50-candidate query exceeds 20 s; the full evaluation otherwise runs on all 99 questions",
+      "latency_pass": "mean warm per-query rerank latency at pool 50 <= 2.0 x MiniLM at pool 50 (otherwise a quality/latency trade-off, not adopted by default)"
+    },
+    "E3_pool_depth": {
+      "variants": [50, 30, 20],
+      "applies_to": "MiniLM (baseline model) and, if E2 completes, the alternative model; scores of a 50-pool are restricted to the first N hybrid ranks (a cross-encoder scores each pair independently)",
+      "quality_tolerance": "versus pool 50: no loss larger than 0.010 in ndcg@5, ndcg@10, mrr, precision@5; hit@1 net loss <= 1 question; the 95% paired CI of delta ndcg@10 must include 0 or be positive",
+      "latency": "measured separately, fresh, on a fixed subset (every 5th answerable question by sorted id, ~20 questions), 1 warm run after 1 warm-up, same session",
+      "choose": "the smallest pool that meets the tolerance AND reduces measured mean latency by at least 20% versus pool 50"
+    },
+    "E4_front_matter_adjustment": {
+      "front_matter_definition": "chunk page_start <= 1 or chunk_index <= 2 (metadata only; the Stage 3 definition, made after reading failures: a post-hoc hypothesis)",
+      "penalty": "-1.0 cross-encoder logit (fixed in advance, not tuned)",
+      "variants": {
+        "F1_metadata_only": "penalty on every front-matter chunk",
+        "F2_metadata_unless_overview": "penalty on front-matter chunks unless the question contains an overview-intent term"
+      },
+      "overview_terms": ["overview", "summar", "main contribution", "contributions", "abstract", "what is the paper about", "what does the paper", "goal of the paper", "paper's goal", "paper's main", "this paper"],
+      "term_list_validation": "report, before looking at ranking effects, how many dev questions with a front-matter relevant chunk match the list and how many others match; the list is not edited after that",
+      "preference_if_both_pass": ["F2_metadata_unless_overview", "F1_metadata_only"],
+      "extra_bar": "post-hoc hypothesis on the same dev set it came from: the CI for delta ndcg@5 OR delta mrr must exclude 0 (not only the point gain) and answer-bearing front-matter relevant chunks must not be demoted out of the top 3 for more than 1 question"
+    }
+  },
+  "adopt_worthy_rule": {
+    "applies_to": "E1, E4 variants and E2 (single changes versus the baseline at pool 50)",
+    "all_of": [
+      "95% paired bootstrap CI (2000 resamples, seed 0) of delta ndcg@10 OR delta mrr excludes 0 in the positive direction",
+      "net hit@1 gain >= 3 questions and top-1 gains > top-1 losses",
+      "delta ndcg@5 >= 0 and no category with >= 5 questions loses more than 0.05 mean ndcg@5",
+      "judged coverage@10 = 1.0 after the stage-4 AI grading layer",
+      "reproducible: delta ndcg@5 has the same sign in the first and the second half of the answerable questions (sorted id), in the no_seed view, and under bootstrap seeds 0, 1, 2",
+      "latency within tolerance (see E2; E1/E3/E4 add < 5 ms per query)"
+    ],
+    "otherwise": "reported as no evidence of benefit; nothing is adopted"
+  },
+  "combination": "at most one combined configuration: only single changes that were adopt-worthy, evaluated once with the same rule",
+  "final_selection": "among baseline and adopt-worthy configurations, prefer the simplest one whose quality is not significantly worse than the best on ndcg@5, mrr and hit@1 and whose latency is lower; highest ndcg@10 alone is not a criterion",
+  "grading": {
+    "scope": "every chunk that appears in the top 10 of any pre-registered configuration for a development question and has no judgment in the existing label layers",
+    "blindness": "grader sees question, reference answer and expected key points, and the chunk text only; no system name, score, rank or seed grade",
+    "scale": "existing 0-3 relevance scale (0 not relevant, 1 partially relevant, 2 relevant, 3 highly relevant)",
+    "second_opinion": "two independent blind graders on every new chunk; a third blind grader when the two disagree on relevance (grade >= 2 vs < 2) or differ by 2 or more; a one-grade difference on the same side of the threshold takes the lower grade",
+    "storage": "append-only separate layer file; original labels and provenance untouched; unjudged is never grade 0",
+    "ranking_independence": "rankings are computed and frozen before any new grade is created, so grades cannot influence which candidates a configuration returns"
+  }
+}

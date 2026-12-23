@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-20T05:05:15+00:00",
+  "reference": "protected_files_phase12_reference.sha256.txt (recovered from the Phase 12 working directory; taken 2026-12-19 23:30 local, before Phase 12)",
+  "entries": 14,
+  "all_match": true,
+  "per_file": {
+    "data\\processed\\chunks.jsonl": true,
+    "data\\processed\\chunking_report.json": true,
+    "storage\\embeddings\\chunk_embeddings.npy": true,
+    "storage\\embeddings\\chunk_embedding_map.jsonl": true,
+    "storage\\embeddings\\embedding_manifest.json": true,
+    "src\\bm25_retrieval.py": true,
+    "src\\dense_retrieval.py": true,
+    "src\\hybrid_retrieval.py": true,
+    "src\\reranker.py": true,
+    "src\\embed_chunks.py": true,
+    "tests\\test_bm25_retrieval.py": true,
+    "tests\\test_dense_retrieval.py": true,
+    "tests\\test_hybrid_retrieval.py": true,
+    "tests\\test_reranker.py": true
+  }
+}

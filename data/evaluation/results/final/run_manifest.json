@@ -1,0 +1,29 @@
+{
+ "banner": "AI-annotated, seed-anchored evaluation; no human validation.",
+ "evaluated_at": "2026-12-20T07:39:06+00:00",
+ "inputs_sha256": {
+  "sealed_dataset": "f245b6af0d62206be39cd4406319bbe3693dfea70dffd2dc22ffe368324cfe02",
+  "seal_manifest": "97a218f04fbdc731587f1a67602dc4941e72ae119e4ea2169f3083b3fedf5d54",
+  "sealed_pooled_grades": "45761a95b388ff81bf84220ee9afc1935b5e04d55f45c35cfea922746d4a75e2",
+  "stage2_frozen_runs": "8af07d34d55621110f3bbe438b9a3f519cfe505274ddb27f12c0f0c82a954ac0",
+  "locked_config_manifest": "2c29d46c1fbcd05000c19d5d7d7fcb9e21b175ee4cd31986c962b6530fc412be",
+  "frozen_thresholds": "369e87cf5fabd5dac905c8a7b3d738c35afc813d67daf1ec489663dedaec6310",
+  "runs_pool20": "33cd4892d3ec05492923216efd4cd88a8f666ff2f9afcf7ac22a6d82d652622a",
+  "runs_pool50": "8bf0f4df33123795002181ad62b319fe1d943b460c62087e75f386727c0d64eb",
+  "runs_pool30": "ba32b202b4fa949025e5b09f5169275e44ebdb9e69a9ceae80b182dfc5e6e52b",
+  "chunks": "0447bf5ad312d41ca4c9dc3c175f5d3e1013ff3636994809947f1a379792aac1"
+ },
+ "configuration_sha256": "e1f4664c9b2fcff1bbd8b56221da3ffffead50c9207495b03dddbe3c6816c0f7",
+ "machine": {
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.3",
+  "logical_cpus": 16,
+  "cpu": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics",
+  "physical_cores": 8,
+  "logical_processors": 16,
+  "ram_gb": 15.3,
+  "torch": "2.16.0+cpu",
+  "torch_threads": 8,
+  "device": "cpu"
+ }
+}

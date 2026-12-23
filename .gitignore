@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Collected papers: PDFs are re-downloadable from the metadata; keep them out of git
+data/raw/*.pdf
+data/raw/*.part
+
+# Logs
+logs/
+
+# Generated storage (keep the folders, ignore their contents)
+storage/chunks/*
+storage/embeddings/*
+!storage/chunks/.gitkeep
+!storage/embeddings/.gitkeep
+*.npy
+*.npz
+*.faiss
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sealed held-out benchmark: never published (only the saved aggregate results under data/evaluation/results/final are)
+data/evaluation/sealed_test/
+
+# NOTE: the rest of data/evaluation is intentionally NOT ignored.

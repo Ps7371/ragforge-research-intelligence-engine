@@ -1,0 +1,1413 @@
+{
+  "generated_at": "2026-12-19T13:14:41+00:00",
+  "total_papers": 50,
+  "papers": [
+    {
+      "arxiv_id": "2306.03314",
+      "version": "v1",
+      "title": "Multi-Agent Collaboration: Harnessing the Power of Intelligent LLM Agents",
+      "authors": [
+        "Yashar Talebirad",
+        "Amirhossein Nadiri"
+      ],
+      "abstract": "In this paper, we present a novel framework for enhancing the capabilities of large language models (LLMs) by leveraging the power of multi-agent systems. Our framework introduces a collaborative environment where multiple intelligent agent components, each with distinctive attributes and roles, work together to handle complex tasks more efficiently and effectively. We demonstrate the practicality and versatility of our framework through case studies in artificial general intelligence (AGI), specifically focusing on the Auto-GPT and BabyAGI models. We also examine the \"Gorilla\" model, which integrates external APIs into the LLM. Our framework addresses limitations and challenges such as looping issues, security risks, scalability, system evaluation, and ethical considerations. By modeling various domains such as courtroom simulations and software development scenarios, we showcase the potential applications and benefits of our proposed multi-agent system. Our framework provides an avenue for advancing the capabilities and performance of LLMs through collaboration and knowledge exchange among intelligent agents.",
+      "published": "2023-06-05T23:55:37+00:00",
+      "updated": "2023-06-05T23:55:37+00:00",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2306.03314v1",
+      "topic": "agents_eval",
+      "topic_label": "AI Agents and Evaluation",
+      "pdf_path": "data/raw/2306.03314v1.pdf",
+      "pdf_size_bytes": 205755,
+      "pdf_pages": 11,
+      "pdf_sha256": "a5a3acfa89208dafcac204e828b8081f391afd322c3af6806a89ae6de301e4a4",
+      "downloaded_at": "2026-12-19T13:12:37+00:00"
+    },
+    {
+      "arxiv_id": "2312.03815",
+      "version": "v2",
+      "title": "LLM as OS, Agents as Apps: Envisioning AIOS, Agents and the AIOS-Agent Ecosystem",
+      "authors": [
+        "Yingqiang Ge",
+        "Yujie Ren",
+        "Wenyue Hua",
+        "Shuyuan Xu",
+        "Juntao Tan",
+        "Yongfeng Zhang"
+      ],
+      "abstract": "This paper envisions a revolutionary AIOS-Agent ecosystem, where Large Language Model (LLM) serves as the (Artificial) Intelligent Operating System (IOS, or AIOS)--an operating system \"with soul\". Upon this foundation, a diverse range of LLM-based AI Agent Applications (Agents, or AAPs) are developed, enriching the AIOS-Agent ecosystem and signaling a paradigm shift from the traditional OS-APP ecosystem. We envision that LLM's impact will not be limited to the AI application level, instead, it will in turn revolutionize the design and implementation of computer system, architecture, software, and programming language, featured by several main concepts: LLM as OS (system-level), Agents as Applications (application-level), Natural Language as Programming Interface (user-level), and Tools as Devices/Libraries (hardware/middleware-level). We begin by introducing the architecture of traditional OS. Then we formalize a conceptual framework for AIOS through \"LLM as OS (LLMOS)\", drawing analogies between AIOS and traditional OS: LLM is likened to OS kernel, context window to memory, external storage to file system, hardware tools to peripheral devices, software tools to programming libraries, and user prompts to user commands. Subsequently, we introduce the new AIOS-Agent Ecosystem, where users can easily program Agent Applications (AAPs) using natural language, democratizing the development of software, which is different from the traditional OS-APP ecosystem. Following this, we explore the diverse scope of Agent Applications. We delve into both single-agent and multi-agent systems, as well as human-agent interaction. Lastly, drawing on the insights from traditional OS-APP ecosystem, we propose a roadmap for the evolution of the AIOS-Agent ecosystem. This roadmap is designed to guide the future research and development, suggesting systematic progresses of AIOS and its Agent applications.",
+      "published": "2023-12-06T18:50:26+00:00",
+      "updated": "2023-12-09T18:10:39+00:00",
+      "primary_category": "cs.OS",
+      "categories": [
+        "cs.OS",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2312.03815v2",
+      "topic": "agents_eval",
+      "topic_label": "AI Agents and Evaluation",
+      "pdf_path": "data/raw/2312.03815v2.pdf",
+      "pdf_size_bytes": 10026487,
+      "pdf_pages": 35,
+      "pdf_sha256": "c332cd13bdfa00bc6e8234dd357aa702fd9d82a1bbb3fdd26c1bfc5510a8d425",
+      "downloaded_at": "2026-12-19T13:05:24+00:00"
+    },
+    {
+      "arxiv_id": "2403.15137",
+      "version": "v1",
+      "title": "CACA Agent: Capability Collaboration based AI Agent",
+      "authors": [
+        "Peng Xu",
+        "Haoran Wang",
+        "Chuang Wang",
+        "Xu Liu"
+      ],
+      "abstract": "As AI Agents based on Large Language Models (LLMs) have shown potential in practical applications across various fields, how to quickly deploy an AI agent and how to conveniently expand the application scenario of AI agents has become a challenge. Previous studies mainly focused on implementing all the reasoning capabilities of AI agents within a single LLM, which often makes the model more complex and also reduces the extensibility of AI agent functionality. In this paper, we propose CACA Agent (Capability Collaboration based AI Agent), using an open architecture inspired by service computing. CACA Agent integrates a set of collaborative capabilities to implement AI Agents, not only reducing the dependence on a single LLM, but also enhancing the extensibility of both the planning abilities and the tools available to AI agents. Utilizing the proposed system, we present a demo to illustrate the operation and the application scenario extension of CACA Agent.",
+      "published": "2024-03-22T11:42:47+00:00",
+      "updated": "2024-03-22T11:42:47+00:00",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2403.15137v1",
+      "topic": "agents_eval",
+      "topic_label": "AI Agents and Evaluation",
+      "pdf_path": "data/raw/2403.15137v1.pdf",
+      "pdf_size_bytes": 625757,
+      "pdf_pages": 4,
+      "pdf_sha256": "48ed18ad4b6179fa95bc497f169e1393ecb315537cfb0779b8b9bf06d6846158",
+      "downloaded_at": "2026-12-19T13:12:22+00:00"
+    },
+    {
+      "arxiv_id": "2410.13919",
+      "version": "v2",
+      "title": "LLM Agent Honeypot: Monitoring AI Hacking Agents in the Wild",
+      "authors": [
+        "Reworr",
+        "Dmitrii Volkov"
+      ],
+      "abstract": "Attacks powered by Large Language Model (LLM) agents represent a growing threat to modern cybersecurity. To address this concern, we present LLM Honeypot, a system designed to monitor autonomous AI hacking agents. By augmenting a standard SSH honeypot with prompt injection and time-based analysis techniques, our framework aims to distinguish LLM agents among all attackers. Over a trial deployment of about three months in a public environment, we collected 8,130,731 hacking attempts and 8 potential AI agents. Our work demonstrates the emergence of AI-driven threats and their current level of usage, serving as an early warning of malicious LLM agents in the wild.",
+      "published": "2024-10-17T09:25:28+00:00",
+      "updated": "2025-02-10T22:06:36+00:00",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2410.13919v2",
+      "topic": "agents_eval",
+      "topic_label": "AI Agents and Evaluation",
+      "pdf_path": "data/raw/2410.13919v2.pdf",
+      "pdf_size_bytes": 549189,
+      "pdf_pages": 6,
+      "pdf_sha256": "b8dba0cb91bc30e274a2be4fb6d597d0d5343f4538f4b869f21c186824d9230c",
+      "downloaded_at": "2026-12-19T13:12:34+00:00"
+    },
+    {
+      "arxiv_id": "2502.11705",
+      "version": "v2",
+      "title": "LLM Agents Making Agent Tools",
+      "authors": [
+        "Georg Wölflein",
+        "Dyke Ferber",
+        "Daniel Truhn",
+        "Ognjen Arandjelović",
+        "Jakob Nikolas Kather"
+      ],
+      "abstract": "Tool use has turned large language models (LLMs) into powerful agents that can perform complex multi-step tasks by dynamically utilising external software components. However, these tools must be implemented in advance by human developers, hindering the applicability of LLM agents in domains demanding large numbers of highly specialised tools, like in life sciences and medicine. Motivated by the growing trend of scientific studies accompanied by public code repositories, we propose ToolMaker, an agentic framework that autonomously transforms papers with code into LLM-compatible tools. Given a GitHub URL and short task description, ToolMaker autonomously installs dependencies and generates code to perform the task, using a closed-loop self-correction mechanism for debugging. To evaluate our approach, we introduce a benchmark comprising 15 complex computational tasks spanning various domains with over 100 unit tests to assess correctness and robustness. Our method correctly implements 80% of the tasks, substantially outperforming current state-of-the-art software engineering agents. ToolMaker therefore is a step towards fully autonomous agent-based scientific workflows. Our code and benchmark are publicly available at https://github.com/KatherLab/ToolMaker.",
+      "published": "2025-02-17T11:44:11+00:00",
+      "updated": "2025-05-29T18:47:41+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2502.11705v2",
+      "topic": "agents_eval",
+      "topic_label": "AI Agents and Evaluation",
+      "pdf_path": "data/raw/2502.11705v2.pdf",
+      "pdf_size_bytes": 2002304,
+      "pdf_pages": 31,
+      "pdf_sha256": "34997020e1d111dba492a6cd213996446350d0fc77199d13d152f2ebf7b787d6",
+      "downloaded_at": "2026-12-19T13:12:31+00:00"
+    },
+    {
+      "arxiv_id": "2509.14956",
+      "version": "v2",
+      "title": "Sentinel Agents for Secure and Trustworthy Agentic AI in Multi-Agent Systems",
+      "authors": [
+        "Diego Gosmar",
+        "Deborah A. Dahl"
+      ],
+      "abstract": "Multi-agent systems (MAS) built on large language models (LLMs) increasingly share a common conversational space, in which a single adversarial or erroneous message can propagate from one agent to many. This paper proposes Sentinel Agents, a dedicated security layer that monitors inter-agent communication with rule-based checks, behavioral analysis and LLM-based semantic inspection, and reports to a Coordinator Agent that enforces policy, for example by quarantining misbehaving agents. We describe the architecture, its deployment patterns and monitoring layers, and we evaluate a continuous-listener prototype on a balanced corpus of 1,000 synthetic messages (500 attacks across five families and 500 benign messages) with two local LLMs. LLM inspection with Gemma 4 12B reached F1 0.86 at a false-positive rate of 0.11, against 0.38 for rules alone. Combining components by logical OR did not improve on it, while a cascade in which only high-precision rules act on their own matched it. Calibrating the thresholds of the more conservative Qwen3 8B on a development split raised its held-out F1 from 0.56 to 0.80, and on multi-turn conversations the behavioral check detected patterns the rules missed but could not tell legitimate repetition from probing. The value of combining detectors therefore depends on the model, on its calibration and on the aggregation rule, and the results yield practical guidance for deploying Sentinel Agents.",
+      "published": "2025-09-18T13:39:59+00:00",
+      "updated": "2026-11-05T17:05:56+00:00",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2509.14956v2",
+      "topic": "agents_eval",
+      "topic_label": "AI Agents and Evaluation",
+      "pdf_path": "data/raw/2509.14956v2.pdf",
+      "pdf_size_bytes": 2303413,
+      "pdf_pages": 23,
+      "pdf_sha256": "ac199697625e715cd6b7eab845dca970402a0f2f0767e665b3ff42d424d15454",
+      "downloaded_at": "2026-12-19T13:12:26+00:00"
+    },
+    {
+      "arxiv_id": "2605.30102",
+      "version": "v1",
+      "title": "When Cloud Agents Meet Device Agents: Lessons from Hybrid Multi-Agent Systems",
+      "authors": [
+        "Corrado Rainone",
+        "Davide Belli",
+        "Bence Major",
+        "Arash Behboodi"
+      ],
+      "abstract": "The design space of agentic AI inference spans two extremes: frontier large language models (LLMs), typically hosted in the cloud and offering strong performance across a wide range of tasks at substantially high cost, and more cost-efficient small language models (SLMs), which are amenable to on-device inference. Hybrid multi-agent systems (MASs) combining on-device and cloud models offer a promising middle ground, but they also introduce a complex and poorly understood design space in which task accuracy, monetary cost, and edge energy consumption are tightly coupled; in the absence of general design principles, hybrid components, although not the most prevalent choice, are typically introduced through ad hoc decisions tailored to specific domains. In this work, we examine this design space more systematically. We adapt two representative MAS architectures to support hybrid inference and study how individual design choices shift the operating point along the Pareto frontier of power, cost, and performance. Our findings paint a nuanced picture of hybrid MAS design: while SLMs can effectively benefit from LLM assistance, the optimal architecture is highly task-dependent, and greater frontier-level compute does not consistently translate to better performance.",
+      "published": "2026-05-28T15:45:02+00:00",
+      "updated": "2026-05-28T15:45:02+00:00",
+      "primary_category": "cs.MA",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2605.30102v1",
+      "topic": "agents_eval",
+      "topic_label": "AI Agents and Evaluation",
+      "pdf_path": "data/raw/2605.30102v1.pdf",
+      "pdf_size_bytes": 2327710,
+      "pdf_pages": 30,
+      "pdf_sha256": "57ebe1113c0754eb4766a1c9a60840a22e390cadabd026ca6a613af3c1b0318a",
+      "downloaded_at": "2026-12-19T13:12:42+00:00"
+    },
+    {
+      "arxiv_id": "1908.04211",
+      "version": "v4",
+      "title": "On Identifiability in Transformers",
+      "authors": [
+        "Gino Brunner",
+        "Yang Liu",
+        "Damián Pascual",
+        "Oliver Richter",
+        "Massimiliano Ciaramita",
+        "Roger Wattenhofer"
+      ],
+      "abstract": "In this paper we delve deep in the Transformer architecture by investigating two of its core components: self-attention and contextual embeddings. In particular, we study the identifiability of attention weights and token embeddings, and the aggregation of context into hidden tokens. We show that, for sequences longer than the attention head dimension, attention weights are not identifiable. We propose effective attention as a complementary tool for improving explanatory interpretations based on attention. Furthermore, we show that input tokens retain to a large degree their identity across the model. We also find evidence suggesting that identity information is mainly encoded in the angle of the embeddings and gradually decreases with depth. Finally, we demonstrate strong mixing of input information in the generation of contextual embeddings by means of a novel quantification method based on gradient attribution. Overall, we show that self-attention distributions are not directly interpretable and present tools to better understand and further investigate Transformer models.",
+      "published": "2019-08-12T15:48:34+00:00",
+      "updated": "2020-02-07T17:44:52+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/1908.04211v4",
+      "topic": "dl",
+      "topic_label": "Deep Learning and Transformers",
+      "pdf_path": "data/raw/1908.04211v4.pdf",
+      "pdf_size_bytes": 1174109,
+      "pdf_pages": 35,
+      "pdf_sha256": "3ffa343b584517080ec225c94783a616abcf58b7a789629e6250d965650bbe97",
+      "downloaded_at": "2026-12-19T13:13:11+00:00"
+    },
+    {
+      "arxiv_id": "2003.04974",
+      "version": "v1",
+      "title": "Transformer++",
+      "authors": [
+        "Prakhar Thapak",
+        "Prodip Hore"
+      ],
+      "abstract": "Recent advancements in attention mechanisms have replaced recurrent neural networks and its variants for machine translation tasks. Transformer using attention mechanism solely achieved state-of-the-art results in sequence modeling. Neural machine translation based on the attention mechanism is parallelizable and addresses the problem of handling long-range dependencies among words in sentences more effectively than recurrent neural networks. One of the key concepts in attention is to learn three matrices, query, key, and value, where global dependencies among words are learned through linearly projecting word embeddings through these matrices. Multiple query, key, value matrices can be learned simultaneously focusing on a different subspace of the embedded dimension, which is called multi-head in Transformer. We argue that certain dependencies among words could be learned better through an intermediate context than directly modeling word-word dependencies. This could happen due to the nature of certain dependencies or lack of patterns that lend them difficult to be modeled globally using multi-head self-attention. In this work, we propose a new way of learning dependencies through a context in multi-head using convolution. This new form of multi-head attention along with the traditional form achieves better results than Transformer on the WMT 2014 English-to-German and English-to-French translation tasks. We also introduce a framework to learn POS tagging and NER information during the training of encoder which further improves results achieving a new state-of-the-art of 32.1 BLEU, better than existing best by 1.4 BLEU, on the WMT 2014 English-to-German and 44.6 BLEU, better than existing best by 1.1 BLEU, on the WMT 2014 English-to-French translation tasks. We call this Transformer++.",
+      "published": "2020-03-02T13:00:16+00:00",
+      "updated": "2020-03-02T13:00:16+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2003.04974v1",
+      "topic": "dl",
+      "topic_label": "Deep Learning and Transformers",
+      "pdf_path": "data/raw/2003.04974v1.pdf",
+      "pdf_size_bytes": 312833,
+      "pdf_pages": 7,
+      "pdf_sha256": "067c28a9c2912a4240af77f46c0f518324a24ff02d6325fdb630e68886aa4de3",
+      "downloaded_at": "2026-12-19T13:13:20+00:00"
+    },
+    {
+      "arxiv_id": "2103.00112",
+      "version": "v3",
+      "title": "Transformer in Transformer",
+      "authors": [
+        "Kai Han",
+        "An Xiao",
+        "Enhua Wu",
+        "Jianyuan Guo",
+        "Chunjing Xu",
+        "Yunhe Wang"
+      ],
+      "abstract": "Transformer is a new kind of neural architecture which encodes the input data as powerful features via the attention mechanism. Basically, the visual transformers first divide the input images into several local patches and then calculate both representations and their relationship. Since natural images are of high complexity with abundant detail and color information, the granularity of the patch dividing is not fine enough for excavating features of objects in different scales and locations. In this paper, we point out that the attention inside these local patches are also essential for building visual transformers with high performance and we explore a new architecture, namely, Transformer iN Transformer (TNT). Specifically, we regard the local patches (e.g., 16$\\times$16) as \"visual sentences\" and present to further divide them into smaller patches (e.g., 4$\\times$4) as \"visual words\". The attention of each word will be calculated with other words in the given visual sentence with negligible computational costs. Features of both words and sentences will be aggregated to enhance the representation ability. Experiments on several benchmarks demonstrate the effectiveness of the proposed TNT architecture, e.g., we achieve an 81.5% top-1 accuracy on the ImageNet, which is about 1.7% higher than that of the state-of-the-art visual transformer with similar computational cost. The PyTorch code is available at https://github.com/huawei-noah/CV-Backbones, and the MindSpore code is available at https://gitee.com/mindspore/models/tree/master/research/cv/TNT.",
+      "published": "2021-02-27T03:12:16+00:00",
+      "updated": "2021-10-26T02:24:24+00:00",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2103.00112v3",
+      "topic": "dl",
+      "topic_label": "Deep Learning and Transformers",
+      "pdf_path": "data/raw/2103.00112v3.pdf",
+      "pdf_size_bytes": 5541910,
+      "pdf_pages": 14,
+      "pdf_sha256": "9100e100bf55ad79f43b8c7356269d046127e77ac5d2dffcf3ae286d1e8409d0",
+      "downloaded_at": "2026-12-19T13:13:17+00:00"
+    },
+    {
+      "arxiv_id": "2107.02192",
+      "version": "v3",
+      "title": "Long-Short Transformer: Efficient Transformers for Language and Vision",
+      "authors": [
+        "Chen Zhu",
+        "Wei Ping",
+        "Chaowei Xiao",
+        "Mohammad Shoeybi",
+        "Tom Goldstein",
+        "Anima Anandkumar",
+        "Bryan Catanzaro"
+      ],
+      "abstract": "Transformers have achieved success in both language and vision domains. However, it is prohibitively expensive to scale them to long sequences such as long documents or high-resolution images, because self-attention mechanism has quadratic time and memory complexities with respect to the input sequence length. In this paper, we propose Long-Short Transformer (Transformer-LS), an efficient self-attention mechanism for modeling long sequences with linear complexity for both language and vision tasks. It aggregates a novel long-range attention with dynamic projection to model distant correlations and a short-term attention to capture fine-grained local correlations. We propose a dual normalization strategy to account for the scale mismatch between the two attention mechanisms. Transformer-LS can be applied to both autoregressive and bidirectional models without additional complexity. Our method outperforms the state-of-the-art models on multiple tasks in language and vision domains, including the Long Range Arena benchmark, autoregressive language modeling, and ImageNet classification. For instance, Transformer-LS achieves 0.97 test BPC on enwik8 using half the number of parameters than previous method, while being faster and is able to handle 3x as long sequences compared to its full-attention version on the same hardware. On ImageNet, it can obtain the state-of-the-art results (e.g., a moderate size of 55.8M model solely trained on 224x224 ImageNet-1K can obtain Top-1 accuracy 84.1%), while being more scalable on high-resolution images. The source code and models are released at https://github.com/NVIDIA/transformer-ls .",
+      "published": "2021-07-05T18:00:14+00:00",
+      "updated": "2021-12-07T07:23:24+00:00",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG",
+        "cs.MM"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2107.02192v3",
+      "topic": "dl",
+      "topic_label": "Deep Learning and Transformers",
+      "pdf_path": "data/raw/2107.02192v3.pdf",
+      "pdf_size_bytes": 1433882,
+      "pdf_pages": 21,
+      "pdf_sha256": "2f6196ff3b9e7a329ff8810e173b26d9d370c0017b592d96ade646e4f3d0bbbf",
+      "downloaded_at": "2026-12-19T13:05:33+00:00"
+    },
+    {
+      "arxiv_id": "2309.12862",
+      "version": "v4",
+      "title": "Associative Transformer",
+      "authors": [
+        "Yuwei Sun",
+        "Hideya Ochiai",
+        "Zhirong Wu",
+        "Stephen Lin",
+        "Ryota Kanai"
+      ],
+      "abstract": "Emerging from the pairwise attention in conventional Transformers, there is a growing interest in sparse attention mechanisms that align more closely with localized, contextual learning in the biological brain. Existing studies such as the Coordination method employ iterative cross-attention mechanisms with a bottleneck to enable the sparse association of inputs. However, these methods are parameter inefficient and fail in more complex relational reasoning tasks. To this end, we propose Associative Transformer (AiT) to enhance the association among sparsely attended input tokens, improving parameter efficiency and performance in various vision tasks such as classification and relational reasoning. AiT leverages a learnable explicit memory comprising specialized priors that guide bottleneck attentions to facilitate the extraction of diverse localized tokens. Moreover, AiT employs an associative memory-based token reconstruction using a Hopfield energy function. The extensive empirical experiments demonstrate that AiT requires significantly fewer parameters and attention layers outperforming a broad range of sparse Transformer models. Additionally, AiT outperforms the SOTA sparse Transformer models including the Coordination method on the Sort-of-CLEVR dataset.",
+      "published": "2023-09-22T13:37:10+00:00",
+      "updated": "2025-03-11T09:04:22+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "cs.NE"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2309.12862v4",
+      "topic": "dl",
+      "topic_label": "Deep Learning and Transformers",
+      "pdf_path": "data/raw/2309.12862v4.pdf",
+      "pdf_size_bytes": 10472834,
+      "pdf_pages": 17,
+      "pdf_sha256": "e46dcddc139c139c61cac10fd11456975ccf04888db7973d0746f4aae75aa30d",
+      "downloaded_at": "2026-12-19T13:13:35+00:00"
+    },
+    {
+      "arxiv_id": "2501.17486",
+      "version": "v1",
+      "title": "DINT Transformer",
+      "authors": [
+        "Yueyang Cang",
+        "Yuhang Liu",
+        "Xiaoteng Zhang",
+        "Erlu Zhao",
+        "Li Shi"
+      ],
+      "abstract": "DIFF Transformer addresses the issue of irrelevant context interference by introducing a differential attention mechanism that enhances the robustness of local attention. However, it has two critical limitations: the lack of global context modeling, which is essential for identifying globally significant tokens, and numerical instability due to the absence of strict row normalization in the attention matrix. To overcome these challenges, we propose DINT Transformer, which extends DIFF Transformer by incorporating a differential-integral mechanism. By computing global importance scores and integrating them into the attention matrix, DINT Transformer improves its ability to capture global dependencies. Moreover, the unified parameter design enforces row-normalized attention matrices, improving numerical stability. Experimental results demonstrate that DINT Transformer excels in accuracy and robustness across various practical applications, such as long-context language modeling and key information retrieval. These results position DINT Transformer as a highly effective and promising architecture.",
+      "published": "2025-01-29T08:53:29+00:00",
+      "updated": "2025-01-29T08:53:29+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2501.17486v1",
+      "topic": "dl",
+      "topic_label": "Deep Learning and Transformers",
+      "pdf_path": "data/raw/2501.17486v1.pdf",
+      "pdf_size_bytes": 2862619,
+      "pdf_pages": 9,
+      "pdf_sha256": "d6618e11d5c9988664dd75dec57393d9770e52cc89ad7379d45c682a8d252cd9",
+      "downloaded_at": "2026-12-19T13:13:25+00:00"
+    },
+    {
+      "arxiv_id": "2506.17671",
+      "version": "v2",
+      "title": "TPTT: Transforming Pretrained Transformers into Titans",
+      "authors": [
+        "Fabien Furfaro"
+      ],
+      "abstract": "Transformer-based large language models (LLMs) have achieved strong performance across many natural language processing tasks. Nonetheless, their quadratic computational and memory requirements, particularly in self-attention layers, pose challenges for efficient inference on long contexts and for deployment in resource-limited environments. We present TPTT (Transforming Pretrained Transformers into Titans), a framework designed to augment pretrained Transformers with linearized attention (LiZA) and internal memory gating via Memory as Gate (MaG), applied without full retraining. TPTT supports parameter-efficient fine-tuning (LoRA) and integrates with standard toolkits such as Hugging Face Transformers. We evaluated TPTT on several pretrained models, including Llama-1B, OlMoE-1B-7B, Qwen2.5-1.5B, Gemma3-270m, OpenELM-1.3B, and Mistral-7B, in order to assess applicability across architectures of different scales. Experiments on models with approximately 1 billion parameters, evaluated primarily on the MMLU benchmark, suggest potential improvements in both efficiency and accuracy compared to baseline models. For example, Titans-Llama-1B exhibited up to a 20\\% relative increase in Exact Match scores in one-shot evaluation. An additional finding is that it is possible to convert a quadratic-attention model into a purely linear-attention model using the DeltaProduct mechanism. All training runs were carried out with modest computational resources. These preliminary findings indicate that TPTT may help adapt pretrained LLMs for long-context tasks with limited overhead. Further studies on larger models and a broader set of benchmarks will be necessary to evaluate the generality and robustness of the framework. Code is available at https://github.com/fabienfrfr/tptt . Python package at https://pypi.org/project/tptt/ .",
+      "published": "2025-06-21T10:06:07+00:00",
+      "updated": "2025-08-31T14:32:19+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2506.17671v2",
+      "topic": "dl",
+      "topic_label": "Deep Learning and Transformers",
+      "pdf_path": "data/raw/2506.17671v2.pdf",
+      "pdf_size_bytes": 672857,
+      "pdf_pages": 14,
+      "pdf_sha256": "502aabd0f2a58e0f647518255f3c7ed2996fe8e1198f2873e27533a075e96b54",
+      "downloaded_at": "2026-12-19T13:13:39+00:00"
+    },
+    {
+      "arxiv_id": "2305.05364",
+      "version": "v1",
+      "title": "Large Language Model Programs",
+      "authors": [
+        "Imanol Schlag",
+        "Sainbayar Sukhbaatar",
+        "Asli Celikyilmaz",
+        "Wen-tau Yih",
+        "Jason Weston",
+        "Jürgen Schmidhuber",
+        "Xian Li"
+      ],
+      "abstract": "In recent years, large pre-trained language models (LLMs) have demonstrated the ability to follow instructions and perform novel tasks from a few examples. The possibility to parameterise an LLM through such in-context examples widens their capability at a much lower cost than finetuning. We extend this line of reasoning and present a method which further expands the capabilities of an LLM by embedding it within an algorithm or program. To demonstrate the benefits of this approach, we present an illustrative example of evidence-supported question-answering. We obtain a 6.4\\% improvement over the chain of thought baseline through a more algorithmic approach without any finetuning. Furthermore, we highlight recent work from this perspective and discuss the advantages and disadvantages in comparison to the standard approaches.",
+      "published": "2023-05-09T11:55:36+00:00",
+      "updated": "2023-05-09T11:55:36+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2305.05364v1",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2305.05364v1.pdf",
+      "pdf_size_bytes": 611927,
+      "pdf_pages": 15,
+      "pdf_sha256": "da85d6150ca8c0909739e295654f170d8b4e4ab9d1e5074e06e8c8ea2b4d7dcc",
+      "downloaded_at": "2026-12-19T13:13:56+00:00"
+    },
+    {
+      "arxiv_id": "2307.05782",
+      "version": "v2",
+      "title": "Large Language Models",
+      "authors": [
+        "Michael R. Douglas"
+      ],
+      "abstract": "Artificial intelligence is making spectacular progress, and one of the best examples is the development of large language models (LLMs) such as OpenAI's GPT series. In these lectures, written for readers with a background in mathematics or physics, we give a brief history and survey of the state of the art, and describe the underlying transformer architecture in detail. We then explore some current ideas on how LLMs work and how models trained to predict the next word in a text are able to perform other tasks displaying intelligence.",
+      "published": "2023-07-11T20:21:02+00:00",
+      "updated": "2023-10-06T12:13:46+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "hep-th",
+        "math.HO",
+        "physics.comp-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2307.05782v2",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2307.05782v2.pdf",
+      "pdf_size_bytes": 1041912,
+      "pdf_pages": 47,
+      "pdf_sha256": "1d39d3d7ebc60ef3edbc247cfbdb39c2747bd5fe1d798151ccf7ce338fd25ed8",
+      "downloaded_at": "2026-12-19T13:13:46+00:00"
+    },
+    {
+      "arxiv_id": "2309.03409",
+      "version": "v3",
+      "title": "Large Language Models as Optimizers",
+      "authors": [
+        "Chengrun Yang",
+        "Xuezhi Wang",
+        "Yifeng Lu",
+        "Hanxiao Liu",
+        "Quoc V. Le",
+        "Denny Zhou",
+        "Xinyun Chen"
+      ],
+      "abstract": "Optimization is ubiquitous. While derivative-based algorithms have been powerful tools for various problems, the absence of gradient imposes challenges on many real-world applications. In this work, we propose Optimization by PROmpting (OPRO), a simple and effective approach to leverage large language models (LLMs) as optimizers, where the optimization task is described in natural language. In each optimization step, the LLM generates new solutions from the prompt that contains previously generated solutions with their values, then the new solutions are evaluated and added to the prompt for the next optimization step. We first showcase OPRO on linear regression and traveling salesman problems, then move on to our main application in prompt optimization, where the goal is to find instructions that maximize the task accuracy. With a variety of LLMs, we demonstrate that the best prompts optimized by OPRO outperform human-designed prompts by up to 8% on GSM8K, and by up to 50% on Big-Bench Hard tasks. Code at https://github.com/google-deepmind/opro.",
+      "published": "2023-09-07T00:07:15+00:00",
+      "updated": "2024-04-15T07:50:32+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2309.03409v3",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2309.03409v3.pdf",
+      "pdf_size_bytes": 1594288,
+      "pdf_pages": 42,
+      "pdf_sha256": "61c8493c964f6d4436f69ae63ff52d3a91540708e9387615f3a8f034bab081c0",
+      "downloaded_at": "2026-12-19T13:13:53+00:00"
+    },
+    {
+      "arxiv_id": "2310.10683",
+      "version": "v2",
+      "title": "Large Language Model Unlearning",
+      "authors": [
+        "Yuanshun Yao",
+        "Xiaojun Xu",
+        "Yang Liu"
+      ],
+      "abstract": "We study how to perform unlearning, i.e. forgetting undesirable misbehaviors, on large language models (LLMs). We show at least three scenarios of aligning LLMs with human preferences can benefit from unlearning: (1) removing harmful responses, (2) erasing copyright-protected content as requested, and (3) reducing hallucinations. Unlearning, as an alignment technique, has three advantages. (1) It only requires negative (e.g. harmful) examples, which are much easier and cheaper to collect (e.g. via red teaming or user reporting) than positive (e.g. helpful and often human-written) examples required in RLHF (RL from human feedback). (2) It is computationally efficient. (3) It is especially effective when we know which training samples cause the misbehavior. To the best of our knowledge, our work is among the first to explore LLM unlearning. We are also among the first to formulate the settings, goals, and evaluations in LLM unlearning. We show that if practitioners only have limited resources, and therefore the priority is to stop generating undesirable outputs rather than to try to generate desirable outputs, unlearning is particularly appealing. Despite only having negative samples, our ablation study shows that unlearning can still achieve better alignment performance than RLHF with just 2% of its computational time.",
+      "published": "2023-10-14T00:32:55+00:00",
+      "updated": "2024-02-16T19:47:36+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2310.10683v2",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2310.10683v2.pdf",
+      "pdf_size_bytes": 866880,
+      "pdf_pages": 50,
+      "pdf_sha256": "a071371edb9a2ca10a06944eb750b6908ac4ef025e0520cccab9aa9eb5a6a4da",
+      "downloaded_at": "2026-12-19T13:05:37+00:00"
+    },
+    {
+      "arxiv_id": "2311.09410",
+      "version": "v4",
+      "title": "When Large Language Models contradict humans? Large Language Models' Sycophantic Behaviour",
+      "authors": [
+        "Leonardo Ranaldi",
+        "Giulia Pucci"
+      ],
+      "abstract": "Large Language Models have been demonstrating broadly satisfactory generative abilities for users, which seems to be due to the intensive use of human feedback that refines responses. Nevertheless, suggestibility inherited via human feedback improves the inclination to produce answers corresponding to users' viewpoints. This behaviour is known as sycophancy and depicts the tendency of LLMs to generate misleading responses as long as they align with humans. This phenomenon induces bias and reduces the robustness and, consequently, the reliability of these models. In this paper, we study the suggestibility of Large Language Models (LLMs) to sycophantic behaviour, analysing these tendencies via systematic human-interventions prompts over different tasks. Our investigation demonstrates that LLMs have sycophantic tendencies when answering queries that involve subjective opinions and statements that should elicit a contrary response based on facts. In contrast, when faced with math tasks or queries with an objective answer, they, at various scales, do not follow the users' hints by demonstrating confidence in generating the correct answers.",
+      "published": "2023-11-15T22:18:33+00:00",
+      "updated": "2025-06-24T19:59:56+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2311.09410v4",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2311.09410v4.pdf",
+      "pdf_size_bytes": 2671422,
+      "pdf_pages": 18,
+      "pdf_sha256": "6f4cfc5545e6f7622f0646aed7c6ebf5488525233d4bab5ba8e79335f5dcc1fd",
+      "downloaded_at": "2026-12-19T13:14:03+00:00"
+    },
+    {
+      "arxiv_id": "2312.04556",
+      "version": "v2",
+      "title": "Large Language Models for Mathematicians",
+      "authors": [
+        "Simon Frieder",
+        "Julius Berner",
+        "Philipp Petersen",
+        "Thomas Lukasiewicz"
+      ],
+      "abstract": "Large language models (LLMs) such as ChatGPT have received immense interest for their general-purpose language understanding and, in particular, their ability to generate high-quality text or computer code. For many professions, LLMs represent an invaluable tool that can speed up and improve the quality of work. In this note, we discuss to what extent they can aid professional mathematicians. We first provide a mathematical description of the transformer model used in all modern language models. Based on recent studies, we then outline best practices and potential issues and report on the mathematical abilities of language models. Finally, we shed light on the potential of LLMs to change how mathematicians work.",
+      "published": "2023-12-07T18:59:29+00:00",
+      "updated": "2024-04-02T14:35:40+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "math.HO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2312.04556v2",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2312.04556v2.pdf",
+      "pdf_size_bytes": 908332,
+      "pdf_pages": 13,
+      "pdf_sha256": "7b2a94096e2a69175cb897d4442b07155c5bbe6962e663db5045cc6b0b4182e6",
+      "downloaded_at": "2026-12-19T13:13:49+00:00"
+    },
+    {
+      "arxiv_id": "2402.09269",
+      "version": "v2",
+      "title": "Personalized Large Language Models",
+      "authors": [
+        "Stanisław Woźniak",
+        "Bartłomiej Koptyra",
+        "Arkadiusz Janz",
+        "Przemysław Kazienko",
+        "Jan Kocoń"
+      ],
+      "abstract": "Large language models (LLMs) have significantly advanced Natural Language Processing (NLP) tasks in recent years. However, their universal nature poses limitations in scenarios requiring personalized responses, such as recommendation systems and chatbots. This paper investigates methods to personalize LLMs, comparing fine-tuning and zero-shot reasoning approaches on subjective tasks. Results demonstrate that personalized fine-tuning improves model reasoning compared to non-personalized models. Experiments on datasets for emotion recognition and hate speech detection show consistent performance gains with personalized methods across different LLM architectures. These findings underscore the importance of personalization for enhancing LLM capabilities in subjective text perception tasks.",
+      "published": "2024-02-14T15:55:30+00:00",
+      "updated": "2024-11-07T16:43:01+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2402.09269v2",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2402.09269v2.pdf",
+      "pdf_size_bytes": 340773,
+      "pdf_pages": 10,
+      "pdf_sha256": "f7ca99fb50584aa5f4166978afc5db7797f6504f3545d12c8d75a151a446b425",
+      "downloaded_at": "2026-12-19T13:14:07+00:00"
+    },
+    {
+      "arxiv_id": "2406.00030",
+      "version": "v1",
+      "title": "Large Language Model Pruning",
+      "authors": [
+        "Hanjuan Huang",
+        "Hao-Jia Song",
+        "Hsing-Kuo Pao"
+      ],
+      "abstract": "We surely enjoy the larger the better models for their superior performance in the last couple of years when both the hardware and software support the birth of such extremely huge models. The applied fields include text mining and others. In particular, the success of LLMs on text understanding and text generation draws attention from researchers who have worked on NLP and related areas for years or even decades. On the side, LLMs may suffer from problems like model overfitting, hallucination, and device limitation to name a few. In this work, we suggest a model pruning technique specifically focused on LLMs. The proposed methodology emphasizes the explainability of deep learning models. By having the theoretical foundation, we obtain a trustworthy deep model so that huge models with a massive number of model parameters become not quite necessary. A mutual information-based estimation is adopted to find neurons with redundancy to eliminate. Moreover, an estimator with well-tuned parameters helps to find precise estimation to guide the pruning procedure. At the same time, we also explore the difference between pruning on large-scale models vs. pruning on small-scale models. The choice of pruning criteria is sensitive in small models but not for large-scale models. It is a novel finding through this work. Overall, we demonstrate the superiority of the proposed model to the state-of-the-art models.",
+      "published": "2024-05-24T18:22:15+00:00",
+      "updated": "2024-05-24T18:22:15+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2406.00030v1",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2406.00030v1.pdf",
+      "pdf_size_bytes": 923726,
+      "pdf_pages": 17,
+      "pdf_sha256": "9eacc3edea582971877d26e85ac296ddcddd80fa59f8eb4898fafe6d3e2fdb51",
+      "downloaded_at": "2026-12-19T13:13:59+00:00"
+    },
+    {
+      "arxiv_id": "2406.13138",
+      "version": "v2",
+      "title": "Large Language Models are Biased Because They Are Large Language Models",
+      "authors": [
+        "Philip Resnik"
+      ],
+      "abstract": "This position paper's primary goal is to provoke thoughtful discussion about the relationship between bias and fundamental properties of large language models. I do this by seeking to convince the reader that harmful biases are an inevitable consequence arising from the design of any large language model as LLMs are currently formulated. To the extent that this is true, it suggests that the problem of harmful bias cannot be properly addressed without a serious reconsideration of AI driven by LLMs, going back to the foundational assumptions underlying their design.",
+      "published": "2024-06-19T01:08:03+00:00",
+      "updated": "2025-03-13T20:32:18+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2406.13138v2",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2406.13138v2.pdf",
+      "pdf_size_bytes": 314401,
+      "pdf_pages": 22,
+      "pdf_sha256": "4a8912ca804c61dfcdf352a16c60a11deb6f5c548f95c5750906d82cce6be1d6",
+      "downloaded_at": "2026-12-19T13:13:43+00:00"
+    },
+    {
+      "arxiv_id": "2501.09223",
+      "version": "v4",
+      "title": "Foundations of Large Language Models",
+      "authors": [
+        "Tong Xiao",
+        "Jingbo Zhu"
+      ],
+      "abstract": "This is a book about large language models. As indicated by the title, it primarily focuses on foundational concepts rather than comprehensive coverage of all cutting-edge technologies. The book is structured into six main chapters, each exploring a key area: pre-training, generative models, prompting, alignment, inference, and reasoning. It is intended for college students, professionals, and practitioners in natural language processing and related fields, and can serve as a reference for anyone interested in large language models.",
+      "published": "2025-01-16T01:03:56+00:00",
+      "updated": "2026-10-08T14:36:23+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2501.09223v4",
+      "topic": "llm",
+      "topic_label": "Large Language Models",
+      "pdf_path": "data/raw/2501.09223v4.pdf",
+      "pdf_size_bytes": 2260055,
+      "pdf_pages": 315,
+      "pdf_sha256": "427b44ea2acbdefe7b31f29f99ddc9a48620e1deae8793de6044cf778ed6154a",
+      "downloaded_at": "2026-12-19T13:14:10+00:00"
+    },
+    {
+      "arxiv_id": "1811.03392",
+      "version": "v1",
+      "title": "Transformative Machine Learning",
+      "authors": [
+        "Ivan Olier",
+        "Oghenejokpeme I. Orhobor",
+        "Joaquin Vanschoren",
+        "Ross D. King"
+      ],
+      "abstract": "The key to success in machine learning (ML) is the use of effective data representations. Traditionally, data representations were hand-crafted. Recently it has been demonstrated that, given sufficient data, deep neural networks can learn effective implicit representations from simple input representations. However, for most scientific problems, the use of deep learning is not appropriate as the amount of available data is limited, and/or the output models must be explainable. Nevertheless, many scientific problems do have significant amounts of data available on related tasks, which makes them amenable to multi-task learning, i.e. learning many related problems simultaneously. Here we propose a novel and general representation learning approach for multi-task learning that works successfully with small amounts of data. The fundamental new idea is to transform an input intrinsic data representation (i.e., handcrafted features), to an extrinsic representation based on what a pre-trained set of models predict about the examples. This transformation has the dual advantages of producing significantly more accurate predictions, and providing explainable models. To demonstrate the utility of this transformative learning approach, we have applied it to three real-world scientific problems: drug-design (quantitative structure activity relationship learning), predicting human gene expression (across different tissue types and drug treatments), and meta-learning for machine learning (predicting which machine learning methods work best for a given problem). In all three problems, transformative machine learning significantly outperforms the best intrinsic representation.",
+      "published": "2018-11-08T13:09:05+00:00",
+      "updated": "2018-11-08T13:09:05+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/1811.03392v1",
+      "topic": "ml",
+      "topic_label": "Machine Learning",
+      "pdf_path": "data/raw/1811.03392v1.pdf",
+      "pdf_size_bytes": 7327835,
+      "pdf_pages": 16,
+      "pdf_sha256": "ff09612ed4dbbcb4d5aa4cbe35fe37ffedf4dd246625dbd95145093e66263422",
+      "downloaded_at": "2026-12-19T13:05:43+00:00"
+    },
+    {
+      "arxiv_id": "1901.03415",
+      "version": "v2",
+      "title": "Context Aware Machine Learning",
+      "authors": [
+        "Yun Zeng"
+      ],
+      "abstract": "We propose a principle for exploring context in machine learning models. Starting with a simple assumption that each observation may or may not depend on its context, a conditional probability distribution is decomposed into two parts: context-free and context-sensitive. Then by employing the log-linear word production model for relating random variables to their embedding space representation and making use of the convexity of natural exponential function, we show that the embedding of an observation can also be decomposed into a weighted sum of two vectors, representing its context-free and context-sensitive parts, respectively. This simple treatment of context provides a unified view of many existing deep learning models, leading to revisions of these models able to achieve significant performance boost. Specifically, our upgraded version of a recent sentence embedding model not only outperforms the original one by a large margin, but also leads to a new, principled approach for compositing the embeddings of bag-of-words features, as well as a new architecture for modeling attention in deep neural networks. More surprisingly, our new principle provides a novel understanding of the gates and equations defined by the long short term memory model, which also leads to a new model that is able to converge significantly faster and achieve much lower prediction errors. Furthermore, our principle also inspires a new type of generic neural network layer that better resembles real biological neurons than the traditional linear mapping plus nonlinear activation based architecture. Its multi-layer extension provides a new principle for deep neural networks which subsumes residual network (ResNet) as its special case, and its extension to convolutional neutral network model accounts for irrelevant input (e.g., background in an image) in addition to filtering.",
+      "published": "2019-01-10T22:12:24+00:00",
+      "updated": "2019-01-19T17:26:23+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/1901.03415v2",
+      "topic": "ml",
+      "topic_label": "Machine Learning",
+      "pdf_path": "data/raw/1901.03415v2.pdf",
+      "pdf_size_bytes": 4262403,
+      "pdf_pages": 40,
+      "pdf_sha256": "b518e61c2b8262ab70b889f701dc1c66945ce4dffd8dc1823787539d9b446e29",
+      "downloaded_at": "2026-12-19T13:14:16+00:00"
+    },
+    {
+      "arxiv_id": "1908.00868",
+      "version": "v2",
+      "title": "Machine Learning as Ecology",
+      "authors": [
+        "Owen Howell",
+        "Cui Wenping",
+        "Robert Marsland",
+        "Pankaj Mehta"
+      ],
+      "abstract": "Machine learning methods have had spectacular success on numerous problems. Here we show that a prominent class of learning algorithms - including Support Vector Machines (SVMs) -- have a natural interpretation in terms of ecological dynamics. We use these ideas to design new online SVM algorithms that exploit ecological invasions, and benchmark performance using the MNIST dataset. Our work provides a new ecological lens through which we can view statistical learning and opens the possibility of designing ecosystems for machine learning. Supplemental code is found at https://github.com/owenhowell20/EcoSVM.",
+      "published": "2019-08-02T14:08:17+00:00",
+      "updated": "2019-08-23T13:52:08+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cond-mat.stat-mech",
+        "stat.ML"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/1908.00868v2",
+      "topic": "ml",
+      "topic_label": "Machine Learning",
+      "pdf_path": "data/raw/1908.00868v2.pdf",
+      "pdf_size_bytes": 903912,
+      "pdf_pages": 10,
+      "pdf_sha256": "7bd98df58d0d986e80548f2b784a7c6d373f7312fec33dbdee4f7159389de076",
+      "downloaded_at": "2026-12-19T13:14:41+00:00"
+    },
+    {
+      "arxiv_id": "2006.00123",
+      "version": "v1",
+      "title": "Machine Learning Fund Categorizations",
+      "authors": [
+        "Dhagash Mehta",
+        "Dhruv Desai",
+        "Jithin Pradeep"
+      ],
+      "abstract": "Given the surge in popularity of mutual funds (including exchange-traded funds (ETFs)) as a diversified financial investment, a vast variety of mutual funds from various investment management firms and diversification strategies have become available in the market. Identifying similar mutual funds among such a wide landscape of mutual funds has become more important than ever because of many applications ranging from sales and marketing to portfolio replication, portfolio diversification and tax loss harvesting. The current best method is data-vendor provided categorization which usually relies on curation by human experts with the help of available data. In this work, we establish that an industry wide well-regarded categorization system is learnable using machine learning and largely reproducible, and in turn constructing a truly data-driven categorization. We discuss the intellectual challenges in learning this man-made system, our results and their implications.",
+      "published": "2020-05-29T23:26:14+00:00",
+      "updated": "2020-05-29T23:26:14+00:00",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.LG",
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2006.00123v1",
+      "topic": "ml",
+      "topic_label": "Machine Learning",
+      "pdf_path": "data/raw/2006.00123v1.pdf",
+      "pdf_size_bytes": 1674214,
+      "pdf_pages": 8,
+      "pdf_sha256": "f716d27169201562f5c1c80850cc483f979a9b1455e711b0bc7c263d96291789",
+      "downloaded_at": "2026-12-19T13:14:19+00:00"
+    },
+    {
+      "arxiv_id": "2007.14870",
+      "version": "v2",
+      "title": "Decoding machine learning benchmarks",
+      "authors": [
+        "Lucas F. F. Cardoso",
+        "Vitor C. A. Santos",
+        "Regiane S. K. Francês",
+        "Ricardo B. C. Prudêncio",
+        "Ronnie C. O. Alves"
+      ],
+      "abstract": "Despite the availability of benchmark machine learning (ML) repositories (e.g., UCI, OpenML), there is no standard evaluation strategy yet capable of pointing out which is the best set of datasets to serve as gold standard to test different ML algorithms. In recent studies, Item Response Theory (IRT) has emerged as a new approach to elucidate what should be a good ML benchmark. This work applied IRT to explore the well-known OpenML-CC18 benchmark to identify how suitable it is on the evaluation of classifiers. Several classifiers ranging from classical to ensembles ones were evaluated using IRT models, which could simultaneously estimate dataset difficulty and classifiers' ability. The Glicko-2 rating system was applied on the top of IRT to summarize the innate ability and aptitude of classifiers. It was observed that not all datasets from OpenML-CC18 are really useful to evaluate classifiers. Most datasets evaluated in this work (84%) contain easy instances in general (e.g., around 10% of difficult instances only). Also, 80% of the instances in half of this benchmark are very discriminating ones, which can be of great use for pairwise algorithm comparison, but not useful to push classifiers abilities. This paper presents this new evaluation methodology based on IRT as well as the tool decodIRT, developed to guide IRT estimation over ML benchmarks.",
+      "published": "2020-07-29T14:39:41+00:00",
+      "updated": "2020-08-19T20:08:48+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2007.14870v2",
+      "topic": "ml",
+      "topic_label": "Machine Learning",
+      "pdf_path": "data/raw/2007.14870v2.pdf",
+      "pdf_size_bytes": 691517,
+      "pdf_pages": 15,
+      "pdf_sha256": "0a7b8d8ee5809106ab6c839093a4cab22c7e6c054ee5bb6340ae1db56e42650a",
+      "downloaded_at": "2026-12-19T13:14:23+00:00"
+    },
+    {
+      "arxiv_id": "2109.10452",
+      "version": "v1",
+      "title": "Personalized Online Machine Learning",
+      "authors": [
+        "Ivana Malenica",
+        "Rachael V. Phillips",
+        "Romain Pirracchio",
+        "Antoine Chambaz",
+        "Alan Hubbard",
+        "Mark J. van der Laan"
+      ],
+      "abstract": "In this work, we introduce the Personalized Online Super Learner (POSL) -- an online ensembling algorithm for streaming data whose optimization procedure accommodates varying degrees of personalization. Namely, POSL optimizes predictions with respect to baseline covariates, so personalization can vary from completely individualized (i.e., optimization with respect to baseline covariate subject ID) to many individuals (i.e., optimization with respect to common baseline covariates). As an online algorithm, POSL learns in real-time. POSL can leverage a diversity of candidate algorithms, including online algorithms with different training and update times, fixed algorithms that are never updated during the procedure, pooled algorithms that learn from many individuals' time-series, and individualized algorithms that learn from within a single time-series. POSL's ensembling of this hybrid of base learning strategies depends on the amount of data collected, the stationarity of the time-series, and the mutual characteristics of a group of time-series. In essence, POSL decides whether to learn across samples, through time, or both, based on the underlying (unknown) structure in the data. For a wide range of simulations that reflect realistic forecasting scenarios, and in a medical data application, we examine the performance of POSL relative to other current ensembling and online learning methods. We show that POSL is able to provide reliable predictions for time-series data and adjust to changing data-generating environments. We further cultivate POSL's practicality by extending it to settings where time-series enter/exit dynamically over chronological time.",
+      "published": "2021-09-21T22:52:58+00:00",
+      "updated": "2021-09-21T22:52:58+00:00",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2109.10452v1",
+      "topic": "ml",
+      "topic_label": "Machine Learning",
+      "pdf_path": "data/raw/2109.10452v1.pdf",
+      "pdf_size_bytes": 1507298,
+      "pdf_pages": 49,
+      "pdf_sha256": "b486c9a5bcca6b5496008c884079a025c6e54305932f56673fe529bf00f9c8de",
+      "downloaded_at": "2026-12-19T13:14:26+00:00"
+    },
+    {
+      "arxiv_id": "2310.11340",
+      "version": "v1",
+      "title": "Contextualized Machine Learning",
+      "authors": [
+        "Benjamin Lengerich",
+        "Caleb N. Ellington",
+        "Andrea Rubbi",
+        "Manolis Kellis",
+        "Eric P. Xing"
+      ],
+      "abstract": "We examine Contextualized Machine Learning (ML), a paradigm for learning heterogeneous and context-dependent effects. Contextualized ML estimates heterogeneous functions by applying deep learning to the meta-relationship between contextual information and context-specific parametric models. This is a form of varying-coefficient modeling that unifies existing frameworks including cluster analysis and cohort modeling by introducing two reusable concepts: a context encoder which translates sample context into model parameters, and sample-specific model which operates on sample predictors. We review the process of developing contextualized models, nonparametric inference from contextualized models, and identifiability conditions of contextualized models. Finally, we present the open-source PyTorch package ContextualizedML.",
+      "published": "2023-10-17T15:23:00+00:00",
+      "updated": "2023-10-17T15:23:00+00:00",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2310.11340v1",
+      "topic": "ml",
+      "topic_label": "Machine Learning",
+      "pdf_path": "data/raw/2310.11340v1.pdf",
+      "pdf_size_bytes": 1838549,
+      "pdf_pages": 14,
+      "pdf_sha256": "4671cc9eb0e4a9aa54eb03d73e1007b6868cdb7812a5a69d5516e1a559358d9b",
+      "downloaded_at": "2026-12-19T13:14:38+00:00"
+    },
+    {
+      "arxiv_id": "2409.02668",
+      "version": "v2",
+      "title": "Introduction to Machine Learning",
+      "authors": [
+        "Laurent Younes"
+      ],
+      "abstract": "This book introduces the mathematical foundations and techniques that lead to the development and analysis of many of the algorithms that are used in machine learning. It starts with an introductory chapter that describes notation used throughout the book and serve at a reminder of basic concepts in calculus, linear algebra and probability and also introduces some measure theoretic terminology, which can be used as a reading guide for the sections that use these tools. The introductory chapters also provide background material on matrix analysis and optimization. The latter chapter provides theoretical support to many algorithms that are used in the book, including stochastic gradient descent, proximal methods, etc. After discussing basic concepts for statistical prediction, the book includes an introduction to reproducing kernel theory and Hilbert space techniques, which are used in many places, before addressing the description of various algorithms for supervised statistical learning, including linear methods, support vector machines, decision trees, boosting, or neural networks. The subject then switches to generative methods, starting with a chapter that presents sampling methods and an introduction to the theory of Markov chains. The following chapter describe the theory of graphical models, an introduction to variational methods for models with latent variables, and to deep-learning based generative models. The next chapters focus on unsupervised learning methods, for clustering, factor analysis and manifold learning. The final chapter of the book is theory-oriented and discusses concentration inequalities and generalization bounds.",
+      "published": "2024-09-04T12:51:41+00:00",
+      "updated": "2025-05-13T23:40:29+00:00",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2409.02668v2",
+      "topic": "ml",
+      "topic_label": "Machine Learning",
+      "pdf_path": "data/raw/2409.02668v2.pdf",
+      "pdf_size_bytes": 5815709,
+      "pdf_pages": 674,
+      "pdf_sha256": "813f5fa3b7989cafa7fc45c715c857e578513f217abdd9c6ef02d12d96cecf00",
+      "downloaded_at": "2026-12-19T13:14:34+00:00"
+    },
+    {
+      "arxiv_id": "1407.5416",
+      "version": "v1",
+      "title": "Privacy-Preserving Important Passage Retrieval",
+      "authors": [
+        "Luis Marujo",
+        "José Portêlo",
+        "David Martins de Matos",
+        "João P. Neto",
+        "Anatole Gershman",
+        "Jaime Carbonell",
+        "Isabel Trancoso",
+        "Bhiksha Raj"
+      ],
+      "abstract": "State-of-the-art important passage retrieval methods obtain very good results, but do not take into account privacy issues. In this paper, we present a privacy preserving method that relies on creating secure representations of documents. Our approach allows for third parties to retrieve important passages from documents without learning anything regarding their content. We use a hashing scheme known as Secure Binary Embeddings to convert a key phrase and bag-of-words representation to bit strings in a way that allows the computation of approximate distances, instead of exact ones. Experiments show that our secure system yield similar results to its non-private counterpart on both clean text and noisy speech recognized text.",
+      "published": "2014-07-21T08:56:09+00:00",
+      "updated": "2014-07-21T08:56:09+00:00",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR",
+        "cs.CR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/1407.5416v1",
+      "topic": "nlp_ir",
+      "topic_label": "NLP and Information Retrieval",
+      "pdf_path": "data/raw/1407.5416v1.pdf",
+      "pdf_size_bytes": 411616,
+      "pdf_pages": 6,
+      "pdf_sha256": "3860591bfe28ea1e174fc3c6727a78eff1a68920bc77fa9b0fa4bf4876961c0a",
+      "downloaded_at": "2026-12-19T13:12:45+00:00"
+    },
+    {
+      "arxiv_id": "2109.08133",
+      "version": "v1",
+      "title": "Phrase Retrieval Learns Passage Retrieval, Too",
+      "authors": [
+        "Jinhyuk Lee",
+        "Alexander Wettig",
+        "Danqi Chen"
+      ],
+      "abstract": "Dense retrieval methods have shown great promise over sparse retrieval methods in a range of NLP problems. Among them, dense phrase retrieval-the most fine-grained retrieval unit-is appealing because phrases can be directly used as the output for question answering and slot filling tasks. In this work, we follow the intuition that retrieving phrases naturally entails retrieving larger text blocks and study whether phrase retrieval can serve as the basis for coarse-level retrieval including passages and documents. We first observe that a dense phrase-retrieval system, without any retraining, already achieves better passage retrieval accuracy (+3-5% in top-5 accuracy) compared to passage retrievers, which also helps achieve superior end-to-end QA performance with fewer passages. Then, we provide an interpretation for why phrase-level supervision helps learn better fine-grained entailment compared to passage-level supervision, and also show that phrase retrieval can be improved to achieve competitive performance in document-retrieval tasks such as entity linking and knowledge-grounded dialogue. Finally, we demonstrate how phrase filtering and vector quantization can reduce the size of our index by 4-10x, making dense phrase retrieval a practical and versatile solution in multi-granularity retrieval.",
+      "published": "2021-09-16T17:42:45+00:00",
+      "updated": "2021-09-16T17:42:45+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2109.08133v1",
+      "topic": "nlp_ir",
+      "topic_label": "NLP and Information Retrieval",
+      "pdf_path": "data/raw/2109.08133v1.pdf",
+      "pdf_size_bytes": 1782862,
+      "pdf_pages": 12,
+      "pdf_sha256": "37113c9fa20d329a6ef67a591fad046579c82eaa925700c6af05e316d6c5703f",
+      "downloaded_at": "2026-12-19T13:13:00+00:00"
+    },
+    {
+      "arxiv_id": "2203.11163",
+      "version": "v2",
+      "title": "Evaluating Token-Level and Passage-Level Dense Retrieval Models for Math Information Retrieval",
+      "authors": [
+        "Wei Zhong",
+        "Jheng-Hong Yang",
+        "Yuqing Xie",
+        "Jimmy Lin"
+      ],
+      "abstract": "With the recent success of dense retrieval methods based on bi-encoders, studies have applied this approach to various interesting downstream retrieval tasks with good efficiency and in-domain effectiveness. Recently, we have also seen the presence of dense retrieval models in Math Information Retrieval (MIR) tasks, but the most effective systems remain classic retrieval methods that consider hand-crafted structure features. In this work, we try to combine the best of both worlds:\\ a well-defined structure search method for effective formula search and efficient bi-encoder dense retrieval models to capture contextual similarities. Specifically, we have evaluated two representative bi-encoder models for token-level and passage-level dense retrieval on recent MIR tasks. Our results show that bi-encoder models are highly complementary to existing structure search methods, and we are able to advance the state-of-the-art on MIR datasets.",
+      "published": "2022-03-21T17:41:54+00:00",
+      "updated": "2022-10-21T14:36:54+00:00",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2203.11163v2",
+      "topic": "nlp_ir",
+      "topic_label": "NLP and Information Retrieval",
+      "pdf_path": "data/raw/2203.11163v2.pdf",
+      "pdf_size_bytes": 406840,
+      "pdf_pages": 11,
+      "pdf_sha256": "3df43302d4e60c44cecfed37b39bf1a49f94bb758c42bda9dbd64f70e08d3550",
+      "downloaded_at": "2026-12-19T13:05:28+00:00"
+    },
+    {
+      "arxiv_id": "2205.03273",
+      "version": "v2",
+      "title": "Collective Relevance Labeling for Passage Retrieval",
+      "authors": [
+        "Jihyuk Kim",
+        "Minsoo Kim",
+        "Seung-won Hwang"
+      ],
+      "abstract": "Deep learning for Information Retrieval (IR) requires a large amount of high-quality query-document relevance labels, but such labels are inherently sparse. Label smoothing redistributes some observed probability mass over unobserved instances, often uniformly, uninformed of the true distribution. In contrast, we propose knowledge distillation for informed labeling, without incurring high computation overheads at evaluation time. Our contribution is designing a simple but efficient teacher model which utilizes collective knowledge, to outperform state-of-the-arts distilled from a more complex teacher model. Specifically, we train up to x8 faster than the state-of-the-art teacher, while distilling the rankings better. Our code is publicly available at https://github.com/jihyukkim-nlp/CollectiveKD",
+      "published": "2022-05-06T14:47:15+00:00",
+      "updated": "2022-05-09T01:40:07+00:00",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2205.03273v2",
+      "topic": "nlp_ir",
+      "topic_label": "NLP and Information Retrieval",
+      "pdf_path": "data/raw/2205.03273v2.pdf",
+      "pdf_size_bytes": 893451,
+      "pdf_pages": 7,
+      "pdf_sha256": "cb7aea549ec6faf6bae648f90bd9c70c2e780067d10969e55dfce57c777f36c3",
+      "downloaded_at": "2026-12-19T13:13:07+00:00"
+    },
+    {
+      "arxiv_id": "2402.11035",
+      "version": "v3",
+      "title": "Dense Passage Retrieval: Is it Retrieving?",
+      "authors": [
+        "Benjamin Reichman",
+        "Larry Heck"
+      ],
+      "abstract": "Dense passage retrieval (DPR) is the first step in the retrieval augmented generation (RAG) paradigm for improving the performance of large language models (LLM). DPR fine-tunes pre-trained networks to enhance the alignment of the embeddings between queries and relevant textual data. A deeper understanding of DPR fine-tuning will be required to fundamentally unlock the full potential of this approach. In this work, we explore DPR-trained models mechanistically by using a combination of probing, layer activation analysis, and model editing. Our experiments show that DPR training decentralizes how knowledge is stored in the network, creating multiple access pathways to the same information. We also uncover a limitation in this training style: the internal knowledge of the pre-trained model bounds what the retrieval model can retrieve. These findings suggest a few possible directions for dense retrieval: (1) expose the DPR training process to more knowledge so more can be decentralized, (2) inject facts as decentralized representations, (3) model and incorporate knowledge uncertainty in the retrieval process, and (4) directly map internal model knowledge to a knowledge base.",
+      "published": "2024-02-16T19:28:52+00:00",
+      "updated": "2024-10-03T23:40:56+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2402.11035v3",
+      "topic": "nlp_ir",
+      "topic_label": "NLP and Information Retrieval",
+      "pdf_path": "data/raw/2402.11035v3.pdf",
+      "pdf_size_bytes": 963615,
+      "pdf_pages": 15,
+      "pdf_sha256": "7f6c45ffce12d281c5750e8b12a335b298fcb76a0900a595b343a557e01205da",
+      "downloaded_at": "2026-12-19T13:12:56+00:00"
+    },
+    {
+      "arxiv_id": "2503.17507",
+      "version": "v1",
+      "title": "Dense Passage Retrieval in Conversational Search",
+      "authors": [
+        "Ahmed H. Salamah",
+        "Pierre McWhannel",
+        "Nicole Yan"
+      ],
+      "abstract": "Information retrieval systems have traditionally relied on exact term match methods such as BM25 for first-stage retrieval. However, recent advancements in neural network-based techniques have introduced a new method called dense retrieval. This approach uses a dual-encoder to create contextual embeddings that can be indexed and clustered efficiently at run-time, resulting in improved retrieval performance in Open-domain Question Answering systems. In this paper, we apply the dense retrieval technique to conversational search by conducting experiments on the CAsT benchmark dataset. We also propose an end-to-end conversational search system called GPT2QR+DPR, which incorporates various query reformulation strategies to improve retrieval accuracy. Our findings indicate that dense retrieval outperforms BM25 even without extensive fine-tuning. Our work contributes to the growing body of research on neural-based retrieval methods in conversational search, and highlights the potential of dense retrieval in improving retrieval accuracy in conversational search systems.",
+      "published": "2025-03-21T19:39:31+00:00",
+      "updated": "2025-03-21T19:39:31+00:00",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2503.17507v1",
+      "topic": "nlp_ir",
+      "topic_label": "NLP and Information Retrieval",
+      "pdf_path": "data/raw/2503.17507v1.pdf",
+      "pdf_size_bytes": 334449,
+      "pdf_pages": 6,
+      "pdf_sha256": "5d32be5a206b0e0be459551f470163d0041a420d1f6ce170146745b91724c6f0",
+      "downloaded_at": "2026-12-19T13:13:04+00:00"
+    },
+    {
+      "arxiv_id": "2610.40122",
+      "version": "v1",
+      "title": "xPRT: Cross-Passage Retrieval Pretraining",
+      "authors": [
+        "Danush Khanna",
+        "Himanshu Singhal",
+        "Pranjal A. Chitale",
+        "Bishal Santra"
+      ],
+      "abstract": "Dense retrievers are a foundational component underlying modern RAG and search systems. Training these models typically requires a curated collection of annotated query-document pairs, which are prohibitively expensive to obtain outside a handful of well-resourced domains. This has motivated a line of work that leverages large-scale unsupervised retrieval pretraining from unlabelled text alone. Most such methods learn by optimizing a language modelling or contrastive learning objective over short spans within a document. This raises the question: how can we extract richer learning signals from a single document for retrieval pretraining? To address it, we introduce xPRT (Cross-Passage Retrieval Pretraining), an unsupervised framework that learns from the key information distributed across an entire document and the connections between its parts. We evaluate xPRT against five state-of-the-art objectives on MTEB English v2, continuing pretraining from a public unsupervised checkpoint while holding the corpus, schedule, and training procedure fixed. Across diverse tasks spanning all task types, we observe that xPRT consistently outperforms the strongest baseline by 3.2% on an average. Notably, in this continual pretraining setting, many baseline methods incur substantial performance regressions, whereas our method delivers the largest complementary gains over the initial pretrained checkpoint. Controlled ablations confirm that xPRT's performance gains stem from its proposed cross-passage signals. xPRT demonstrates that a single unlabelled document is a much richer source of retrieval signal than prior work assumed and offers complementary gains to what current retrievers already capture.",
+      "published": "2026-10-29T14:18:02+00:00",
+      "updated": "2026-10-29T14:18:02+00:00",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2610.40122v1",
+      "topic": "nlp_ir",
+      "topic_label": "NLP and Information Retrieval",
+      "pdf_path": "data/raw/2610.40122v1.pdf",
+      "pdf_size_bytes": 495664,
+      "pdf_pages": 32,
+      "pdf_sha256": "1fbea7f814abcdc84841d6c6d837d68c18a3ad5c6c1469b4e6530b74c3d7fff3",
+      "downloaded_at": "2026-12-19T13:12:52+00:00"
+    },
+    {
+      "arxiv_id": "2612.18472",
+      "version": "v1",
+      "title": "Recursive Dense Retrieval",
+      "authors": [
+        "Justus-Jonas Erker",
+        "Indraneil Paul",
+        "Nishchay Yadav",
+        "Nils Reimers",
+        "Goran Glavaš",
+        "Iryna Gurevych"
+      ],
+      "abstract": "Recursive retrieval comes in several flavors: single-hop retrieval iteratively expands context around one concept, whereas multi-hop retrieval continues an evidence chain (depth) and/or searches for complementary evidence (width). Although every scenario requires, at each step, decisions on (i) what to search for next and (ii) how to organize the evidence gathered along the way, encoder training and inference remain largely scenario-specific. We introduce RDR, a recursive dense retrieval framework that unifies single- and multi-hop retrieval. At the core of RDR is an instruction-conditioned encoder trained to map a retrieval goal and observed artifacts into a dense next-step query. Repeated encoding and index lookups build a retrieval tree, and we produce readouts (i.e., evidence rankings) by aggregating evidence scores across the tree's nodes. Because the instruction is part of the embedded state, the same encoder can both refine single-hop queries and follow multi-hop evidence chains. We train RDR-8B on Recursive Retrieval Worlds (RRW), a 4.75M-sample dataset compiled from existing retrieval data, contextual transformations, constructed worlds, and recovery supervision. With a four-level retrieval tree of branching factor three, RDR reaches 80.14 and 25.28 Recall@5 on MuSiQue and BrowseComp+, outperforming state-of-the-art encoders and multi-hop retrievers on all four multi-hop benchmarks. In single-hop retrieval, RDR's tree-based readout improves the encoder's five-benchmark mean by 2.5 points, most on conversational retrieval (70.79 nDCG@10) and on multi-aspect reasoning queries, where it nearly closes the gap to the strongest reasoning retriever. On average, RDR outperforms the strongest evaluated baselines by 5.8 Recall@5 on multi-hop and 3.6 nDCG@10 on single-hop retrieval. We will publicly release RDR-8B, RRW data, and the evaluation code.",
+      "published": "2026-12-11T13:14:43+00:00",
+      "updated": "2026-12-11T13:14:43+00:00",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18472v1",
+      "topic": "nlp_ir",
+      "topic_label": "NLP and Information Retrieval",
+      "pdf_path": "data/raw/2612.18472v1.pdf",
+      "pdf_size_bytes": 1338261,
+      "pdf_pages": 34,
+      "pdf_sha256": "b91c6a8c5bf3301215a83b92a7848bb8514d64e19329e38cf7f5ad342c6e755e",
+      "downloaded_at": "2026-12-19T13:12:49+00:00"
+    },
+    {
+      "arxiv_id": "2202.08417",
+      "version": "v4",
+      "title": "Retrieval-Augmented Reinforcement Learning",
+      "authors": [
+        "Anirudh Goyal",
+        "Abram L. Friesen",
+        "Andrea Banino",
+        "Theophane Weber",
+        "Nan Rosemary Ke",
+        "Adria Puigdomenech Badia",
+        "Arthur Guez",
+        "Mehdi Mirza",
+        "Peter C. Humphreys",
+        "Ksenia Konyushkova",
+        "Laurent Sifre",
+        "Michal Valko",
+        "Simon Osindero",
+        "Timothy Lillicrap",
+        "Nicolas Heess",
+        "Charles Blundell"
+      ],
+      "abstract": "Most deep reinforcement learning (RL) algorithms distill experience into parametric behavior policies or value functions via gradient updates. While effective, this approach has several disadvantages: (1) it is computationally expensive, (2) it can take many updates to integrate experiences into the parametric model, (3) experiences that are not fully integrated do not appropriately influence the agent's behavior, and (4) behavior is limited by the capacity of the model. In this paper we explore an alternative paradigm in which we train a network to map a dataset of past experiences to optimal behavior. Specifically, we augment an RL agent with a retrieval process (parameterized as a neural network) that has direct access to a dataset of experiences. This dataset can come from the agent's past experiences, expert demonstrations, or any other relevant source. The retrieval process is trained to retrieve information from the dataset that may be useful in the current context, to help the agent achieve its goal faster and more efficiently. he proposed method facilitates learning agents that at test-time can condition their behavior on the entire dataset and not only the current state, or current trajectory. We integrate our method into two different RL agents: an offline DQN agent and an online R2D2 agent. In offline multi-task problems, we show that the retrieval-augmented DQN agent avoids task interference and learns faster than the baseline DQN agent. On Atari, we show that retrieval-augmented R2D2 learns significantly faster than the baseline R2D2 agent and achieves higher scores. We run extensive ablations to measure the contributions of the components of our proposed method.",
+      "published": "2022-02-17T02:44:05+00:00",
+      "updated": "2022-05-24T15:25:35+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2202.08417v4",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2202.08417v4.pdf",
+      "pdf_size_bytes": 2957693,
+      "pdf_pages": 26,
+      "pdf_sha256": "6ce42251e873e7c37d7c06fb54df4d7d34235d339cf04a3ca244ef7a73b8630d",
+      "downloaded_at": "2026-12-19T13:12:06+00:00"
+    },
+    {
+      "arxiv_id": "2305.06983",
+      "version": "v2",
+      "title": "Active Retrieval Augmented Generation",
+      "authors": [
+        "Zhengbao Jiang",
+        "Frank F. Xu",
+        "Luyu Gao",
+        "Zhiqing Sun",
+        "Qian Liu",
+        "Jane Dwivedi-Yu",
+        "Yiming Yang",
+        "Jamie Callan",
+        "Graham Neubig"
+      ],
+      "abstract": "Despite the remarkable ability of large language models (LMs) to comprehend and generate language, they have a tendency to hallucinate and create factually inaccurate output. Augmenting LMs by retrieving information from external knowledge resources is one promising solution. Most existing retrieval augmented LMs employ a retrieve-and-generate setup that only retrieves information once based on the input. This is limiting, however, in more general scenarios involving generation of long texts, where continually gathering information throughout generation is essential. In this work, we provide a generalized view of active retrieval augmented generation, methods that actively decide when and what to retrieve across the course of the generation. We propose Forward-Looking Active REtrieval augmented generation (FLARE), a generic method which iteratively uses a prediction of the upcoming sentence to anticipate future content, which is then utilized as a query to retrieve relevant documents to regenerate the sentence if it contains low-confidence tokens. We test FLARE along with baselines comprehensively over 4 long-form knowledge-intensive generation tasks/datasets. FLARE achieves superior or competitive performance on all tasks, demonstrating the effectiveness of our method. Code and datasets are available at https://github.com/jzbjyb/FLARE.",
+      "published": "2023-05-11T17:13:40+00:00",
+      "updated": "2023-10-22T00:11:13+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2305.06983v2",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2305.06983v2.pdf",
+      "pdf_size_bytes": 850866,
+      "pdf_pages": 24,
+      "pdf_sha256": "2425bd04de6e082512ef576298ec24df770a7f576bb2c23d09b3fd498f716c52",
+      "downloaded_at": "2026-12-19T13:11:43+00:00"
+    },
+    {
+      "arxiv_id": "2309.09836",
+      "version": "v2",
+      "title": "RECAP: Retrieval-Augmented Audio Captioning",
+      "authors": [
+        "Sreyan Ghosh",
+        "Sonal Kumar",
+        "Chandra Kiran Reddy Evuru",
+        "Ramani Duraiswami",
+        "Dinesh Manocha"
+      ],
+      "abstract": "We present RECAP (REtrieval-Augmented Audio CAPtioning), a novel and effective audio captioning system that generates captions conditioned on an input audio and other captions similar to the audio retrieved from a datastore. Additionally, our proposed method can transfer to any domain without the need for any additional fine-tuning. To generate a caption for an audio sample, we leverage an audio-text model CLAP to retrieve captions similar to it from a replaceable datastore, which are then used to construct a prompt. Next, we feed this prompt to a GPT-2 decoder and introduce cross-attention layers between the CLAP encoder and GPT-2 to condition the audio for caption generation. Experiments on two benchmark datasets, Clotho and AudioCaps, show that RECAP achieves competitive performance in in-domain settings and significant improvements in out-of-domain settings. Additionally, due to its capability to exploit a large text-captions-only datastore in a training-free fashion, RECAP shows unique capabilities of captioning novel audio events never seen during training and compositional audios with multiple events. To promote research in this space, we also release 150,000+ new weakly labeled captions for AudioSet, AudioCaps, and Clotho.",
+      "published": "2023-09-18T14:53:08+00:00",
+      "updated": "2024-06-06T17:21:37+00:00",
+      "primary_category": "eess.AS",
+      "categories": [
+        "eess.AS",
+        "cs.AI",
+        "cs.CL",
+        "cs.SD"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2309.09836v2",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2309.09836v2.pdf",
+      "pdf_size_bytes": 5729577,
+      "pdf_pages": 5,
+      "pdf_sha256": "26208edbbb5c05dd1cab87e387cc71aa7162a642f236843442d8779245cc12dc",
+      "downloaded_at": "2026-12-19T13:12:19+00:00"
+    },
+    {
+      "arxiv_id": "2412.15246",
+      "version": "v1",
+      "title": "Accelerating Retrieval-Augmented Generation",
+      "authors": [
+        "Derrick Quinn",
+        "Mohammad Nouri",
+        "Neel Patel",
+        "John Salihu",
+        "Alireza Salemi",
+        "Sukhan Lee",
+        "Hamed Zamani",
+        "Mohammad Alian"
+      ],
+      "abstract": "An evolving solution to address hallucination and enhance accuracy in large language models (LLMs) is Retrieval-Augmented Generation (RAG), which involves augmenting LLMs with information retrieved from an external knowledge source, such as the web. This paper profiles several RAG execution pipelines and demystifies the complex interplay between their retrieval and generation phases. We demonstrate that while exact retrieval schemes are expensive, they can reduce inference time compared to approximate retrieval variants because an exact retrieval model can send a smaller but more accurate list of documents to the generative model while maintaining the same end-to-end accuracy. This observation motivates the acceleration of the exact nearest neighbor search for RAG. In this work, we design Intelligent Knowledge Store (IKS), a type-2 CXL device that implements a scale-out near-memory acceleration architecture with a novel cache-coherent interface between the host CPU and near-memory accelerators. IKS offers 13.4-27.9x faster exact nearest neighbor search over a 512GB vector database compared with executing the search on Intel Sapphire Rapids CPUs. This higher search performance translates to 1.7-26.3x lower end-to-end inference time for representative RAG applications. IKS is inherently a memory expander; its internal DRAM can be disaggregated and used for other applications running on the server to prevent DRAM, which is the most expensive component in today's servers, from being stranded.",
+      "published": "2024-12-14T06:47:56+00:00",
+      "updated": "2024-12-14T06:47:56+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.AR",
+        "cs.DC",
+        "cs.IR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2412.15246v1",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2412.15246v1.pdf",
+      "pdf_size_bytes": 1632547,
+      "pdf_pages": 18,
+      "pdf_sha256": "da498850939d5e7d440499afd675827c313c414f880175670d54f9310aa17b5e",
+      "downloaded_at": "2026-12-19T13:05:16+00:00"
+    },
+    {
+      "arxiv_id": "2501.15915",
+      "version": "v1",
+      "title": "Parametric Retrieval Augmented Generation",
+      "authors": [
+        "Weihang Su",
+        "Yichen Tang",
+        "Qingyao Ai",
+        "Junxi Yan",
+        "Changyue Wang",
+        "Hongning Wang",
+        "Ziyi Ye",
+        "Yujia Zhou",
+        "Yiqun Liu"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) techniques have emerged as a promising solution to enhance the reliability of large language models (LLMs) by addressing issues like hallucinations, outdated knowledge, and domain adaptation. In particular, existing RAG methods append relevant documents retrieved from external corpus or databases to the input of LLMs to guide their generation process, which we refer to as the in-context knowledge injection method. While this approach is simple and often effective, it has inherent limitations. Firstly, increasing the context length and number of relevant documents can lead to higher computational overhead and degraded performance, especially in complex reasoning tasks. More importantly, in-context knowledge injection operates primarily at the input level, but LLMs store their internal knowledge in their parameters. This gap fundamentally limits the capacity of in-context methods. To this end, we introduce Parametric retrieval-augmented generation (Parametric RAG), a new RAG paradigm that integrates external knowledge directly into the parameters of feed-forward networks (FFN) of an LLM through document parameterization. This approach not only saves online computational costs by eliminating the need to inject multiple documents into the LLMs' input context, but also deepens the integration of external knowledge into the parametric knowledge space of the LLM. Experimental results demonstrate that Parametric RAG substantially enhances both the effectiveness and efficiency of knowledge augmentation in LLMs. Also, it can be combined with in-context RAG methods to achieve even better performance. We have open-sourced all the code, data, and models in the following anonymized GitHub link: https://github.com/oneal2000/PRAG",
+      "published": "2025-01-27T10:04:49+00:00",
+      "updated": "2025-01-27T10:04:49+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2501.15915v1",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2501.15915v1.pdf",
+      "pdf_size_bytes": 990273,
+      "pdf_pages": 11,
+      "pdf_sha256": "2dab23207992dceb2a930505878d2a5dca0d34e259713b9a1fba86d481751546",
+      "downloaded_at": "2026-12-19T13:11:46+00:00"
+    },
+    {
+      "arxiv_id": "2504.01883",
+      "version": "v1",
+      "title": "CoRAG: Collaborative Retrieval-Augmented Generation",
+      "authors": [
+        "Aashiq Muhamed",
+        "Mona Diab",
+        "Virginia Smith"
+      ],
+      "abstract": "Retrieval-Augmented Generation (RAG) models excel in knowledge-intensive tasks, especially under few-shot learning constraints. We introduce CoRAG, a framework extending RAG to collaborative settings, where clients jointly train a shared model using a collaborative passage store. To evaluate CoRAG, we introduce CRAB, a benchmark for collaborative homogeneous open-domain question answering. Our experiments demonstrate that CoRAG consistently outperforms both parametric collaborative learning methods and locally trained RAG models in low-resource scenarios. Further analysis reveals the critical importance of relevant passages within the shared store, the surprising benefits of incorporating irrelevant passages, and the potential for hard negatives to negatively impact performance. This introduces a novel consideration in collaborative RAG: the trade-off between leveraging a collectively enriched knowledge base and the potential risk of incorporating detrimental passages from other clients. Our findings underscore the viability of CoRAG, while also highlighting key design challenges and promising avenues for future research.",
+      "published": "2025-04-02T16:40:43+00:00",
+      "updated": "2025-04-02T16:40:43+00:00",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2504.01883v1",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2504.01883v1.pdf",
+      "pdf_size_bytes": 430129,
+      "pdf_pages": 12,
+      "pdf_sha256": "9706170c2271b2ba5e7dcd7b21b15d811171e069e0a719995bf2cca90976e955",
+      "downloaded_at": "2026-12-19T13:11:39+00:00"
+    },
+    {
+      "arxiv_id": "2504.03524",
+      "version": "v2",
+      "title": "RANa: Retrieval-Augmented Navigation",
+      "authors": [
+        "Gianluca Monaci",
+        "Rafael S. Rezende",
+        "Romain Deffayet",
+        "Gabriela Csurka",
+        "Guillaume Bono",
+        "Hervé Déjean",
+        "Stéphane Clinchant",
+        "Christian Wolf"
+      ],
+      "abstract": "Methods for navigation based on large-scale learning typically treat each episode as a new problem, where the agent is spawned with a clean memory in an unknown environment. While these generalization capabilities to an unknown environment are extremely important, we claim that, in a realistic setting, an agent should have the capacity of exploiting information collected during earlier robot operations. We address this by introducing a new retrieval-augmented agent, trained with RL, capable of querying a database collected from previous episodes in the same environment and learning how to integrate this additional context information. We introduce a unique agent architecture for the general navigation task, evaluated on ImageNav, Instance-ImageNav and ObjectNav. Our retrieval and context encoding methods are data-driven and employ vision foundation models (FM) for both semantic and geometric understanding. We propose new benchmarks for these settings and we show that retrieval allows zero-shot transfer across tasks and environments while significantly improving performance.",
+      "published": "2025-04-04T15:22:02+00:00",
+      "updated": "2025-07-29T09:14:58+00:00",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.IR",
+        "cs.RO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2504.03524v2",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2504.03524v2.pdf",
+      "pdf_size_bytes": 16455070,
+      "pdf_pages": 28,
+      "pdf_sha256": "b813de693b4e587f517d56c25c10f287aa11d63618bc875fab18b7d4de443435",
+      "downloaded_at": "2026-12-19T13:12:01+00:00"
+    },
+    {
+      "arxiv_id": "2605.19344",
+      "version": "v2",
+      "title": "Retrieval-Augmented Linguistic Calibration",
+      "authors": [
+        "Yi-Fan Yeh",
+        "Linwei Tao",
+        "Minjing Dong",
+        "Tao Huang",
+        "Jialin Yu",
+        "Philip Torr",
+        "Chang Xu"
+      ],
+      "abstract": "Linguistic cues such as \"I believe\" and \"probably\" offer an intuitive interface for communicating confidence, yet a generalisable, principled calibration framework for linguistic confidence expressions remains underexplored. In particular, co-occurring linguistic cues, contextual variation, and subjective audience interpretation pose unique challenges. We therefore model linguistic confidence as a distribution over plausible perceived probability values that a statement is correct, capturing interpretation variability that scalar representations discard. Within this distributional framework, we introduce faithfulness as a complementary evaluation dimension and present Faithfulness Divergence (FD), an information-theoretic metric quantifying the surprise induced in audience beliefs upon truth revelation. Building on these foundations, we present Retrieval-Augmented Linguistic Calibration (RALC), a lightweight post-hoc pipeline that propagates calibrated confidence signals back into natural language via retrieval-augmented rewriting. Across three QA benchmarks and five LLM families, RALC improves in-domain faithfulness and calibration up to 66% and 58%, respectively, outperforming black-box and grey-box calibration baselines.",
+      "published": "2026-05-19T04:31:38+00:00",
+      "updated": "2026-05-30T03:12:26+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2605.19344v2",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2605.19344v2.pdf",
+      "pdf_size_bytes": 1231631,
+      "pdf_pages": 31,
+      "pdf_sha256": "eac693c9e54da40bb3e24e6a0003cb9cdc5a779d9070d9aaa5089b751508e57b",
+      "downloaded_at": "2026-12-19T13:11:50+00:00"
+    },
+    {
+      "arxiv_id": "2610.16440",
+      "version": "v1",
+      "title": "ARMED: Adaptive Retrieval-Augmented Medication Recommendation",
+      "authors": [
+        "Kyungkeon Chung",
+        "Se Un Park",
+        "Hyejin Lee",
+        "Junyoung Park"
+      ],
+      "abstract": "Medication recommendation requires jointly considering diagnoses, comorbidities, longitudinal patient history, and treatment interactions. Although recent retrieval-augmented generation approaches using language models have shown promise for clinical recommendation, most existing systems rely on fixed retrieval pipelines that cannot adapt to diverse clinical retrieval scenarios and may introduce noisy or irrelevant evidence. We propose ARMED, an adaptive clinical RAG framework that dynamically expands retrieval according to retrieval sufficiency and current-admission relevance. ARMED first observes the initial retrieval outcome and selectively performs supplementary or fallback multi-query retrieval when additional evidence is needed. The framework also incorporates a relevance gate that activates only clinically relevant same-patient history and organizes retrieved evidence into structured query-level clinical evidence. Experiments on MIMIC-IV demonstrate that ARMED consistently outperforms previous static retrieval baselines and improves overall medication recommendation quality. By combining locally runnable small language models with adaptive retrieval, ARMED supports medication recommendation without relying on external language model APIs or task-specific fine-tuning.",
+      "published": "2026-10-12T09:07:30+00:00",
+      "updated": "2026-10-12T09:07:30+00:00",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2610.16440v1",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2610.16440v1.pdf",
+      "pdf_size_bytes": 615532,
+      "pdf_pages": 8,
+      "pdf_sha256": "a0e1e042eadcb8a4d8098c005baf50faa29bed8a28648b7230e45a32c3843758",
+      "downloaded_at": "2026-12-19T13:12:09+00:00"
+    },
+    {
+      "arxiv_id": "2610.29722",
+      "version": "v1",
+      "title": "Retrieval Augmented Generation Compositionality",
+      "authors": [
+        "Ido Levy",
+        "Segev Shlomov",
+        "Leshem Choshen"
+      ],
+      "abstract": "Retrieval Augmented Generation (RAG) grounds large language models in external knowledge. Modern pipelines combine embedding, chunking, retrieval, reranking, query augmentation, context compression, and agentic verification, yet these techniques are typically evaluated one at a time. It remains unclear whether their isolated gains survive composition, whether retrieval quality and answer faithfulness favor the same design choices, and whether conclusions from small corpora hold at large scale. We pre-declare three hypotheses and introduce LASAGNA, an open-source framework for controlled RAG evaluation. We test 450 configurations across eight benchmarks and corpora ranging from 5K to 200K documents. Three findings emerge. First, individually strong techniques from different phases of a RAG pipeline do not necessarily compose: three retrieval techniques predict a +47% combined improvement but deliver only +17% when used together. Second, component gains stack differently for retrieval and faithfulness, and optimizing one can hurt the other. Third, the best composition changes as the corpus grows: the combination that wins on a small corpus may not remain best at large scale. These findings show that gains measured in isolation are not reliable predictors of realistic performance, and that new RAG techniques should be tested with the full surrounding stack. We call on researchers to do so and supply LASAGNA to simplify these experiments.",
+      "published": "2026-10-21T13:30:29+00:00",
+      "updated": "2026-10-21T13:30:29+00:00",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2610.29722v1",
+      "topic": "rag",
+      "topic_label": "Retrieval-Augmented Generation",
+      "pdf_path": "data/raw/2610.29722v1.pdf",
+      "pdf_size_bytes": 1914160,
+      "pdf_pages": 102,
+      "pdf_sha256": "d0f1acd39464ceec649584b7f95c3df17298b70b512f9f0e2b18835e5c5882d3",
+      "downloaded_at": "2026-12-19T13:12:14+00:00"
+    }
+  ]
+}
